@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import { 
   Award, 
   GraduationCap, 
@@ -14,6 +14,7 @@ import {
   Bell,
   ArrowRight,
   Download,
+  ExternalLink,
   CheckCircle2,
   Building2,
   X
@@ -23,6 +24,15 @@ import { useConvocation } from "@/context/ConvocationContext";
 export default function HeroSection() {
   const { data } = useConvocation();
   const [selectedNotice, setSelectedNotice] = useState<any | null>(null);
+
+  useEffect(() => {
+    if (!selectedNotice) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setSelectedNotice(null);
+    };
+    document.addEventListener("keydown", onKeyDown);
+    return () => document.removeEventListener("keydown", onKeyDown);
+  }, [selectedNotice]);
 
   if (!data) return null;
   const INSTITUTE_INFO = data.info?.INSTITUTE_INFO || {};
@@ -124,6 +134,46 @@ export default function HeroSection() {
                 </div>
               </div>
             </div>
+
+            {/* Active Registration & Graduate Directory CTA */}
+            {INSTITUTE_INFO?.registrationUrl && (
+              <div className="max-w-xl bg-white/90 backdrop-blur-xl rounded-2xl p-4 sm:p-5 border border-blue-200/80 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div className="space-y-1 min-w-0">
+                  <div className="inline-flex items-center gap-2 text-[11px] font-extrabold uppercase tracking-wider text-emerald-700">
+                    <span className="relative flex h-2 w-2 shrink-0" aria-hidden="true">
+                      <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                      <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-600"></span>
+                    </span>
+                    <span>Registration Open</span>
+                  </div>
+                  <p className="text-sm font-bold text-slate-900 leading-snug">
+                    15th Convocation Registration Link is active now.
+                  </p>
+                  <p className="text-xs text-slate-600 font-medium">
+                    Scheduled for {INSTITUTE_INFO.date} &bull; MIS Portal
+                  </p>
+                </div>
+
+                <div className="flex flex-wrap items-center gap-2.5 shrink-0">
+                  <a
+                    href={INSTITUTE_INFO.registrationUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center justify-center gap-2 min-h-[44px] px-5 py-2.5 rounded-xl bg-blue-700 hover:bg-blue-800 text-white font-bold text-xs sm:text-sm shadow-md shadow-blue-700/20 transition-all duration-200 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+                  >
+                    <span>Register Now</span>
+                    <ExternalLink className="w-4 h-4 shrink-0" aria-hidden="true" />
+                  </a>
+                  <Link
+                    href={data.year === "2026" ? "/graduates" : `/${data.year}/graduates`}
+                    className="inline-flex items-center justify-center gap-1.5 min-h-[44px] px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold text-xs sm:text-sm border border-slate-200 transition-colors focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-slate-700"
+                  >
+                    <span>Directory</span>
+                    <ArrowRight className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                  </Link>
+                </div>
+              </div>
+            )}
           </div>
 
           {/* Right Column: Dedicated Convocation Notice Board (Replacing Chief Guest) */}
@@ -168,39 +218,40 @@ export default function HeroSection() {
               {/* Active Notices List */}
               <div className="space-y-3 my-4 relative z-10 flex-1">
                 {notices.slice(0, 3).map((notice: any, idx: number) => (
-                  <div
+                  <button
                     key={notice.id || idx}
+                    type="button"
                     onClick={() => setSelectedNotice(notice)}
-                    className="group/item p-3.5 rounded-2xl bg-white/5 hover:bg-white/10 border border-white/10 hover:border-amber-400/50 transition-all duration-200 cursor-pointer flex flex-col gap-2"
+                    className="w-full text-left group/item p-3.5 rounded-2xl bg-white/5 hover:bg-white/10 border border-white/10 hover:border-amber-400/50 transition-all duration-200 cursor-pointer flex flex-col gap-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300"
                   >
-                    <div className="flex items-start justify-between gap-2">
-                      <div className="flex items-center gap-2">
+                    <span className="w-full flex items-start justify-between gap-2">
+                      <span className="flex items-center gap-2">
                         <span className="w-5 h-5 rounded-md bg-amber-400/20 text-amber-300 text-[11px] font-bold font-mono flex items-center justify-center shrink-0">
                           {idx + 1}
                         </span>
                         <span className="text-[10px] font-bold uppercase tracking-wider text-amber-300 bg-amber-400/10 px-2 py-0.5 rounded-md border border-amber-400/20">
                           {notice.category || "Official Circular"}
                         </span>
-                      </div>
+                      </span>
                       {notice.isNew && (
                         <span className="bg-red-500 text-white px-2 py-0.5 rounded text-[9px] font-extrabold uppercase tracking-wider shadow-xs">
                           NEW
                         </span>
                       )}
-                    </div>
+                    </span>
 
-                    <h4 className="text-xs sm:text-sm font-semibold text-white group-hover/item:text-amber-200 transition-colors leading-snug line-clamp-2">
+                    <span className="block text-xs sm:text-sm font-semibold text-white group-hover/item:text-amber-200 transition-colors leading-snug line-clamp-2">
                       {notice.title}
-                    </h4>
+                    </span>
 
-                    <div className="flex items-center justify-between text-[11px] text-slate-300 pt-1.5 border-t border-white/5 font-mono">
+                    <span className="w-full flex items-center justify-between text-[11px] text-slate-300 pt-1.5 border-t border-white/5 font-mono">
                       <span>{notice.date}</span>
                       <span className="text-blue-300 group-hover/item:text-amber-300 flex items-center gap-1 font-sans font-bold text-xs">
                         <span>Read Notice</span>
-                        <ArrowRight className="w-3 h-3 group-hover/item:translate-x-0.5 transition-transform" />
+                        <ArrowRight className="w-3 h-3 group-hover/item:translate-x-0.5 transition-transform" aria-hidden="true" />
                       </span>
-                    </div>
-                  </div>
+                    </span>
+                  </button>
                 ))}
               </div>
 
@@ -234,22 +285,23 @@ export default function HeroSection() {
         <div className="bg-gradient-to-r from-blue-900 to-blue-800 text-white p-4 sm:p-5 flex items-center justify-between space-x-3 border-r border-blue-700/50">
           <div className="flex items-center space-x-3 min-w-0">
             <div className="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center shrink-0">
-              <ShieldAlert className="w-5 h-5 text-blue-300" />
+              <ShieldAlert className="w-5 h-5 text-blue-300" aria-hidden="true" />
             </div>
             <div className="min-w-0">
               <div className="text-[10px] font-bold uppercase tracking-wider text-blue-300">
                 IMPORTANT
               </div>
               <div className="text-sm font-bold leading-tight text-white truncate">
-                {notices[0]?.referenceNo || "Official Notice"}
+                {notices[0]?.title || notices[0]?.referenceNo || "Official Notice"}
               </div>
             </div>
           </div>
           <button 
+            type="button"
             onClick={() => setSelectedNotice(notices[0] || null)}
-            className="inline-flex items-center space-x-1.5 bg-white/10 hover:bg-white/20 text-white font-bold px-3 py-1.5 rounded-lg text-xs transition-colors border border-white/10 cursor-pointer shrink-0"
+            className="inline-flex items-center space-x-1.5 bg-white/10 hover:bg-white/20 text-white font-bold px-3 py-1.5 rounded-lg text-xs transition-colors border border-white/10 cursor-pointer shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
           >
-            <FileText className="w-3.5 h-3.5" />
+            <FileText className="w-3.5 h-3.5" aria-hidden="true" />
             <span>View Notice</span>
           </button>
         </div>
@@ -307,12 +359,16 @@ export default function HeroSection() {
           onClick={() => setSelectedNotice(null)}
         >
           <div 
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="hero-notice-modal-title"
             className="bg-white rounded-3xl max-w-2xl w-full border border-slate-200 shadow-2xl overflow-hidden animate-in zoom-in-95 duration-200 flex flex-col max-h-[90vh]"
             onClick={(e) => e.stopPropagation()}
           >
             {/* Modal Official Header */}
             <div className="bg-gradient-to-r from-blue-950 via-slate-900 to-blue-900 text-white p-6 relative">
               <button
+                type="button"
                 onClick={() => setSelectedNotice(null)}
                 className="absolute top-5 right-5 w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition-colors cursor-pointer"
                 aria-label="Close dialog"
@@ -359,7 +415,7 @@ export default function HeroSection() {
                 </span>
               </div>
 
-              <h3 className="text-xl sm:text-2xl font-serif font-black text-slate-950 leading-tight">
+              <h3 id="hero-notice-modal-title" className="text-xl sm:text-2xl font-serif font-black text-slate-950 leading-tight">
                 {selectedNotice.title}
               </h3>
 
@@ -401,11 +457,21 @@ export default function HeroSection() {
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-semibold text-xs transition-colors"
                   >
-                    <Download className="w-3.5 h-3.5" />
-                    <span>Download Attachment</span>
+                    {selectedNotice.isExternal ? (
+                      <>
+                        <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
+                        <span>{selectedNotice.actionLabel || "Open External Link"}</span>
+                      </>
+                    ) : (
+                      <>
+                        <Download className="w-3.5 h-3.5" aria-hidden="true" />
+                        <span>Download Attachment</span>
+                      </>
+                    )}
                   </a>
                 )}
                 <button
+                  type="button"
                   onClick={() => setSelectedNotice(null)}
                   className="px-5 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-semibold text-xs transition-colors cursor-pointer"
                 >

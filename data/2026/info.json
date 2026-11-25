@@ -4,20 +4,21 @@
     "nameEnglish": "National Institute of Technology Patna",
     "edition": "15th Annual Convocation Ceremony",
     "editionRoman": "XV CONVOCATION",
-    "date": "Saturday, December 26, 2026",
+    "date": "Saturday, 26 December 2026",
     "reportingTime": "08:00 AM Sharp",
     "venue": "Main Campus Auditorium, NIT Patna (Ashok Rajpath)",
     "venueDetails": "NIT Patna, Mahendru, Ashok Rajpath, Patna – 800 005 (Bihar)",
     "bihtaCampus": "Bihta Campus (125 Acres), Dedicated to the Nation by Hon’ble PM Narendra Modi",
     "nirfRank": "53rd in India (Engineering - NIRF)",
     "patents": "371+ Patent Applications, 200+ Secured Patents",
-    "totalGraduates": "comming Soon",
-    "phdScholars": "comming Soon",
-    "pgGraduates": "comming Soon",
-    "ugGraduates": "comming Soon",
+    "totalGraduates": "911",
+    "phdScholars": "92",
+    "pgGraduates": "135",
+    "ugGraduates": "684",
     "goldMedals": "12",
     "departmentsCount": "11 Academic Departments",
-    "isUpcoming": true
+    "registrationUrl": "https://mis.nitp.ac.in/",
+    "isUpcoming": false
   },
   "PROGRAMME_EVENTS": [
     {

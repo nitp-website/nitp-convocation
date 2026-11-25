@@ -36,9 +36,16 @@ export default function FlashNews() {
 
   const awardsLink = isCurrentYear ? "/awards" : `/${year}/awards`;
 
-  const newsItems: { title: string; link: string }[] = [
+  const newsItems: { title: string; link: string; isExternal?: boolean }[] = [
     { title: `${INSTITUTE_INFO.editionRoman || "Convocation"} - Scheduled for ${INSTITUTE_INFO.date} at Main Campus.`, link: scheduleLink },
   ];
+  if (INSTITUTE_INFO.registrationUrl) {
+    newsItems.unshift({
+      title: `15th Convocation Registration Link is active now — Register on MIS Portal.`,
+      link: INSTITUTE_INFO.registrationUrl,
+      isExternal: true,
+    });
+  }
   if (data.medals?.UG_GOLD_MEDALISTS?.length > 0) {
     newsItems.push({
       title: `Overall & Branch Toppers for ${INSTITUTE_INFO.editionRoman || "Convocation"} declared (Ref: NITP/1210/2026).`,
@@ -109,9 +116,20 @@ export default function FlashNews() {
             {newsItems.map((item, idx) => (
               <div key={idx} className="flex items-center space-x-2.5 group cursor-pointer">
                 <span className="text-red-500 font-bold text-base leading-none transition-transform group-hover:rotate-90 duration-300">+</span>
-                <Link href={item.link} className="text-slate-600 group-hover:text-blue-700 text-xs sm:text-[13px] font-semibold transition-colors duration-200">
-                  {item.title}
-                </Link>
+                {item.isExternal ? (
+                  <a
+                    href={item.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-slate-600 group-hover:text-blue-700 text-xs sm:text-[13px] font-semibold transition-colors duration-200"
+                  >
+                    {item.title}
+                  </a>
+                ) : (
+                  <Link href={item.link} className="text-slate-600 group-hover:text-blue-700 text-xs sm:text-[13px] font-semibold transition-colors duration-200">
+                    {item.title}
+                  </Link>
+                )}
               </div>
             ))}
           </div>

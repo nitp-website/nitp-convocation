@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useMemo } from "react";
+import React, { useState, useMemo, useEffect } from "react";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -41,6 +41,17 @@ export default function GraduatesDirectoryClient({ data }: { data: any }) {
   const [copiedRoll, setCopiedRoll] = useState(false);
   const pageSize = 30;
 
+  useEffect(() => {
+    if (!selectedStudent) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setSelectedStudent(null);
+    };
+    document.addEventListener("keydown", onKeyDown);
+    return () => document.removeEventListener("keydown", onKeyDown);
+  }, [selectedStudent]);
+
+  const isMedalist = (g: Graduate) => Boolean(g.honor && g.honor !== "Doctor of Philosophy");
+
   
 
   const departments = useMemo(() => {
@@ -68,7 +79,7 @@ export default function GraduatesDirectoryClient({ data }: { data: any }) {
       } else if (selectedCategory === "UG") {
         matchesCategory = student.prog === "B.Tech" || student.prog === "B.Arch";
       } else if (selectedCategory === "MEDALIST") {
-        matchesCategory = Boolean(student.honor);
+        matchesCategory = isMedalist(student);
       }
 
       const matchesDept = selectedDept === "ALL" || student.dept === selectedDept;
@@ -155,7 +166,7 @@ export default function GraduatesDirectoryClient({ data }: { data: any }) {
             { id: "PHD", label: "Ph.D. Scholars", count: graduates.filter(g => g.prog?.startsWith("Ph.D")).length, icon: <FlaskConical className="w-4 h-4" /> },
             { id: "PG", label: "Postgraduates (M.Tech/M.Arch/MURP)", count: graduates.filter(g => ["M.Tech", "M.Arch", "MURP"].includes(g.prog)).length, icon: <BookOpen className="w-4 h-4" /> },
             { id: "UG", label: "Undergraduates (B.Tech/B.Arch)", count: graduates.filter(g => ["B.Tech", "B.Arch"].includes(g.prog)).length, icon: <Building2 className="w-4 h-4" /> },
-            { id: "MEDALIST", label: "Gold Medalists", count: graduates.filter(g => Boolean(g.honor)).length, icon: <Medal className="w-4 h-4" /> },
+            { id: "MEDALIST", label: "Gold Medalists", count: graduates.filter(isMedalist).length, icon: <Medal className="w-4 h-4" /> },
           ].map((tab: any) => (
             <button
               key={tab.id}
@@ -277,7 +288,7 @@ export default function GraduatesDirectoryClient({ data }: { data: any }) {
                 className="bg-white rounded-3xl p-6 shadow-sm border border-slate-200/80 hover:shadow-xl hover:border-blue-300 transition-all duration-200 cursor-pointer flex flex-col justify-between group relative overflow-hidden"
               >
                 {/* Gold Medalist Accent Badge */}
-                {student.honor && (
+                {isMedalist(student) && (
                   <div className="absolute top-0 right-0 bg-gradient-to-l from-amber-500 to-amber-600 text-white text-[10px] font-extrabold px-3 py-1 rounded-bl-2xl shadow-xs flex items-center space-x-1 z-10">
                     <Medal className="w-3 h-3" />
                     <span>Medalist</span>
@@ -290,7 +301,7 @@ export default function GraduatesDirectoryClient({ data }: { data: any }) {
                     <div className="w-16 h-20 rounded-2xl overflow-hidden bg-slate-100 shrink-0 border-2 border-amber-300/80 shadow-sm group-hover:scale-105 transition-transform">
                       <img 
                         src="/images/default_graduate.png" 
-                        alt="Graduate" 
+                        alt=""
                         className="w-full h-full object-cover object-top"
                       />
                     </div>
@@ -368,11 +379,22 @@ export default function GraduatesDirectoryClient({ data }: { data: any }) {
 
       {/* Candidate Details Modal */}
       {selectedStudent && (
-        <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex items-center justify-center p-4">
-          <div className="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl space-y-6 animate-in fade-in zoom-in duration-150 relative">
+        <div
+          className="fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex items-center justify-center p-4"
+          onClick={() => setSelectedStudent(null)}
+        >
+          <div
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="graduate-modal-title"
+            className="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl space-y-6 animate-in fade-in zoom-in duration-150 relative"
+            onClick={(e) => e.stopPropagation()}
+          >
             
             <button
+              type="button"
               onClick={() => setSelectedStudent(null)}
+              aria-label="Close student details"
               className="absolute top-5 right-5 text-slate-400 hover:text-slate-600 text-xl font-bold cursor-pointer"
             >
               <X className="w-6 h-6" />
@@ -383,7 +405,7 @@ export default function GraduatesDirectoryClient({ data }: { data: any }) {
               <div className="w-20 h-24 rounded-2xl overflow-hidden bg-slate-100 shrink-0 border-2 border-amber-400 shadow-md">
                 <img
                   src="/images/default_graduate.png"
-                  alt="Graduate"
+                  alt=""
                   className="w-full h-full object-cover object-top"
                 />
               </div>
@@ -392,7 +414,7 @@ export default function GraduatesDirectoryClient({ data }: { data: any }) {
                 <span className="text-[10px] font-extrabold bg-blue-50 text-blue-800 px-2.5 py-1 rounded-md border border-blue-200">
                   {selectedStudent.prog?.startsWith("Ph.D") ? "Ph.D." : selectedStudent.prog}
                 </span>
-                <h3 className="text-xl font-bold font-serif text-slate-900">
+                <h3 id="graduate-modal-title" className="text-xl font-bold font-serif text-slate-900">
                   {selectedStudent.prog?.startsWith("Ph.D") && !selectedStudent.name.startsWith("Dr.") ? `Dr. ${selectedStudent.name}` : selectedStudent.name}
                 </h3>
                 <p className="text-xs font-semibold text-slate-500">

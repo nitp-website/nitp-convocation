@@ -16,7 +16,7 @@ export function getAvailableConvocations(): ConvocationMetadata[] {
       year: "2026",
       edition: "15th Annual Convocation",
       editionRoman: "XV Convocation",
-      date: "Saturday, December 26, 2026",
+      date: "Saturday, 26 December 2026",
       isCurrent: true,
     },
     {
@@ -97,7 +97,13 @@ export async function getConvocationData(requestedYear?: string) {
       if (res.ok) {
         const json = await res.json();
         if (json && Array.isArray(json.data) && json.data.length > 0) {
+          const localByTitle = new Map<string, any>(
+            localNotices.map((ln: any) => [String(ln.title || "").toLowerCase().trim(), ln])
+          );
+
           const liveNotices = json.data.map((item: any) => {
+            const normalizedTitle = String(item.title || "").toLowerCase().trim();
+            const localMatch = localByTitle.get(normalizedTitle);
             let formattedDate = "";
             try {
               const ts = parseInt(item.openDate || item.timestamp);
@@ -110,25 +116,33 @@ export async function getConvocationData(requestedYear?: string) {
               }
             } catch {}
 
+            const fileUrl = item.attachments?.[0]?.url || item.notice_link || localMatch?.fileUrl || "#";
+            const isDocumentUrl = /\.(pdf|docx?|xlsx?|csv|zip|png|jpe?g|webp)(\?|$)/i.test(fileUrl);
+            const isExternal =
+              fileUrl !== "#" &&
+              (Boolean(item.notice_link && !item.attachments?.length) ||
+                (/^https?:\/\//i.test(fileUrl) && !isDocumentUrl));
+
             return {
               id: String(item.id),
               title: item.title,
-              date: formattedDate || "Recent",
-              category: item.notice_sub_type || "Official Circular",
+              date: formattedDate || localMatch?.date || "Recent",
+              category: item.notice_sub_type || localMatch?.category || "Official Circular",
               isNew: Boolean(item.is_new ?? true),
               isUrgent: Boolean(item.important),
-              summary: item.additional_title || item.title,
-              fileUrl: item.attachments?.[0]?.url || item.notice_link || "#",
-              isExternal: Boolean(item.notice_link && !item.attachments?.length),
-              signedBy: item.email ? `Convocation Cell (${item.email})` : "Registrar & Convocation Secretariat",
+              summary: item.additional_title || localMatch?.summary || item.title,
+              fileUrl,
+              isExternal,
+              actionLabel: localMatch?.actionLabel || item.attachments?.[0]?.caption,
+              signedBy: item.email ? `Convocation Cell (${item.email})` : (localMatch?.signedBy || "Registrar & Convocation Secretariat"),
               referenceNo: `NITP/CONV/${String(item.id).slice(-4)}`
             };
           });
 
           // Merge live notices with local notices avoiding duplicates
-          const liveTitles = new Set(liveNotices.map((n: any) => n.title.toLowerCase().trim()));
+          const liveTitles = new Set(liveNotices.map((n: any) => String(n.title || "").toLowerCase().trim()));
           const filteredLocal = localNotices.filter(
-            (ln: any) => !liveTitles.has(ln.title.toLowerCase().trim())
+            (ln: any) => !liveTitles.has(String(ln.title || "").toLowerCase().trim())
           );
           notices = [...liveNotices, ...filteredLocal];
         }

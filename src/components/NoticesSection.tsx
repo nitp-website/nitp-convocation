@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import { useConvocation } from "@/context/ConvocationContext";
 import { 
   Bell, 
@@ -25,6 +25,7 @@ export interface NoticeItem {
   summary: string;
   fileUrl?: string;
   isExternal?: boolean;
+  actionLabel?: string;
   signedBy?: string;
   referenceNo?: string;
 }
@@ -33,6 +34,15 @@ export default function NoticesSection() {
   const { data, year } = useConvocation();
   const [activeCategory, setActiveCategory] = useState<string>("All");
   const [selectedNotice, setSelectedNotice] = useState<NoticeItem | null>(null);
+
+  useEffect(() => {
+    if (!selectedNotice) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setSelectedNotice(null);
+    };
+    document.addEventListener("keydown", onKeyDown);
+    return () => document.removeEventListener("keydown", onKeyDown);
+  }, [selectedNotice]);
 
   if (!data) return null;
   const notices: NoticeItem[] = data.notices || [];
@@ -198,12 +208,12 @@ export default function NoticesSection() {
                     >
                       {notice.isExternal ? (
                         <>
-                          <span>Watch</span>
-                          <ExternalLink className="w-3.5 h-3.5" />
+                          <span>{notice.actionLabel || (notice.category === "Live Broadcast" ? "Watch" : "Open Link")}</span>
+                          <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
                         </>
                       ) : (
                         <>
-                          <Download className="w-3.5 h-3.5" />
+                          <Download className="w-3.5 h-3.5" aria-hidden="true" />
                           <span>PDF</span>
                         </>
                       )}
@@ -218,8 +228,14 @@ export default function NoticesSection() {
 
         {/* Notice Modal for Reading Full Official Circular */}
         {selectedNotice && (
-          <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/70 backdrop-blur-sm animate-in fade-in duration-200">
+          <div
+            className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/70 backdrop-blur-sm animate-in fade-in duration-200"
+            onClick={() => setSelectedNotice(null)}
+          >
             <div 
+              role="dialog"
+              aria-modal="true"
+              aria-labelledby="section-notice-modal-title"
               className="bg-white rounded-3xl max-w-2xl w-full border border-slate-200 shadow-2xl overflow-hidden animate-in zoom-in-95 duration-200 flex flex-col max-h-[90vh]"
               onClick={(e) => e.stopPropagation()}
             >
@@ -272,7 +288,7 @@ export default function NoticesSection() {
                   </span>
                 </div>
 
-                <h3 className="text-xl sm:text-2xl font-serif font-black text-slate-950 leading-tight">
+                <h3 id="section-notice-modal-title" className="text-xl sm:text-2xl font-serif font-black text-slate-950 leading-tight">
                   {selectedNotice.title}
                 </h3>
 
@@ -293,11 +309,21 @@ export default function NoticesSection() {
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-semibold text-xs transition-colors"
                     >
-                      <Download className="w-3.5 h-3.5" />
-                      <span>Download Attachment</span>
+                      {selectedNotice.isExternal ? (
+                        <>
+                          <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
+                          <span>{selectedNotice.actionLabel || "Open External Link"}</span>
+                        </>
+                      ) : (
+                        <>
+                          <Download className="w-3.5 h-3.5" aria-hidden="true" />
+                          <span>Download Attachment</span>
+                        </>
+                      )}
                     </a>
                   )}
                   <button
+                    type="button"
                     onClick={() => setSelectedNotice(null)}
                     className="px-5 py-2.5 rounded-xl bg-slate-900 hover:bg-blue-900 text-white font-semibold text-xs transition-colors cursor-pointer"
                   >

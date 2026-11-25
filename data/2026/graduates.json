@@ -1,1 +1,7290 @@
-[]
+[
+  {
+    "name": "Parvendra Kumar",
+    "roll": "205PH008",
+    "dept": "Applied Physics and Materials Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Soumen Khatua",
+    "roll": "205PH010",
+    "dept": "Applied Physics and Materials Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Pushpak Bhagwati",
+    "roll": "215AR014",
+    "dept": "Architecture & Planning",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sanjeev Pareek",
+    "roll": "215AR015",
+    "dept": "Architecture & Planning",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Kusum Choudhary",
+    "roll": "215AR016",
+    "dept": "Architecture & Planning",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shailja U Sakharkar",
+    "roll": "225AR011",
+    "dept": "Architecture & Planning",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Kritika",
+    "roll": "225AR021",
+    "dept": "Architecture & Planning",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Rajeev Kumar Shandilya",
+    "roll": "195CH01",
+    "dept": "Chemistry",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Panchraj Verma",
+    "roll": "205CH009",
+    "dept": "Chemistry",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Vivek Kumar Sharma",
+    "roll": "215CH002",
+    "dept": "Chemistry",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Abhishek Kumar",
+    "roll": "185CE19",
+    "dept": "Civil Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Manish Pratap Singh",
+    "roll": "185CE31",
+    "dept": "Civil Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Aditya Kumar",
+    "roll": "185CE41",
+    "dept": "Civil Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Devesh Jaysawal",
+    "roll": "195CE17",
+    "dept": "Civil Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sanjeet Kumar",
+    "roll": "195CE38",
+    "dept": "Civil Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Santosh Kumar",
+    "roll": "195CE39",
+    "dept": "Civil Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Saurabh Kumar",
+    "roll": "195CE41",
+    "dept": "Civil Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sudeep Kumar",
+    "roll": "195CE44",
+    "dept": "Civil Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Vinod Kumar",
+    "roll": "195CE46",
+    "dept": "Civil Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Aamile Islam",
+    "roll": "195CE62",
+    "dept": "Civil Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Avinash Kumar",
+    "roll": "195CE63",
+    "dept": "Civil Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Prabhakar Kumar",
+    "roll": "205CE001",
+    "dept": "Civil Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sunil Priyadarsh",
+    "roll": "205CE012",
+    "dept": "Civil Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Rohit Singh Patel",
+    "roll": "205CE050",
+    "dept": "Civil Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Chandan Kumar",
+    "roll": "215CE005",
+    "dept": "Civil Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Nadgouda Pavan Anil",
+    "roll": "215CE022",
+    "dept": "Civil Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Kishan Kumar",
+    "roll": "225CE015",
+    "dept": "Civil Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Piyush Gupta",
+    "roll": "225CE041",
+    "dept": "Civil Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Abhishek Kumar Mishra",
+    "roll": "225CE042",
+    "dept": "Civil Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Mohammad Aknan",
+    "roll": "195CS14",
+    "dept": "Computer Science & Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ishwari Singh Rajput",
+    "roll": "195CS43",
+    "dept": "Computer Science & Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Lalit Kumar Vashishtha",
+    "roll": "205CS019",
+    "dept": "Computer Science & Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Himanshu Sharma",
+    "roll": "205CS034",
+    "dept": "Computer Science & Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ankit Kumar Titoriya",
+    "roll": "205CS042",
+    "dept": "Computer Science & Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ajeet Pandey",
+    "roll": "205CS043",
+    "dept": "Computer Science & Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sangita Singh",
+    "roll": "205CS045",
+    "dept": "Computer Science & Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Itishree Panda",
+    "roll": "205CS048",
+    "dept": "Computer Science & Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Anil Kumar Pandey",
+    "roll": "205CS063",
+    "dept": "Computer Science & Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Naveen Kumar Tiwari",
+    "roll": "215CS018",
+    "dept": "Computer Science & Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ambika Gupta",
+    "roll": "215CS023",
+    "dept": "Computer Science & Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Prabir Mondal",
+    "roll": "225CS006",
+    "dept": "Computer Science & Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Soniya Rohhila",
+    "roll": "235CS032",
+    "dept": "Computer Science & Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Rajiv Ranjan Sinha",
+    "roll": "195EE21",
+    "dept": "Electrical Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Amit Kumar",
+    "roll": "195EE22",
+    "dept": "Electrical Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shivam Yadav",
+    "roll": "205EE007",
+    "dept": "Electrical Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Suvobrata Sil",
+    "roll": "205EE012",
+    "dept": "Electrical Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Anshul Shekhar",
+    "roll": "205EE013",
+    "dept": "Electrical Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shahbaz Ahmad",
+    "roll": "205EE028",
+    "dept": "Electrical Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Rahul Kumar",
+    "roll": "205EE029",
+    "dept": "Electrical Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Rahul Pal",
+    "roll": "185EC10",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Bhanu Pratap Chaudhary",
+    "roll": "185EC21",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Amish Ranjan",
+    "roll": "185EC26",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Abhinav Kumar",
+    "roll": "195EC07",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Pawan Kumar Jaiswal",
+    "roll": "195EC20",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Prashnatita Pal",
+    "roll": "195EC31",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Madhwendra Nath",
+    "roll": "195EC33",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Anjani Kumar Rai",
+    "roll": "195EC39",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Neha Rani",
+    "roll": "205EC003",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Rachit Patel",
+    "roll": "205EC006",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Prabhakar Sharma",
+    "roll": "205EC039",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Kavery Verma",
+    "roll": "205EC048",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Anuj Kumar Parashar",
+    "roll": "205EC078",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Poonam Rani Verma",
+    "roll": "215EC001",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Lalit Bandil",
+    "roll": "215EC003",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Vipin Kumar",
+    "roll": "215EC011",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ramesh Kumar",
+    "roll": "215EC041",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Nagendra Kumar Vishwakarma",
+    "roll": "225EC007",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Saurabh Chandra",
+    "roll": "225EC015",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Tippireddy Srinivasa Reddy",
+    "roll": "225EC016",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Subodh Kumar",
+    "roll": "195HS11",
+    "dept": "Humanities & Social Sciences",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Mugdha Mohini",
+    "roll": "205HS002",
+    "dept": "Humanities & Social Sciences",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ramun Prasad",
+    "roll": "205HS003",
+    "dept": "Humanities & Social Sciences",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Alok John",
+    "roll": "205HS017",
+    "dept": "Humanities & Social Sciences",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Tanushri",
+    "roll": "225MA003",
+    "dept": "Mathematics",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Koustov Mondol",
+    "roll": "185ME04",
+    "dept": "Mechanical Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Pappu Kumar",
+    "roll": "185ME09",
+    "dept": "Mechanical Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Manish Kumar",
+    "roll": "185ME26",
+    "dept": "Mechanical Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Gulshan Kumar",
+    "roll": "195ME12",
+    "dept": "Mechanical Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Mohan Singh",
+    "roll": "205ME009",
+    "dept": "Mechanical Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Kundan Kumar Sharma",
+    "roll": "205ME011",
+    "dept": "Mechanical Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ashish Gaurav",
+    "roll": "205ME028",
+    "dept": "Mechanical Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Brihaspati Singh",
+    "roll": "205ME030",
+    "dept": "Mechanical Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ram Kumar",
+    "roll": "205ME037",
+    "dept": "Mechanical Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Aman Kumar",
+    "roll": "205ME039",
+    "dept": "Mechanical Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sudhir Chaurasiya",
+    "roll": "205ME045",
+    "dept": "Mechanical Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Maneesh Kumar Yadav",
+    "roll": "205ME049",
+    "dept": "Mechanical Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Hariom",
+    "roll": "205ME066",
+    "dept": "Mechanical Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Mohammad Umair Zaki",
+    "roll": "205ME069",
+    "dept": "Mechanical Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Pankaj Yadav",
+    "roll": "205ME074",
+    "dept": "Mechanical Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Jayant Raj",
+    "roll": "215ME006",
+    "dept": "Mechanical Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Varun Kumar",
+    "roll": "215ME041",
+    "dept": "Mechanical Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Niraj Kumar",
+    "roll": "225ME020",
+    "dept": "Mechanical Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Srikant Verma",
+    "roll": "2430001",
+    "dept": "Architecture & Planning",
+    "prog": "MURP",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Md Farhan",
+    "roll": "2430002",
+    "dept": "Architecture & Planning",
+    "prog": "MURP",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Samad Shaheen",
+    "roll": "2430003",
+    "dept": "Architecture & Planning",
+    "prog": "MURP",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shivam Pravin Pandit",
+    "roll": "2430004",
+    "dept": "Architecture & Planning",
+    "prog": "MURP",
+    "honor": "Director’s Gold Medal (Branch Topper)",
+    "image": null
+  },
+  {
+    "name": "Rahul Kumar",
+    "roll": "2430005",
+    "dept": "Architecture & Planning",
+    "prog": "MURP",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ravikesh Kumar Sinha",
+    "roll": "2430006",
+    "dept": "Architecture & Planning",
+    "prog": "MURP",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ranvir Kumar Singh",
+    "roll": "2430007",
+    "dept": "Architecture & Planning",
+    "prog": "MURP",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sintu Kumar",
+    "roll": "2423001",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shakaldev Sah",
+    "roll": "2423002",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Neyatee Sinha",
+    "roll": "2423003",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Aditya Shankar Sharma",
+    "roll": "2423004",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sonu Kumar",
+    "roll": "2423005",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Kumar Anshuman",
+    "roll": "2423008",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Anupriya Kumari",
+    "roll": "2423009",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Kundan Krishnan",
+    "roll": "2423010",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shubham Bhaskar",
+    "roll": "2423011",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Manikant Kumar",
+    "roll": "2423012",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Divakar Kumar",
+    "roll": "2423013",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sanskar",
+    "roll": "2423015",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ashish Kumar Ravi",
+    "roll": "2423016",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Jivan Jyoti",
+    "roll": "2423017",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Aabha Kumari",
+    "roll": "2423018",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Md Estekhar Alam",
+    "roll": "2423019",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ashish Kamlesh Pandey",
+    "roll": "2423020",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Abhishek Kumar",
+    "roll": "2423021",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sanoj Prakash",
+    "roll": "2423022",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Prasun Yadav",
+    "roll": "2423023",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Tausif Ahmad Ansari",
+    "roll": "2423025",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Tejasvi Kumar",
+    "roll": "2424001",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Aman Raj",
+    "roll": "2424002",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Manish Raj Chaudhary",
+    "roll": "2424003",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sunidhi Priya",
+    "roll": "2424004",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Nikhil Chandra",
+    "roll": "2424006",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Isha Rohi",
+    "roll": "2424008",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Pritam Raj",
+    "roll": "2424009",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shreya Sinha",
+    "roll": "2424010",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ajit Prakash",
+    "roll": "2424011",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Amrit Raj",
+    "roll": "2424012",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Homendra Singh",
+    "roll": "2424013",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Rahul Kumar",
+    "roll": "2424014",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Nishant Kumar Shukla",
+    "roll": "2424015",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ishopnishad",
+    "roll": "2424016",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Gyan Prakash Kumar",
+    "roll": "2424017",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Alok Kumar",
+    "roll": "2424018",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sushil Kumar Tiwari",
+    "roll": "2424019",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Aashirbad Kumar",
+    "roll": "2424020",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Anish Kumar Gupta",
+    "roll": "2424021",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Piyush Kumar Singh",
+    "roll": "2424022",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Vikash Kumar",
+    "roll": "2424023",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Anukriti Kumari",
+    "roll": "2424024",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shreyasi Kumari",
+    "roll": "2425001",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Alok Kumar",
+    "roll": "2425002",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Saurav Shivam",
+    "roll": "2425003",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Kandakatla Rahul",
+    "roll": "2425004",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": "President’s Gold Medal & Director’s Gold Medal (Overall PG Topper & Branch Topper)",
+    "image": null
+  },
+  {
+    "name": "Muskan Kumari Gupta",
+    "roll": "2425005",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Niketan Kumar Ravi",
+    "roll": "2431001",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Abhijeet Meena",
+    "roll": "2431002",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Mohit Kumar Raj",
+    "roll": "2431003",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Yash Vardhan",
+    "roll": "2431004",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Vivekanand Chaupal",
+    "roll": "2431005",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Siddharth Kumar",
+    "roll": "2431006",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Nukra Perween",
+    "roll": "2431007",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Kaushal Raj",
+    "roll": "2431008",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Briz Mohan Kumar",
+    "roll": "2433002",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Rudranarayan",
+    "roll": "2433003",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Dolly Beauty",
+    "roll": "2433004",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Prahlad Bharti",
+    "roll": "2433005",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Suman Sourabh",
+    "roll": "2433006",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Avinash Aryan",
+    "roll": "2433007",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ujjawal Raj",
+    "roll": "2433008",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Kumari Ritambhra Singh",
+    "roll": "2433009",
+    "dept": "Civil Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shashank Ranjan",
+    "roll": "2354002",
+    "dept": "Computer Science & Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Manoj Kumar",
+    "roll": "2355007",
+    "dept": "Computer Science & Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Nitin Pawar",
+    "roll": "2454001",
+    "dept": "Computer Science & Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Amandeep Singh",
+    "roll": "2454003",
+    "dept": "Computer Science & Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Manam Azam",
+    "roll": "2454005",
+    "dept": "Computer Science & Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Mohammad Arsalan",
+    "roll": "2454006",
+    "dept": "Computer Science & Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shivam Kumar Mishra",
+    "roll": "2454007",
+    "dept": "Computer Science & Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Gaurav",
+    "roll": "2454008",
+    "dept": "Computer Science & Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Kshitij Kumar",
+    "roll": "2454009",
+    "dept": "Computer Science & Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sakshi",
+    "roll": "2454010",
+    "dept": "Computer Science & Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Pankaj Pipely",
+    "roll": "2454011",
+    "dept": "Computer Science & Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Kunal Raj",
+    "roll": "2454012",
+    "dept": "Computer Science & Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Abhinav",
+    "roll": "2454013",
+    "dept": "Computer Science & Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shashikant Kumar",
+    "roll": "2454014",
+    "dept": "Computer Science & Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Darakshan Perween",
+    "roll": "2455001",
+    "dept": "Computer Science & Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Aditya Kumar Singh",
+    "roll": "2455002",
+    "dept": "Computer Science & Engineering",
+    "prog": "M.Tech",
+    "honor": "Director’s Gold Medal (Branch Topper)",
+    "image": null
+  },
+  {
+    "name": "Aman Raj",
+    "roll": "2455003",
+    "dept": "Computer Science & Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Himadri Bhattacharya",
+    "roll": "2455004",
+    "dept": "Computer Science & Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Nehal Kumar",
+    "roll": "2455008",
+    "dept": "Computer Science & Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shreya Singh",
+    "roll": "2455009",
+    "dept": "Computer Science & Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Gopal Kumar Mishra",
+    "roll": "2455010",
+    "dept": "Computer Science & Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Appu Kumar",
+    "roll": "2455011",
+    "dept": "Computer Science & Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Devanshu Kumar Ranjan",
+    "roll": "2455012",
+    "dept": "Computer Science & Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Pankaj Ramavtar Jangid",
+    "roll": "2455013",
+    "dept": "Computer Science & Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Akshara Vustela",
+    "roll": "2421001",
+    "dept": "Electrical Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Vishal Kumar",
+    "roll": "2421002",
+    "dept": "Electrical Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Anupam Raj Bhaskar",
+    "roll": "2421003",
+    "dept": "Electrical Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ruchi Kumari",
+    "roll": "2421004",
+    "dept": "Electrical Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Rajdeep Kumar",
+    "roll": "2421005",
+    "dept": "Electrical Engineering",
+    "prog": "M.Tech",
+    "honor": "Director’s Gold Medal (Branch Topper)",
+    "image": null
+  },
+  {
+    "name": "Sonali Kumari",
+    "roll": "2421006",
+    "dept": "Electrical Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Anshu Kumari",
+    "roll": "2421007",
+    "dept": "Electrical Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Archana Kumari",
+    "roll": "2421008",
+    "dept": "Electrical Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Gaurav Bharti",
+    "roll": "2422001",
+    "dept": "Electrical Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shishu Kumar",
+    "roll": "2422002",
+    "dept": "Electrical Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Prabhat Ranjan",
+    "roll": "2422003",
+    "dept": "Electrical Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ranjan Kumar",
+    "roll": "2422004",
+    "dept": "Electrical Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Vishnupriya",
+    "roll": "2422006",
+    "dept": "Electrical Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Tripti Kumari",
+    "roll": "2422007",
+    "dept": "Electrical Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shalini Kumari",
+    "roll": "2440001",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "M.Tech",
+    "honor": "Director’s Gold Medal (Branch Topper)",
+    "image": null
+  },
+  {
+    "name": "Radhe Krishna",
+    "roll": "2440002",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shivam Kumar",
+    "roll": "2440003",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Puthalapattu Chithanya",
+    "roll": "2440005",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Nirupam Sonowal",
+    "roll": "2440006",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Nanda Shivaram",
+    "roll": "2440007",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shivam Pandey",
+    "roll": "2440008",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Roshni Mishra",
+    "roll": "2440010",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ravi Ranjan Kumar",
+    "roll": "2448004",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Rishita Chaudhary",
+    "roll": "2448007",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sofia Shaheen",
+    "roll": "2448011",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shubham Kumar",
+    "roll": "2448015",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sumit Kumar Mishra",
+    "roll": "2448018",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Pravin Kumar",
+    "roll": "2448019",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Farheen Faroghi",
+    "roll": "2448021",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Gaurav Verma",
+    "roll": "2448022",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shweta Kumari",
+    "roll": "2448025",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Vikash Kumar",
+    "roll": "2448026",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Gauri Shankar Prasad",
+    "roll": "2434001",
+    "dept": "Mechanical Engineering",
+    "prog": "M.Tech",
+    "honor": "Director’s Gold Medal (Branch Topper)",
+    "image": null
+  },
+  {
+    "name": "Rakesh Raushan",
+    "roll": "2434002",
+    "dept": "Mechanical Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Chandan Kumar",
+    "roll": "2434004",
+    "dept": "Mechanical Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Aditya Kumar Singh",
+    "roll": "2434005",
+    "dept": "Mechanical Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ravikant Kumar",
+    "roll": "2434006",
+    "dept": "Mechanical Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Amarjeet Kumar",
+    "roll": "2436001",
+    "dept": "Mechanical Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Nishant Kumar",
+    "roll": "2436002",
+    "dept": "Mechanical Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Manjeet Kumar",
+    "roll": "2436003",
+    "dept": "Mechanical Engineering",
+    "prog": "M.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Zareen Mozahir Iqbal",
+    "roll": "2105001",
+    "dept": "Architecture & Planning",
+    "prog": "B.Arch",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Md Ayaz Anzar",
+    "roll": "2105002",
+    "dept": "Architecture & Planning",
+    "prog": "B.Arch",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Yash Raj Gautam",
+    "roll": "2105003",
+    "dept": "Architecture & Planning",
+    "prog": "B.Arch",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Samriddha Rajput",
+    "roll": "2105004",
+    "dept": "Architecture & Planning",
+    "prog": "B.Arch",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Yash Raj",
+    "roll": "2105005",
+    "dept": "Architecture & Planning",
+    "prog": "B.Arch",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Pratik Raj",
+    "roll": "2105006",
+    "dept": "Architecture & Planning",
+    "prog": "B.Arch",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Vaikuntam Muni Latha Naidu",
+    "roll": "2105007",
+    "dept": "Architecture & Planning",
+    "prog": "B.Arch",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ashwath C S",
+    "roll": "2105008",
+    "dept": "Architecture & Planning",
+    "prog": "B.Arch",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sakshi Sinha",
+    "roll": "2105009",
+    "dept": "Architecture & Planning",
+    "prog": "B.Arch",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Mana Rashi",
+    "roll": "2105010",
+    "dept": "Architecture & Planning",
+    "prog": "B.Arch",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ayushi Isha",
+    "roll": "2105011",
+    "dept": "Architecture & Planning",
+    "prog": "B.Arch",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Preeti Kumari",
+    "roll": "2105012",
+    "dept": "Architecture & Planning",
+    "prog": "B.Arch",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sohini Shil",
+    "roll": "2105013",
+    "dept": "Architecture & Planning",
+    "prog": "B.Arch",
+    "honor": "Director’s Gold Medal (Branch Topper)",
+    "image": null
+  },
+  {
+    "name": "Aishika Saha",
+    "roll": "2105014",
+    "dept": "Architecture & Planning",
+    "prog": "B.Arch",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Chetan Srivastava",
+    "roll": "2105015",
+    "dept": "Architecture & Planning",
+    "prog": "B.Arch",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Anjali Raj",
+    "roll": "2105016",
+    "dept": "Architecture & Planning",
+    "prog": "B.Arch",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Srishti Shree",
+    "roll": "2105017",
+    "dept": "Architecture & Planning",
+    "prog": "B.Arch",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Aishwarya Pandit",
+    "roll": "2105018",
+    "dept": "Architecture & Planning",
+    "prog": "B.Arch",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Preety Rani",
+    "roll": "2105019",
+    "dept": "Architecture & Planning",
+    "prog": "B.Arch",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Riya Anand",
+    "roll": "2105020",
+    "dept": "Architecture & Planning",
+    "prog": "B.Arch",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Faizel S",
+    "roll": "2105021",
+    "dept": "Architecture & Planning",
+    "prog": "B.Arch",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shashank Kumar",
+    "roll": "2105022",
+    "dept": "Architecture & Planning",
+    "prog": "B.Arch",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Md Rehan Abedin",
+    "roll": "2105023",
+    "dept": "Architecture & Planning",
+    "prog": "B.Arch",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Khushi",
+    "roll": "2105024",
+    "dept": "Architecture & Planning",
+    "prog": "B.Arch",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Poorba Paul",
+    "roll": "2105025",
+    "dept": "Architecture & Planning",
+    "prog": "B.Arch",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Suraj Yadav",
+    "roll": "2105026",
+    "dept": "Architecture & Planning",
+    "prog": "B.Arch",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Muskan Jha",
+    "roll": "2105027",
+    "dept": "Architecture & Planning",
+    "prog": "B.Arch",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Pankaj Singh",
+    "roll": "2105028",
+    "dept": "Architecture & Planning",
+    "prog": "B.Arch",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Saloni Kumari",
+    "roll": "2105029",
+    "dept": "Architecture & Planning",
+    "prog": "B.Arch",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sitanshu Sekhar Pati",
+    "roll": "2105030",
+    "dept": "Architecture & Planning",
+    "prog": "B.Arch",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Bristi Sarkar",
+    "roll": "2105031",
+    "dept": "Architecture & Planning",
+    "prog": "B.Arch",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Aayush Keshar",
+    "roll": "2105032",
+    "dept": "Architecture & Planning",
+    "prog": "B.Arch",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Anisha Kumari",
+    "roll": "2105033",
+    "dept": "Architecture & Planning",
+    "prog": "B.Arch",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Kajal Kumari",
+    "roll": "2105034",
+    "dept": "Architecture & Planning",
+    "prog": "B.Arch",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Navya Anil C K",
+    "roll": "2105035",
+    "dept": "Architecture & Planning",
+    "prog": "B.Arch",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Anjali Tigga",
+    "roll": "2105036",
+    "dept": "Architecture & Planning",
+    "prog": "B.Arch",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Saurav Kumar",
+    "roll": "2105037",
+    "dept": "Architecture & Planning",
+    "prog": "B.Arch",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "A.S.Kishhore",
+    "roll": "2105038",
+    "dept": "Architecture & Planning",
+    "prog": "B.Arch",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Jiya Muskan",
+    "roll": "2105039",
+    "dept": "Architecture & Planning",
+    "prog": "B.Arch",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Relangi Naga Sai",
+    "roll": "2105040",
+    "dept": "Architecture & Planning",
+    "prog": "B.Arch",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ritik Raj",
+    "roll": "2105041",
+    "dept": "Architecture & Planning",
+    "prog": "B.Arch",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Bipin Kumar",
+    "roll": "2105042",
+    "dept": "Architecture & Planning",
+    "prog": "B.Arch",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Aman Gupta",
+    "roll": "2105043",
+    "dept": "Architecture & Planning",
+    "prog": "B.Arch",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Tanmay Ranjan",
+    "roll": "2105044",
+    "dept": "Architecture & Planning",
+    "prog": "B.Arch",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Dinkar Deep",
+    "roll": "2105045",
+    "dept": "Architecture & Planning",
+    "prog": "B.Arch",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Abhishek Kumar",
+    "roll": "2203001",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Suman Kumar",
+    "roll": "2203003",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Khushi Bharti",
+    "roll": "2203005",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": "Director’s Gold Medal (Branch Topper)",
+    "image": null
+  },
+  {
+    "name": "Satyam Agarwal",
+    "roll": "2203007",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Dipesh Kumar Singh",
+    "roll": "2203008",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Archi Kumari",
+    "roll": "2203009",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shiv Ranjan Kumar",
+    "roll": "2203011",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Harshdeep",
+    "roll": "2203012",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Piyush Gautam",
+    "roll": "2203013",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Rohit Kumar Verma",
+    "roll": "2203020",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Modassir Warsi",
+    "roll": "2203021",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Abhishek Kushwaha",
+    "roll": "2203023",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Syed Azid Pasha",
+    "roll": "2203024",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Dhruv Sankalp",
+    "roll": "2203027",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ankit Kumar",
+    "roll": "2203028",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Yogendra Singh Parihar",
+    "roll": "2203033",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Prashant Kumar",
+    "roll": "2203034",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sujal Raj",
+    "roll": "2203038",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Aman Vishwakarma",
+    "roll": "2203041",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shivanand Kumar",
+    "roll": "2203042",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Saurabh Pratap",
+    "roll": "2203043",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Aditya Chandra",
+    "roll": "2203048",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Aarsi Kumari",
+    "roll": "2203049",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Aastha Verma",
+    "roll": "2203050",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Golden Kumar",
+    "roll": "2203053",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ankit Kumar",
+    "roll": "2203055",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Md Danish",
+    "roll": "2203060",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Daravath Saiteja",
+    "roll": "2203061",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Vivek Kumar Jha",
+    "roll": "2203063",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Aman Singh",
+    "roll": "2203072",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Kandregula Anusha",
+    "roll": "2203073",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shlok Kumar",
+    "roll": "2203075",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Anish Kumar",
+    "roll": "2203078",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sakshi Chand",
+    "roll": "2203079",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Amit Kumar",
+    "roll": "2203081",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Payal Sikhwal",
+    "roll": "2203082",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Kajal Kumari",
+    "roll": "2203083",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Nitish Kumar",
+    "roll": "2203085",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Pushkar Anand",
+    "roll": "2203086",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shubham Kumar Rawat",
+    "roll": "2203087",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sandeep Kumar",
+    "roll": "2203088",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Siddhant Singh",
+    "roll": "2203089",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Raushan Kumar",
+    "roll": "2203090",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Aditya Kumar",
+    "roll": "2203092",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Jaydeep Kesharwani",
+    "roll": "2203093",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Gauhar Maqubool",
+    "roll": "2203094",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Om Prakash Pandit",
+    "roll": "2203095",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Gopulapuram Vivek Shiva",
+    "roll": "2203096",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Anshu Kumari",
+    "roll": "2203097",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Vineet Maurya",
+    "roll": "2203098",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shekhar Dayal",
+    "roll": "2203102",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shreyansh Kumar Singh",
+    "roll": "2203104",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Purav Yun",
+    "roll": "2203107",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Md Shoaib",
+    "roll": "2203108",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Raunak Kumar",
+    "roll": "2203109",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ranjan Kumar",
+    "roll": "2203110",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Saurabh Kumar",
+    "roll": "2203111",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Subhash Yadav",
+    "roll": "2203113",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Pawan Raj",
+    "roll": "2203114",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Hitanshu Raj Gupta",
+    "roll": "2203115",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Rishav Anand",
+    "roll": "2203117",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Akhil Tailor",
+    "roll": "2203118",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Nayan Kumar Nayan",
+    "roll": "2203121",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Abhinav Sinha",
+    "roll": "2203122",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shivam Kumar",
+    "roll": "2203123",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Neelabh Sanat",
+    "roll": "2203124",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Muskan Kumari",
+    "roll": "2203125",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Jyoti Kumari",
+    "roll": "2203126",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Anusha Tank",
+    "roll": "2203127",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Pudi Ganesh",
+    "roll": "2203128",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sandeep Kumar Ray",
+    "roll": "2203130",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Kritika Shree",
+    "roll": "2203132",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shitanshu Kumar",
+    "roll": "2203133",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Abhishek Kumar",
+    "roll": "2203134",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Pravin Kumar Singh",
+    "roll": "2203135",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Gaurav Kumar",
+    "roll": "2203136",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Banoth Simhadri",
+    "roll": "2203140",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sumit Kumar Vishwakarma",
+    "roll": "2203141",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ishika Barnwal",
+    "roll": "2203142",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Jyoti Kamal",
+    "roll": "2203143",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Lokesh",
+    "roll": "2203144",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Aarkesh Paswan",
+    "roll": "2203147",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Himanshu Bharti",
+    "roll": "2203148",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ghaiwat Arushi Gautam",
+    "roll": "2203150",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ayush Arya",
+    "roll": "2203151",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Kuldeep Meena",
+    "roll": "2203152",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Akram Ali",
+    "roll": "2203153",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ayush Ranjan",
+    "roll": "2203156",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Srijan Sarvshresth",
+    "roll": "2106010",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ritwik Ramesh Kumar Singh",
+    "roll": "2106037",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ayush Chauhan",
+    "roll": "2106065",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Simranpreet Kaur",
+    "roll": "2106077",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Pasalapudi Tarun",
+    "roll": "2106175",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Naveen Kumar",
+    "roll": "2106207",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Diya Yadav",
+    "roll": "2206001",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Abhishek Mangal",
+    "roll": "2206002",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ravi Kumar",
+    "roll": "2206003",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Gobinda Prasad Bag",
+    "roll": "2206005",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shreyash Kumar",
+    "roll": "2206007",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Vishal Kumar",
+    "roll": "2206008",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Mahima Kumari",
+    "roll": "2206009",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Omkar Kumar",
+    "roll": "2206010",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Krishna Raj",
+    "roll": "2206011",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Raju Kumar",
+    "roll": "2206012",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Yash Yadav",
+    "roll": "2206013",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ronak Dass",
+    "roll": "2206014",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Divyansh Srivastava",
+    "roll": "2206015",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Surya Prakash",
+    "roll": "2206016",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Chandan Kumar",
+    "roll": "2206018",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Jayraj Sinh Zala",
+    "roll": "2206020",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Keshav Kumar",
+    "roll": "2206021",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Gaurav Kumar",
+    "roll": "2206024",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Nishant Kumar",
+    "roll": "2206025",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Raj Kumar",
+    "roll": "2206026",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shivam Kumar",
+    "roll": "2206027",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Manish Kumar",
+    "roll": "2206028",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Miran Khan",
+    "roll": "2206029",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shradha Jha",
+    "roll": "2206031",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Utkarsh Dixit",
+    "roll": "2206033",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sakshi Mehta",
+    "roll": "2206034",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Aditya Alok",
+    "roll": "2206035",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shubham Tiwari",
+    "roll": "2206036",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Devarinti Sairupesh",
+    "roll": "2206037",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Harsh Anand",
+    "roll": "2206038",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Chirag Kumar Hariom Kumar Rai",
+    "roll": "2206040",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Niyati Kumari",
+    "roll": "2206041",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Akash Bhardwaj",
+    "roll": "2206042",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ritik Yadav",
+    "roll": "2206044",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Bejugam Indupriya",
+    "roll": "2206047",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Devarakadra Chandra Shekar",
+    "roll": "2206048",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Rupam Kumari",
+    "roll": "2206050",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Kushagra",
+    "roll": "2206051",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Priyanshu Raj",
+    "roll": "2206053",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Pintu Kumar",
+    "roll": "2206054",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Mayank Harsh",
+    "roll": "2206055",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sakshat Basavaraj Walishetti",
+    "roll": "2206057",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ayush Singh",
+    "roll": "2206058",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Radhika Agarwal",
+    "roll": "2206060",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Priyanshu",
+    "roll": "2206061",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ashish Kumar",
+    "roll": "2206062",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ankit Pandey",
+    "roll": "2206065",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ritik Kumar",
+    "roll": "2206066",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Piyush Kumar Patel",
+    "roll": "2206069",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Manikant Raj",
+    "roll": "2206071",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Aman Kumar",
+    "roll": "2206072",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Asmit Chouhan",
+    "roll": "2206073",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Nitesh Kumar",
+    "roll": "2206074",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Kajal Yadav",
+    "roll": "2206075",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ramesh Kumar",
+    "roll": "2206077",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Om",
+    "roll": "2206078",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sakshi Vaidehi",
+    "roll": "2206079",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Devendra Singh",
+    "roll": "2206080",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Paras Kumar",
+    "roll": "2206081",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Banoth Arun",
+    "roll": "2206082",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "P Sravya",
+    "roll": "2206083",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Suman Kumar",
+    "roll": "2206084",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sandhya Rai",
+    "roll": "2206085",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ajay Kumar",
+    "roll": "2206086",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Arun Kumar",
+    "roll": "2206088",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Abhinav Ranjan Sulabh",
+    "roll": "2206090",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Satyam Bansal",
+    "roll": "2206091",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Rishav Kumar",
+    "roll": "2206092",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Akshay Kumar",
+    "roll": "2206095",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ankit Kumar",
+    "roll": "2206096",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Nikhil",
+    "roll": "2206097",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Vidhi Yadav",
+    "roll": "2206098",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ashutosh Kumar",
+    "roll": "2206105",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ravi Kumar",
+    "roll": "2206106",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Amber Jaiswal",
+    "roll": "2206108",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Nitish Kumar Yadav",
+    "roll": "2206111",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Pratigya Kumari",
+    "roll": "2206112",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Kavya Singh",
+    "roll": "2206115",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Didla Naimisha",
+    "roll": "2206117",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Akanksha Kumari",
+    "roll": "2206118",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Bhamidi Sai Pranay",
+    "roll": "2206119",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Laxmi Kumari",
+    "roll": "2206120",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Saumya Singh",
+    "roll": "2206121",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ashutosh Shukla",
+    "roll": "2206122",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shruti",
+    "roll": "2206129",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Vikash Kumar",
+    "roll": "2206133",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Siddhant",
+    "roll": "2206134",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Jayshree Kumari",
+    "roll": "2206137",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Arnav Raj",
+    "roll": "2206138",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Satyam Tezaswi",
+    "roll": "2206139",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Abhinav",
+    "roll": "2206142",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Chimata Jai Naga Venkata Mahesh",
+    "roll": "2206143",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ansh Gusain",
+    "roll": "2206144",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Yash Raj",
+    "roll": "2206145",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Abhinav N",
+    "roll": "2206146",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sanvi Gupta",
+    "roll": "2206148",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Madhu Kumari",
+    "roll": "2206153",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shreya Choudhary",
+    "roll": "2206155",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Pradeep Kumar Gond",
+    "roll": "2206159",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ritik Kedia",
+    "roll": "2206164",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Rahul Kumar",
+    "roll": "2206165",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Lakshya Parashar",
+    "roll": "2206167",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shubham Kumar",
+    "roll": "2206168",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Aman Priyanshu",
+    "roll": "2206169",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Prince Kumar Choudhary",
+    "roll": "2206171",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Manya Chandra",
+    "roll": "2206172",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Khushaboo Kumari",
+    "roll": "2206175",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Utkarsh Ranjan",
+    "roll": "2206177",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ansh Sinha",
+    "roll": "2206178",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Bulagondla Hethveekaa",
+    "roll": "2206179",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Raman Kumar",
+    "roll": "2206180",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Anjali Kumari",
+    "roll": "2206182",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Nandipati Sri Dharma Sasta",
+    "roll": "2206183",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Yash Singh",
+    "roll": "2206185",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Abhishek Kumar",
+    "roll": "2206188",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Raj Aarzoo Singh",
+    "roll": "2206189",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Anurag Bhanu",
+    "roll": "2206190",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Nishant Kumar",
+    "roll": "2206193",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Erla Bhanu Teja",
+    "roll": "2206195",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Yuvraj",
+    "roll": "2206196",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Gyan Ranjan Nayak",
+    "roll": "2206197",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sulagna Mahapatra",
+    "roll": "2206200",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Rudra Singh Chauhan",
+    "roll": "2206201",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Bathula Ithihaas",
+    "roll": "2206202",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shinde Manasvi Shyam",
+    "roll": "2206203",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shakti Prasanna Mohapatra",
+    "roll": "2206204",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Gautam Kumar",
+    "roll": "2206208",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Manmohan Kumar",
+    "roll": "2206211",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Pawan Kumar Yadav",
+    "roll": "2206213",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Harsh Vardhan Patel",
+    "roll": "2206217",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Arin Joshi",
+    "roll": "2206218",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Deepika Chawhan",
+    "roll": "2206219",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sanyam Garg",
+    "roll": "2206220",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Isha Kumari",
+    "roll": "2206221",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Kantipudi Sruthi",
+    "roll": "2206222",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Subhash Kumawat",
+    "roll": "2206223",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ankita Kumari",
+    "roll": "2206224",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Mallepally Bhargav Reddy",
+    "roll": "2206226",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Vikram Kumar",
+    "roll": "2206227",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Aman Kumar",
+    "roll": "2206228",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Anubhav Raj",
+    "roll": "2206229",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Rahul Kumar",
+    "roll": "2206232",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sachin Kumar Meena",
+    "roll": "2206233",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Pentapalli Deepesh",
+    "roll": "2206234",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Rashmi Raj",
+    "roll": "2206235",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Vishal Kumar Sah",
+    "roll": "2206237",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Kashish Verma",
+    "roll": "2206238",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Divyansh Bhushan",
+    "roll": "2206239",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Supriya Kumari",
+    "roll": "2206240",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Afrin Kaithavalappil Abdul Manaf",
+    "roll": "2206241",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Medipudi Hari Veera",
+    "roll": "2206242",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Arpita Dwivedi",
+    "roll": "2206243",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": "President’s Gold Medal & Director’s Gold Medal (Overall UG Topper & Branch Topper)",
+    "image": null
+  },
+  {
+    "name": "Prince Singh",
+    "roll": "2206244",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Abhishek Kumar Singh",
+    "roll": "2206245",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Prakash Singh",
+    "roll": "2206246",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Divyansh Gupta",
+    "roll": "2206248",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Priyanshu Raj",
+    "roll": "2206249",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Aditi Kumari",
+    "roll": "2206250",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shivani Saroj",
+    "roll": "2206251",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Jay Vardhan Vashishtha",
+    "roll": "2206252",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Naman Toppo",
+    "roll": "2206253",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Tej Pratap Choudhary",
+    "roll": "2206255",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Goteti Krishna Srikar",
+    "roll": "2206256",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sachin Singh",
+    "roll": "2206257",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Modalavalasa Snehith",
+    "roll": "2206258",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Navjeewan Kumar",
+    "roll": "2206259",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shivam Gupta",
+    "roll": "2206260",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shashi Prakash Patel",
+    "roll": "2206261",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Tushar Srivastava",
+    "roll": "2206262",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Nandam Sri Shanmukha Arya",
+    "roll": "2206263",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Divyanshi Dixita",
+    "roll": "2206264",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Diya Agrawal",
+    "roll": "2206265",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Muppidi Sri Harsha Kumar",
+    "roll": "2206266",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Dhulipalla Sumanth",
+    "roll": "2206267",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Mohd Faiz",
+    "roll": "2206268",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ayushmaan",
+    "roll": "2206269",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Abdul Subhan",
+    "roll": "2206270",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Mudavath Haricharan",
+    "roll": "2206272",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sakshi Priya",
+    "roll": "2206274",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Manav Atulbhai Barasiya",
+    "roll": "2206275",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Harsh Chaudhari",
+    "roll": "2206276",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Gedam Gnanvi",
+    "roll": "2206277",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shivam Vaishnav",
+    "roll": "2206278",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Swadesh Swami",
+    "roll": "2206279",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Baliram Kumar",
+    "roll": "2206280",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Perneedi Manikanta",
+    "roll": "2206281",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Tettu Saketh Ram",
+    "roll": "2206282",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Banoth Vamshi",
+    "roll": "2206284",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Renuka Sinha",
+    "roll": "2206285",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shivang Chauhan",
+    "roll": "2206286",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Putnala Sai Teja",
+    "roll": "2206287",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Piyush Kumar Prasad",
+    "roll": "2206288",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Md Arbaz",
+    "roll": "2206289",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Archa",
+    "roll": "2206290",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Piyush Kumar Dwivedi",
+    "roll": "2206291",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Pratyaksha Shekhar",
+    "roll": "2206292",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Yash Gupta",
+    "roll": "2206293",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Saksham Singhal",
+    "roll": "2206294",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Alakh Mathur",
+    "roll": "2206295",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Bobbala Maheedhar",
+    "roll": "2206296",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Abhishek Kumawat",
+    "roll": "2206297",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Garima Vijay",
+    "roll": "2206298",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Venkata Sai Raghavendra.Velicheti",
+    "roll": "2206299",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Nayandeep Jain",
+    "roll": "2206300",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Vaishnavi Gupta",
+    "roll": "2206301",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Garima Kushwaha",
+    "roll": "2206302",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Satyam",
+    "roll": "2206303",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Priyesh",
+    "roll": "2102115",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Nikhil Ranjan",
+    "roll": "2202002",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Jatin Talavadiya",
+    "roll": "2202003",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Aryan Ranjan",
+    "roll": "2202004",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Laxmi Kumar Sharma",
+    "roll": "2202006",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Siddharth Shukla",
+    "roll": "2202007",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Yogita Singh",
+    "roll": "2202008",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Karishma Kothari",
+    "roll": "2202010",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Prashant Kumar",
+    "roll": "2202011",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Kshitij",
+    "roll": "2202012",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": "Director’s Gold Medal (Branch Topper)",
+    "image": null
+  },
+  {
+    "name": "Shivam Rajpoot",
+    "roll": "2202013",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Vaibhavi Awasthi",
+    "roll": "2202014",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Zeba Khalid",
+    "roll": "2202015",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Aditya Chandra",
+    "roll": "2202016",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shubham Kumar Mishra",
+    "roll": "2202019",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Keshav Kumar",
+    "roll": "2202020",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Bhukya Akhil",
+    "roll": "2202021",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Rishikesh Verma",
+    "roll": "2202022",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Devraj Kumar",
+    "roll": "2202025",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Lalit Kishor Rawat",
+    "roll": "2202032",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Nishant Kumar",
+    "roll": "2202033",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shikha Kumari",
+    "roll": "2202034",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Harsh Shankar",
+    "roll": "2202036",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ankit Prakash",
+    "roll": "2202040",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shivam Pal",
+    "roll": "2202043",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Harsh Raj",
+    "roll": "2202044",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shiva Bharati",
+    "roll": "2202049",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Appari Nikhileswar",
+    "roll": "2202051",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Hrishi Raj",
+    "roll": "2202054",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Yashvardhan Singh",
+    "roll": "2202055",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Kirtan Patidar",
+    "roll": "2202060",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Vikash Kumar Singh",
+    "roll": "2202063",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Anurag Kumar",
+    "roll": "2202066",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ritika Ranjan Treti",
+    "roll": "2202067",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shiva Verma",
+    "roll": "2202068",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Chandan Kumar",
+    "roll": "2202069",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Rohit Kumar",
+    "roll": "2202072",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Anushka Verma",
+    "roll": "2202073",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Piyush Chaudhary",
+    "roll": "2202077",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shyam Kumar",
+    "roll": "2202081",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ravi Kumar",
+    "roll": "2202086",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Purushottam Kumar",
+    "roll": "2202087",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Dhruv Narayan Jaiswal",
+    "roll": "2202090",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Yanendra Kumar Jha",
+    "roll": "2202092",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Anurag Yadav",
+    "roll": "2202093",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Anjani Kumar",
+    "roll": "2202094",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Anshika Singh",
+    "roll": "2202095",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Jyoti Kumari",
+    "roll": "2202096",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Rahul Raj",
+    "roll": "2202098",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Akash Verma",
+    "roll": "2202101",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Vansh Saxena",
+    "roll": "2202102",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Abhay Aryan",
+    "roll": "2202103",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Abhishek Yadav",
+    "roll": "2202105",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Om Chaturvedi",
+    "roll": "2202108",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Rakshita Agarwal",
+    "roll": "2202109",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Anshuman",
+    "roll": "2202112",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Akanksha Kumari",
+    "roll": "2202113",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shaurya Deep Singh",
+    "roll": "2202114",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ankit Kumar Singh",
+    "roll": "2202118",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Riya Rani",
+    "roll": "2202119",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Modalavalasa Vara Prasad",
+    "roll": "2202120",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Monu Kumar",
+    "roll": "2202121",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Gaddam Mano Nikhil Desh",
+    "roll": "2202122",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Yellabilli Praneetha",
+    "roll": "2202123",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Pankaj Jaiswal",
+    "roll": "2202125",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Arsita Singh",
+    "roll": "2202126",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sumit Kumar Singh",
+    "roll": "2202127",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Priyanshu Jain",
+    "roll": "2202128",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Rahul Chaurasiya",
+    "roll": "2202130",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Mohd Kaif",
+    "roll": "2202132",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Kunsoth Purneshwar Naik",
+    "roll": "2202133",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Nalamati Gowtham",
+    "roll": "2202134",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Mamidi Hima Sri",
+    "roll": "2202135",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ankit Gupta",
+    "roll": "2202136",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ramayanam Chetan Siva Satya",
+    "roll": "2202137",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Saurav Kumar",
+    "roll": "2202138",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shashwat Awasthi",
+    "roll": "2202139",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Himanshu Dhruw",
+    "roll": "2202140",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Kalla Greeshmanth Surya",
+    "roll": "2202141",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Abhishek Kumar Yadav",
+    "roll": "2202142",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Divyanshi Singh",
+    "roll": "2202143",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Yash Gupta",
+    "roll": "2202144",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Varri Vandana",
+    "roll": "2202145",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Diljeet Kumar",
+    "roll": "2202146",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Prince Patel",
+    "roll": "2202147",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Dinesh Chand Saini",
+    "roll": "2202149",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Anjali Giri",
+    "roll": "2202150",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Kushagra",
+    "roll": "2202152",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Piyush Kumar",
+    "roll": "2202154",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Raushan Kumar",
+    "roll": "2202155",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ansari Huzaifa Shakeel Ahmad",
+    "roll": "2202156",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sahil Singh",
+    "roll": "2202157",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Avichal Biswari",
+    "roll": "2202158",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Harsh Raj",
+    "roll": "2202159",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Kumari Khushi",
+    "roll": "2202160",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Rajan Kumar Rajak",
+    "roll": "2202161",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shivani Yadav",
+    "roll": "2202163",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ritesh Suryakant Jha",
+    "roll": "2202164",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Rashi Pandey",
+    "roll": "2202165",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ashutosh Raj",
+    "roll": "2202166",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Chandra Dev Singh",
+    "roll": "2202167",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Prashant Raj",
+    "roll": "2202168",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ravikant Kumar",
+    "roll": "2202169",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Priyam Raj",
+    "roll": "2202170",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Priyanshu Priyadarshi",
+    "roll": "2202171",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Nandini Kumari",
+    "roll": "2202172",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ankit Kumar",
+    "roll": "2202173",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Komal Kumari",
+    "roll": "2202174",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Preety Rani",
+    "roll": "2202175",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Vansh Gupta",
+    "roll": "2202176",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sawan Kumar",
+    "roll": "2004026",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Abhinav Raj",
+    "roll": "2004156",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shivam Kumar Sinha",
+    "roll": "2204001",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Priyesh Kumar Choubey",
+    "roll": "2204002",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Vishal Shandilya",
+    "roll": "2204004",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Saurabh Kumar",
+    "roll": "2204005",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Anjali Kumari",
+    "roll": "2204006",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Aniket Kumar",
+    "roll": "2204010",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Honey Kumar Parashar",
+    "roll": "2204011",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Karan",
+    "roll": "2204012",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sahitya Aryan",
+    "roll": "2204013",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Aditya Kumar",
+    "roll": "2204014",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shivani Parasar",
+    "roll": "2204015",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Aman Kumar Bharti",
+    "roll": "2204017",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Vijay Sharma",
+    "roll": "2204018",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Rahul Dev",
+    "roll": "2204019",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shobh Raj",
+    "roll": "2204020",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Aaditya Raj",
+    "roll": "2204021",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Abu Talha",
+    "roll": "2204028",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Harsh Anand",
+    "roll": "2204032",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sabadu Sai Ganesh Reddy",
+    "roll": "2204034",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Agarwal Anuj Puranmal",
+    "roll": "2204038",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Abhishek Kumar Sinha",
+    "roll": "2204039",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sateesh Kumar",
+    "roll": "2204040",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Raj Gupta",
+    "roll": "2204042",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Swati Kumari",
+    "roll": "2204043",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Amit Baghel",
+    "roll": "2204044",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Mishu",
+    "roll": "2204049",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Vikash Kumar",
+    "roll": "2204050",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Aditya Anand",
+    "roll": "2204051",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Bommina Bala Giri Raghuram",
+    "roll": "2204052",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Rajeev Ranjan",
+    "roll": "2204053",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Amit Kumar",
+    "roll": "2204055",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ayush Kumar Sinha",
+    "roll": "2204058",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ramavath Teja Naik",
+    "roll": "2204062",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ayush Raj",
+    "roll": "2204063",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sintu Kumar",
+    "roll": "2204067",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Murli Manohar",
+    "roll": "2204068",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Piyush Singh",
+    "roll": "2204070",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sachin Kumar",
+    "roll": "2204071",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Suraj",
+    "roll": "2204072",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Zikra Shamim",
+    "roll": "2204077",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ankita Rai",
+    "roll": "2204078",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sidharth Gautam",
+    "roll": "2204079",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sabbasani Tharakeswara Reddy",
+    "roll": "2204080",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": "Director’s Gold Medal (Branch Topper)",
+    "image": null
+  },
+  {
+    "name": "Manish Kumar",
+    "roll": "2204081",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Grandhi Rishith",
+    "roll": "2204086",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Mohd Nazim",
+    "roll": "2204089",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Archana Kumari",
+    "roll": "2204091",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Abhishek Singh",
+    "roll": "2204092",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ashutosh Sunny",
+    "roll": "2204093",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Kallari Teja Naga Sri",
+    "roll": "2204095",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Abhishek Yadav",
+    "roll": "2204097",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Rajnish Kumar",
+    "roll": "2204099",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Abhinav Anand",
+    "roll": "2204102",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sunny Shekhar",
+    "roll": "2204103",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Makineni Mukesh",
+    "roll": "2204104",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Aditya Narayan Jha",
+    "roll": "2204107",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Princy Chaudhary",
+    "roll": "2204110",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shubham Kumar",
+    "roll": "2204112",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Pettla Narasimha Yaksha",
+    "roll": "2204113",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Nishikant Kumar",
+    "roll": "2204114",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Saloni Kushwaha",
+    "roll": "2204117",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Lavraj Vatsh",
+    "roll": "2204118",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Adarsh Upadhyay",
+    "roll": "2204119",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Porapu Shanmuk Kumar",
+    "roll": "2204120",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Krishnakant Ranjan",
+    "roll": "2204121",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Bhupendra Kumar Chouhan",
+    "roll": "2204122",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Aditya Raj",
+    "roll": "2204126",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ayush Raj",
+    "roll": "2204128",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Rishav Kumar",
+    "roll": "2204129",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Pratik Kumar",
+    "roll": "2204131",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Punit Kumar Singh",
+    "roll": "2204132",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shikha Thakur",
+    "roll": "2204133",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sakshi Kumari",
+    "roll": "2204135",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Chamala Revathi",
+    "roll": "2204136",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Avinash Yadav",
+    "roll": "2204137",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Muskan",
+    "roll": "2204138",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Aditya Kumar Singh",
+    "roll": "2204141",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Rathlavath Kalyan",
+    "roll": "2204143",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Harsh Sharma",
+    "roll": "2204144",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Manoj Kumar Prajapati",
+    "roll": "2204145",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Kommathoti Revanth Prakash",
+    "roll": "2204146",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Namburi Surya Kiran",
+    "roll": "2204147",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Priya Chandra",
+    "roll": "2204148",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ravish Kumar",
+    "roll": "2204149",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Manne Vamsi Bharath",
+    "roll": "2204150",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Prakash Ranjan",
+    "roll": "2204151",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Utkarsh Mishra",
+    "roll": "2204152",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Anjali Rani",
+    "roll": "2204156",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Muskan Sharma",
+    "roll": "2204157",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Vagisha Singh",
+    "roll": "2204159",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Pardhi Maithilee Arunkumar",
+    "roll": "2204160",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Chirag Jain",
+    "roll": "2204163",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Aditya Kumar",
+    "roll": "2204164",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Chidagam Naga Lokesh",
+    "roll": "2204166",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Simidi Avinash",
+    "roll": "2204167",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Jay Prakash",
+    "roll": "2204170",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Mangarathi R B D S Gangadhar",
+    "roll": "2204171",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Satyam Singh",
+    "roll": "2204172",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Md Faisal Ayaz",
+    "roll": "2204174",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Amit Kumar",
+    "roll": "2204175",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Vikalp Chauhan",
+    "roll": "2204176",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Vivek",
+    "roll": "2204178",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Mamta Kumari",
+    "roll": "2204179",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Diksha Mishra",
+    "roll": "2204180",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Alka Minj",
+    "roll": "2204181",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Dharavath Tharun",
+    "roll": "2204183",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Mohammad Abdul Razique",
+    "roll": "2204185",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Begari Nikhil",
+    "roll": "2204188",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Baidiki Kabiraj",
+    "roll": "2204189",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sushant Kumar",
+    "roll": "2204190",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Nikhil Shriram Sharma",
+    "roll": "2204193",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Harsh Vardhan",
+    "roll": "2204194",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Vidhi Singh Parihar",
+    "roll": "2204195",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Suraj Singh",
+    "roll": "2204196",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Jay Maheshwari",
+    "roll": "2204197",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Aryaa Ajitabh Kumar",
+    "roll": "2204198",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Aditi Kumari",
+    "roll": "2204199",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Anupriya Kumari",
+    "roll": "2204200",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Abhinav Chandra",
+    "roll": "2204201",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Divyanshu Joshi",
+    "roll": "2204202",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Mahendra Nath",
+    "roll": "2204203",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Md Abid Hussain",
+    "roll": "2204204",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ravi Shankar Tiwari",
+    "roll": "2204205",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Piyush Kumar Singh",
+    "roll": "2204207",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Om Prakash",
+    "roll": "2204208",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Gautam Kumar",
+    "roll": "2204209",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Divyanshu Shukla",
+    "roll": "2204210",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Abhimanyu Pratap Singh",
+    "roll": "2204211",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Avinash Kishore",
+    "roll": "2204212",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ritika Singh",
+    "roll": "2201001",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Lakshya Raj",
+    "roll": "2201002",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Nishant Kumar",
+    "roll": "2201003",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Kaustuk Kumar",
+    "roll": "2201004",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Prashant Kumar",
+    "roll": "2201008",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Adarsh Mishra",
+    "roll": "2201009",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Aparajita Sinha",
+    "roll": "2201010",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ayush Anand",
+    "roll": "2201012",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ashish Kumar",
+    "roll": "2201016",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Bhanu Saini",
+    "roll": "2201018",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ajit Prasad",
+    "roll": "2201024",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ranjeet Kumar Das",
+    "roll": "2201025",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shaik P Sanah",
+    "roll": "2201026",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Pankaj Kumar",
+    "roll": "2201029",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Roma Bharti",
+    "roll": "2201032",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Antara Singh",
+    "roll": "2201033",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Preeti Verma",
+    "roll": "2201034",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Pallavi Sharma",
+    "roll": "2201036",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Richesh Kumar",
+    "roll": "2201038",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Saumya Kumari",
+    "roll": "2201039",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Akash Kumar",
+    "roll": "2201041",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Raunak Kumar",
+    "roll": "2201043",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Pratik Raj",
+    "roll": "2201044",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Hari Om Prakash",
+    "roll": "2201047",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Manshi Shrivastava",
+    "roll": "2201049",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Vipul Kumar",
+    "roll": "2201050",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Lubna Sadaf",
+    "roll": "2201051",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Divyanshu",
+    "roll": "2201052",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Siddharth Sinha",
+    "roll": "2201057",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Atyant Bairoliya",
+    "roll": "2201059",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Vikky Kumar",
+    "roll": "2201060",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Moshim Kapoor",
+    "roll": "2201061",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Khushi Priya",
+    "roll": "2201062",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sachin Kumar Paswan",
+    "roll": "2201064",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Jitender Yadav",
+    "roll": "2201068",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shivam Kumar",
+    "roll": "2201070",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sachin Kumar",
+    "roll": "2201072",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Kiran Saini",
+    "roll": "2201073",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Abhinav Mishra",
+    "roll": "2201074",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Divyanshu Raj",
+    "roll": "2201077",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Krishankant Singodia",
+    "roll": "2201080",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Adarsh Chaudhary",
+    "roll": "2201081",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Harshit Raj",
+    "roll": "2201082",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Annagiri Manoj Kumar",
+    "roll": "2201083",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Kshitije Vinay Singh",
+    "roll": "2201084",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Dharavath Charitha",
+    "roll": "2201086",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ashutosh Gupta",
+    "roll": "2201087",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": "Director’s Gold Medal (Branch Topper)",
+    "image": null
+  },
+  {
+    "name": "Korra Reshma Sree",
+    "roll": "2201088",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shubham Kumar",
+    "roll": "2201089",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Chanchal Mani Tripathi",
+    "roll": "2201091",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Katari Divya",
+    "roll": "2201092",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Vikash Kumar Keshari",
+    "roll": "2201093",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Keshav Raj Chandra",
+    "roll": "2201097",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Raushan Kumar",
+    "roll": "2201102",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Vishnu Chaurasiya",
+    "roll": "2201103",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Syed Ahmed Faraz",
+    "roll": "2201104",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Aman Kumar",
+    "roll": "2201105",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Jamuna Prasad",
+    "roll": "2201106",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Shubham Kumar",
+    "roll": "2201109",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Jai Pratap Singh",
+    "roll": "2201112",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Aakriti",
+    "roll": "2201113",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Piyush Kumar",
+    "roll": "2201115",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Abhinay Kumar Tiwari",
+    "roll": "2201118",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Sumit Rajput",
+    "roll": "2201124",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Abhinav Anand",
+    "roll": "2201127",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Saurabh Kumar.",
+    "roll": "2201130",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Nilabh Mishra",
+    "roll": "2201131",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ritik Paswan",
+    "roll": "2201132",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Rahul Kumar",
+    "roll": "2201133",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Aniket Kumar",
+    "roll": "2201134",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Vaishnavi Pal",
+    "roll": "2201136",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Abhishek Kumar Jha",
+    "roll": "2201137",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Kumar Anubhav",
+    "roll": "2201138",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Preeti Singh",
+    "roll": "2201139",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Vivek Roushan",
+    "roll": "2201140",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "S Saud Ahmad",
+    "roll": "2201141",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Prabhat Kumar",
+    "roll": "2201142",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Anand",
+    "roll": "2201143",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Vaibhav Sankhwar",
+    "roll": "2201144",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Abhishek Singh",
+    "roll": "2201145",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Kumar Sagar",
+    "roll": "2201146",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Manikant Thakur",
+    "roll": "2201147",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Vimlesh Kumar",
+    "roll": "2201148",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ashish Pandey",
+    "roll": "2201150",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Tahsin Ahmad",
+    "roll": "2201151",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Ragini Kumari",
+    "roll": "2201152",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Rakshita Runa",
+    "roll": "2201155",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Harsh Shivhare",
+    "roll": "2201160",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Rudra Prasad Hansdah",
+    "roll": "2201162",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Abhiraj Anand",
+    "roll": "2201163",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Kanhaiya Kumar",
+    "roll": "2201164",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Nishant Raj Kumar",
+    "roll": "2201165",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Aayushi Sinha",
+    "roll": "2201166",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Bhukya Siddartha Nayak",
+    "roll": "2201167",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Jay Dev Singh",
+    "roll": "2201169",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Raghvendra Sharma",
+    "roll": "2201170",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Vipul Singh",
+    "roll": "2201172",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  }
+]
