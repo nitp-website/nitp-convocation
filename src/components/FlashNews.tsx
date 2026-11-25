@@ -48,7 +48,7 @@ export default function FlashNews() {
   }
   if (data.medals?.UG_GOLD_MEDALISTS?.length > 0) {
     newsItems.push({
-      title: `Overall & Branch Toppers for ${INSTITUTE_INFO.editionRoman || "Convocation"} declared (Ref: NITP/1210/2026).`,
+      title: `Overall & Branch Toppers for ${INSTITUTE_INFO.editionRoman || "Convocation"} declared.`,
       link: awardsLink
     });
   }
