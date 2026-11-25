@@ -116,7 +116,9 @@ export default function GraduatesDirectoryClient({ data }: { data: any }) {
           <p className="text-slate-300 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
             {INSTITUTE_INFO.isUpcoming
               ? `Official searchable directory of degree recipients across Ph.D., Post-Graduate, and Under-Graduate programmes of NIT Patna (${data.year || "2026"}).`
-              : `Search and verify all ${INSTITUTE_INFO.totalGraduates || graduates.length} degree recipients across Ph.D., Post-Graduate, and Under-Graduate programmes of NIT Patna.`}
+              : /^\d+[\d,]*\+?$/.test(String(INSTITUTE_INFO.phdScholars ?? "").trim())
+              ? `Search and verify all ${INSTITUTE_INFO.totalGraduates || graduates.length} degree recipients across Ph.D., Post-Graduate, and Under-Graduate programmes of NIT Patna.`
+              : `Search and verify ${graduates.length} UG & PG degree recipients of NIT Patna (Ph.D. scholars list will be updated soon).`}
           </p>
         </div>
       </section>
@@ -163,7 +165,13 @@ export default function GraduatesDirectoryClient({ data }: { data: any }) {
         <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-3">
           {[
             { id: "ALL", label: "All Candidates", count: graduates.length, icon: <GraduationCap className="w-4 h-4" /> },
-            { id: "PHD", label: "Ph.D. Scholars", count: graduates.filter(g => g.prog?.startsWith("Ph.D")).length, icon: <FlaskConical className="w-4 h-4" /> },
+            {
+              id: "PHD",
+              label: "Ph.D. Scholars",
+              count: graduates.filter(g => g.prog?.startsWith("Ph.D")).length,
+              badgeText: !/^\d+[\d,]*\+?$/.test(String(INSTITUTE_INFO.phdScholars ?? "").trim()) && graduates.filter(g => g.prog?.startsWith("Ph.D")).length === 0 ? "Updated Soon" : undefined,
+              icon: <FlaskConical className="w-4 h-4" />
+            },
             { id: "PG", label: "Postgraduates (M.Tech/M.Arch/MURP)", count: graduates.filter(g => ["M.Tech", "M.Arch", "MURP"].includes(g.prog)).length, icon: <BookOpen className="w-4 h-4" /> },
             { id: "UG", label: "Undergraduates (B.Tech/B.Arch)", count: graduates.filter(g => ["B.Tech", "B.Arch"].includes(g.prog)).length, icon: <Building2 className="w-4 h-4" /> },
             { id: "MEDALIST", label: "Gold Medalists", count: graduates.filter(isMedalist).length, icon: <Medal className="w-4 h-4" /> },
@@ -183,9 +191,9 @@ export default function GraduatesDirectoryClient({ data }: { data: any }) {
               {tab.icon}
               <span>{tab.label}</span>
               <span className={`text-[10px] px-2 py-0.5 rounded-full font-extrabold ${
-                selectedCategory === tab.id ? "bg-white/20 text-white" : "bg-slate-100 text-slate-600"
+                selectedCategory === tab.id ? "bg-white/20 text-white" : tab.badgeText ? "bg-amber-100 text-amber-800" : "bg-slate-100 text-slate-600"
               }`}>
-                {tab.count}
+                {tab.badgeText || tab.count}
               </span>
             </button>
           ))}
@@ -273,9 +281,15 @@ export default function GraduatesDirectoryClient({ data }: { data: any }) {
         ) : filteredGraduates.length === 0 ? (
           <div className="bg-white rounded-3xl p-14 text-center border border-slate-200 space-y-3">
             <GraduationCap className="w-12 h-12 text-slate-300 mx-auto" />
-            <h3 className="text-lg font-bold text-slate-800">No degree recipients found</h3>
+            <h3 className="text-lg font-bold text-slate-800">
+              {selectedCategory === "PHD" && !/^\d+[\d,]*\+?$/.test(String(INSTITUTE_INFO.phdScholars ?? "").trim())
+                ? "Ph.D. Scholars — Updated Soon"
+                : "No degree recipients found"}
+            </h3>
             <p className="text-xs text-slate-500 max-w-sm mx-auto">
-              Try adjusting your search query, department filter, or degree category.
+              {selectedCategory === "PHD" && !/^\d+[\d,]*\+?$/.test(String(INSTITUTE_INFO.phdScholars ?? "").trim())
+                ? "The official list of Ph.D. scholars for this convocation is not finalized yet and will be updated soon."
+                : "Try adjusting your search query, department filter, or degree category."}
             </p>
           </div>
         ) : (

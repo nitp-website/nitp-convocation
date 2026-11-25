@@ -42,7 +42,7 @@ export default async function Home() {
         <ConvocationGallery />
 
         {/* 11. Help Desk & FAQ Section */}
-        <HelpDeskSection />
+        {/* <HelpDeskSection /> */}
       </main>
 
       {/* 12. Institutional Footer */}

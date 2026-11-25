@@ -77,11 +77,6 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href={year === "2026" ? "/notices" : `/${year}/notices`} className="hover:text-white transition-colors duration-200">
-                  Notices &amp; Circulars
-                </Link>
-              </li>
-              <li>
                 <Link href={year === "2026" ? "/dignitaries" : `/${year}/dignitaries`} className="hover:text-white transition-colors duration-200">
                   Dignitaries on Dais &amp; Committees
                 </Link>
@@ -93,7 +88,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link href={year === "2026" ? "/graduates" : `/${year}/graduates`} className="hover:text-white transition-colors duration-200">
-                  Graduate &amp; Ph.D. Directory ({INSTITUTE_INFO.totalGraduates || 0})
+                  Graduate Directory ({INSTITUTE_INFO.totalGraduates || 0})
                 </Link>
               </li>
             </ul>
@@ -106,17 +101,17 @@ export default function Footer() {
             </h5>
             <ul className="space-y-2.5 text-[13px] text-slate-400 font-medium">
               <li>
-                <Link href={year === "2024" ? "/2024#schedule" : "/#schedule"} className="hover:text-white transition-colors duration-200">
+                <Link href={year === "2026" ? "/#schedule" : `/${year}#schedule`} className="hover:text-white transition-colors duration-200">
                   Order of Ceremony &amp; Timetable
                 </Link>
               </li>
               <li>
-                <Link href={year === "2024" ? "/2024#helpdesk" : "/#helpdesk"} className="hover:text-white transition-colors duration-200">
+                <Link href={year === "2026" ? "/#helpdesk" : `/${year}#helpdesk`} className="hover:text-white transition-colors duration-200">
                   Contact &amp; Support
                 </Link>
               </li>
               <li>
-                <Link href={year === "2024" ? "/2024#gallery" : "/#gallery"} className="hover:text-white transition-colors duration-200">
+                <Link href={year === "2026" ? "/#gallery" : `/${year}#gallery`} className="hover:text-white transition-colors duration-200">
                   Event Gallery
                 </Link>
               </li>

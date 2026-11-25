@@ -127,15 +127,15 @@ export async function getConvocationData(requestedYear?: string) {
               id: String(item.id),
               title: item.title,
               date: formattedDate || localMatch?.date || "Recent",
-              category: item.notice_sub_type || localMatch?.category || "Official Circular",
+              category: item.notice_sub_type || localMatch?.category || undefined,
               isNew: Boolean(item.is_new ?? true),
               isUrgent: Boolean(item.important),
-              summary: item.additional_title || localMatch?.summary || item.title,
+              summary: item.additional_title || undefined,
               fileUrl,
               isExternal,
-              actionLabel: localMatch?.actionLabel || item.attachments?.[0]?.caption,
-              signedBy: item.email ? `Convocation Cell (${item.email})` : (localMatch?.signedBy || "Registrar & Convocation Secretariat"),
-              referenceNo: `NITP/CONV/${String(item.id).slice(-4)}`
+              actionLabel: item.attachments?.[0]?.caption || localMatch?.actionLabel || undefined,
+              signedBy: localMatch?.signedBy || undefined,
+              referenceNo: localMatch?.referenceNo || undefined
             };
           });
 

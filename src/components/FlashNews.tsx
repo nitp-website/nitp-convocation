@@ -37,7 +37,7 @@ export default function FlashNews() {
   const awardsLink = isCurrentYear ? "/awards" : `/${year}/awards`;
 
   const newsItems: { title: string; link: string; isExternal?: boolean }[] = [
-    { title: `${INSTITUTE_INFO.editionRoman || "Convocation"} - Scheduled for ${INSTITUTE_INFO.date} at Main Campus.`, link: scheduleLink },
+    { title: `${INSTITUTE_INFO.editionRoman || "Convocation"} - Scheduled for ${INSTITUTE_INFO.date} at ${INSTITUTE_INFO.venue || "Main Campus"}.`, link: scheduleLink },
   ];
   if (INSTITUTE_INFO.registrationUrl) {
     newsItems.unshift({
@@ -53,9 +53,9 @@ export default function FlashNews() {
     });
   }
   if (chiefGuest) {
-    if (chiefGuest.designation === "Announcement Forthcoming") {
+    if (chiefGuest.designation === "Announcement Forthcoming" || chiefGuest.designation === "Updated Soon") {
       newsItems.push({
-        title: `Distinguished Chief Guest for ${INSTITUTE_INFO.editionRoman || "XV Convocation"} to be announced soon.`,
+        title: `Distinguished Chief Guest for ${INSTITUTE_INFO.editionRoman || "XV Convocation"} to be updated soon.`,
         link: dignitariesLink
       });
     } else {
@@ -77,8 +77,11 @@ export default function FlashNews() {
       link: graduatesLink
     });
   } else if (INSTITUTE_INFO.totalGraduates) {
+    const hasPhdCount = /^\d+[\d,]*\+?$/.test(String(INSTITUTE_INFO.phdScholars ?? "").trim());
     newsItems.push({
-      title: `${INSTITUTE_INFO.totalGraduates} Degree Recipients & ${INSTITUTE_INFO.phdScholars || 0} Ph.D. Scholars directory now searchable online.`,
+      title: hasPhdCount
+        ? `${INSTITUTE_INFO.totalGraduates} Degree Recipients & ${INSTITUTE_INFO.phdScholars} Ph.D. Scholars directory now searchable online.`
+        : `${INSTITUTE_INFO.totalGraduates} UG & PG Degree Recipients directory now searchable online (Ph.D. scholars updated soon).`,
       link: graduatesLink
     });
   }

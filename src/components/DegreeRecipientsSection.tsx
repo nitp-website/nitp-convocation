@@ -44,7 +44,9 @@ export default function DegreeRecipientsSection() {
     {
       label: "TOTAL GRADUATES",
       value: INSTITUTE_INFO.totalGraduates,
-      subtext: "Conferred Across 11 Departments",
+      subtext: isNumeric(INSTITUTE_INFO.phdScholars)
+        ? "Conferred Across 11 Departments"
+        : "UG & PG Published • Ph.D. Updated Soon",
       icon: <Users className="w-6 h-6" />,
       numericBadge: `${INSTITUTE_INFO.totalGraduates || 0} Recipients`,
       pendingBadge: "Class of 2026"
@@ -123,9 +125,11 @@ export default function DegreeRecipientsSection() {
             className="inline-flex items-center space-x-2 bg-blue-700 hover:bg-blue-800 text-white font-bold text-sm px-7 py-3.5 rounded-2xl shadow-lg shadow-blue-700/20 hover:shadow-xl transition-all duration-200 cursor-pointer"
           >
             <span>
-              {INSTITUTE_INFO.isUpcoming 
-                ? "Browse Graduate Directory (Coming Soon)" 
-                : `Browse Full ${INSTITUTE_INFO.totalGraduates || 0} Graduate & Scholar Directory`}
+              {INSTITUTE_INFO.isUpcoming
+                ? "Browse Graduate Directory (Coming Soon)"
+                : isNumeric(INSTITUTE_INFO.phdScholars)
+                ? `Browse Full ${INSTITUTE_INFO.totalGraduates || 0} Graduate & Scholar Directory`
+                : `Browse ${INSTITUTE_INFO.totalGraduates || 0} UG & PG Graduate Directory`}
             </span>
             <ArrowRight className="w-4 h-4" />
           </Link>
