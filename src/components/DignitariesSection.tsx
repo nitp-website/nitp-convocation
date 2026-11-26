@@ -24,6 +24,9 @@ export default function DignitariesSection() {
     d.badge === 'Director' || d.badge === 'Chief Academic Officer' || d.name === 'Prof. Pradip Kumar Jain'
   );
   const dignitariesList = [chiefGuest, chair, dir].filter(Boolean);
+  const toDignitarySlug = (name: string) =>
+    (name || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+
   return (
     <section id="dignitaries" className="pt-20 sm:pt-24 pb-20 sm:pb-24 bg-[#F8FAFC] text-slate-900 border-t border-slate-200/50">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -72,7 +75,7 @@ export default function DignitariesSection() {
               </div>
 
               <Link 
-                href={currentYear === "2026" ? "/dignitaries" : `/${currentYear}/dignitaries`}
+                href={`${currentYear === "2026" ? "/dignitaries" : `/${currentYear}/dignitaries`}?profile=${toDignitarySlug(person.name)}`}
                 className="w-full py-2 bg-slate-50 hover:bg-blue-50 hover:text-blue-700 text-slate-600 text-xs font-bold uppercase tracking-wider rounded-xl transition-colors border border-slate-200 cursor-pointer block"
               >
                 View Dignitary Profile

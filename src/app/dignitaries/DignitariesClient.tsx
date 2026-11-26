@@ -1,9 +1,9 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState, useEffect, useMemo, useCallback, useSyncExternalStore } from "react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import { Shield, Building, Users, ChevronDown, ChevronUp } from "lucide-react";
+import { Shield, Building, Users, ChevronDown, ChevronUp, ExternalLink, X } from "lucide-react";
 
 interface Dignitary {
   name: string;
@@ -13,6 +13,8 @@ interface Dignitary {
   image: string;
   badge: string;
   highlight?: boolean;
+  bio?: string[];
+  profileUrl?: string;
 }
 
 interface Dean {
@@ -20,12 +22,51 @@ interface Dean {
   designation: string;
 }
 
+const toDignitarySlug = (name: string) =>
+  (name || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+
+const subscribeToPopstate = (onChange: () => void) => {
+  window.addEventListener("popstate", onChange);
+  return () => window.removeEventListener("popstate", onChange);
+};
+const getClientProfileSlug = () => new URLSearchParams(window.location.search).get("profile");
+const getServerProfileSlug = () => null;
+
 export default function DignitariesPageClient({ data }: { data: { year?: string; dignitaries: Dignitary[]; info: { INSTITUTE_INFO: { edition?: string; date?: string; bihtaCampus?: string } }; committees: { committees: any[]; deans: Dean[] } } }) {
-  const ALL_DIGNITARIES: Dignitary[] = data.dignitaries || [];
+  const ALL_DIGNITARIES: Dignitary[] = useMemo(() => data.dignitaries || [], [data.dignitaries]);
   const administrativeDeans: Dean[] = data.committees?.deans || [];
   const commiteesList = data.committees?.committees || [];
 
   const [expandedCommittee, setExpandedCommittee] = useState<string | null>(commiteesList[0]?.id || "management");
+  const [manualDignitary, setManualDignitary] = useState<Dignitary | null>(null);
+  const [dismissedUrlSlug, setDismissedUrlSlug] = useState<string | null>(null);
+
+  const urlProfileSlug = useSyncExternalStore(subscribeToPopstate, getClientProfileSlug, getServerProfileSlug);
+
+  const urlMatchedDignitary = useMemo(() => {
+    if (!urlProfileSlug || urlProfileSlug === dismissedUrlSlug) return null;
+    return (
+      ALL_DIGNITARIES.find(
+        (p) => toDignitarySlug(p.name) === urlProfileSlug && ((p.bio && p.bio.length > 0) || Boolean(p.profileUrl))
+      ) || null
+    );
+  }, [ALL_DIGNITARIES, urlProfileSlug, dismissedUrlSlug]);
+
+  const selectedDignitary = manualDignitary || urlMatchedDignitary;
+
+  const closeDignitaryModal = useCallback(() => {
+    setManualDignitary(null);
+    if (urlProfileSlug) setDismissedUrlSlug(urlProfileSlug);
+  }, [urlProfileSlug]);
+
+  useEffect(() => {
+    if (!selectedDignitary) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") closeDignitaryModal();
+    };
+    document.addEventListener("keydown", onKeyDown);
+    return () => document.removeEventListener("keydown", onKeyDown);
+  }, [selectedDignitary, closeDignitaryModal]);
 
   return (
     <div className="min-h-screen bg-[#FBF9F5] flex flex-col font-sans text-slate-900">
@@ -51,28 +92,41 @@ export default function DignitariesPageClient({ data }: { data: { year?: string;
 
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {ALL_DIGNITARIES.map((person: any, idx: any) => (
-              <div
-                key={idx}
-                className="bg-white rounded-3xl shadow-sm border border-slate-200/90 p-7 flex flex-col items-center text-center relative hover:shadow-xl hover:border-amber-400/60 transition-all duration-200 group overflow-hidden"
-              >
+            {ALL_DIGNITARIES.map((person: Dignitary, idx: number) => {
+              const hasProfile = Boolean((person.bio && person.bio.length > 0) || person.profileUrl);
+              return (
+                <div
+                  key={idx}
+                  className="bg-white rounded-3xl shadow-sm border border-slate-200/90 p-7 flex flex-col justify-between items-center text-center relative hover:shadow-xl hover:border-amber-400/60 transition-all duration-200 group overflow-hidden"
+                >
+                  <div className="w-full flex flex-col items-center">
+                    {/* Official Photo from Souvenir */}
+                    <div className="relative w-32 h-36 rounded-2xl overflow-hidden bg-slate-100 mb-5 border-2 border-amber-300/80 shadow-md group-hover:scale-105 transition-transform">
+                      <img
+                        src={person.image}
+                        alt={person.name}
+                        className="w-full h-full object-cover object-top"
+                      />
+                    </div>
 
-                
-                {/* Official Photo from Souvenir */}
-                <div className="relative w-32 h-36 rounded-2xl overflow-hidden bg-slate-100 mb-5 border-2 border-amber-300/80 shadow-md group-hover:scale-105 transition-transform">
-                  <img
-                    src={person.image}
-                    alt={person.name}
-                    className="w-full h-full object-cover object-top"
-                  />
+                    <h3 className="text-xl font-bold font-serif text-slate-900 mb-1 leading-snug">{person.name}</h3>
+                    <p className="text-xs font-bold text-amber-800 mb-1">{person.designation}</p>
+                    <p className="text-xs text-slate-600 font-medium">{person.role}</p>
+                    <p className="text-[11px] text-slate-400 mt-2">{person.org}</p>
+                  </div>
+
+                  {hasProfile && (
+                    <button
+                      type="button"
+                      onClick={() => setManualDignitary(person)}
+                      className="mt-6 w-full min-h-[40px] py-2 px-4 bg-slate-50 hover:bg-blue-50 hover:text-blue-700 text-slate-600 text-xs font-bold uppercase tracking-wider rounded-xl transition-colors border border-slate-200 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+                    >
+                      View Dignitary Profile
+                    </button>
+                  )}
                 </div>
-
-                <h3 className="text-xl font-bold font-serif text-slate-900 mb-1 leading-snug">{person.name}</h3>
-                <p className="text-xs font-bold text-amber-800 mb-1">{person.designation}</p>
-                <p className="text-xs text-slate-600 font-medium">{person.role}</p>
-                <p className="text-[11px] text-slate-400 mt-2">{person.org}</p>
-              </div>
-            ))}
+              );
+            })}
           </div>
         </section>
 
@@ -239,6 +293,92 @@ export default function DignitariesPageClient({ data }: { data: { year?: string;
           </section>
         )}
       </main>
+
+      {/* Dignitary Profile Modal */}
+      {selectedDignitary && (
+        <div
+          className="fixed inset-0 z-50 bg-black/70 backdrop-blur-sm flex items-center justify-center p-4 animate-in fade-in duration-200"
+          onClick={closeDignitaryModal}
+        >
+          <div
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="dignitary-modal-title"
+            className="bg-white rounded-3xl max-w-2xl w-full border border-slate-200 shadow-2xl overflow-hidden animate-in zoom-in-95 duration-200 flex flex-col max-h-[90vh]"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <div className="bg-gradient-to-r from-slate-900 via-blue-950 to-slate-900 text-white p-6 relative">
+              <button
+                type="button"
+                onClick={closeDignitaryModal}
+                aria-label="Close dignitary profile"
+                className="absolute top-5 right-5 w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition-colors cursor-pointer"
+              >
+                <X className="w-4 h-4" aria-hidden="true" />
+              </button>
+
+              <div className="flex flex-col sm:flex-row items-center sm:items-start gap-5 pr-8">
+                <div className="w-24 h-28 rounded-2xl overflow-hidden bg-slate-100 shrink-0 border-2 border-amber-400 shadow-md">
+                  <img
+                    src={selectedDignitary.image}
+                    alt={selectedDignitary.name}
+                    className="w-full h-full object-cover object-top"
+                  />
+                </div>
+                <div className="text-center sm:text-left space-y-1">
+                  {selectedDignitary.badge && (
+                    <span className="inline-block px-2.5 py-0.5 rounded-md text-[10px] font-bold uppercase tracking-wider bg-amber-400/20 text-amber-200 border border-amber-400/30">
+                      {selectedDignitary.badge}
+                    </span>
+                  )}
+                  <h3 id="dignitary-modal-title" className="text-2xl font-serif font-bold text-white leading-snug">
+                    {selectedDignitary.name}
+                  </h3>
+                  <p className="text-xs sm:text-sm font-semibold text-amber-300">
+                    {selectedDignitary.designation}
+                  </p>
+                  <p className="text-xs text-blue-200">
+                    {selectedDignitary.role} &bull; {selectedDignitary.org}
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div className="p-6 sm:p-8 overflow-y-auto space-y-4 text-sm text-slate-700 leading-relaxed">
+              {selectedDignitary.bio && selectedDignitary.bio.length > 0 ? (
+                selectedDignitary.bio.map((para, i) => (
+                  <p key={i}>{para}</p>
+                ))
+              ) : (
+                <p className="text-slate-600">
+                  Official profile available via the external link below.
+                </p>
+              )}
+
+              <div className="pt-4 border-t border-slate-100 flex flex-wrap items-center justify-end gap-2.5">
+                {selectedDignitary.profileUrl && (
+                  <a
+                    href={selectedDignitary.profileUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 min-h-[40px] px-4 py-2 rounded-xl bg-blue-700 hover:bg-blue-800 text-white font-semibold text-xs transition-colors"
+                  >
+                    <span>Official Profile</span>
+                    <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
+                  </a>
+                )}
+                <button
+                  type="button"
+                  onClick={closeDignitaryModal}
+                  className="min-h-[40px] px-5 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-semibold text-xs transition-colors cursor-pointer"
+                >
+                  Close
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
 
       {/* Footer */}
       <Footer />

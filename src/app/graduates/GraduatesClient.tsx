@@ -28,6 +28,14 @@ interface Graduate {
   image?: string | null;
 }
 
+const DEFAULT_GRADUATE_IMAGE = "/images/default_graduate.png";
+
+const handleImageError = (e: React.SyntheticEvent<HTMLImageElement>) => {
+  if (!e.currentTarget.src.endsWith(DEFAULT_GRADUATE_IMAGE)) {
+    e.currentTarget.src = DEFAULT_GRADUATE_IMAGE;
+  }
+};
+
 export default function GraduatesDirectoryClient({ data }: { data: any }) {
   const { INSTITUTE_INFO } = data.info;
 
@@ -314,8 +322,10 @@ export default function GraduatesDirectoryClient({ data }: { data: any }) {
                   <div className="flex items-start space-x-4 mb-4">
                     <div className="w-16 h-20 rounded-2xl overflow-hidden bg-slate-100 shrink-0 border-2 border-amber-300/80 shadow-sm group-hover:scale-105 transition-transform">
                       <img 
-                        src="/images/default_graduate.png" 
-                        alt=""
+                        src={student.image || DEFAULT_GRADUATE_IMAGE}
+                        alt={student.image ? student.name : ""}
+                        loading="lazy"
+                        onError={handleImageError}
                         className="w-full h-full object-cover object-top"
                       />
                     </div>
@@ -418,8 +428,9 @@ export default function GraduatesDirectoryClient({ data }: { data: any }) {
             <div className="flex items-center space-x-5 pb-4 border-b border-slate-100">
               <div className="w-20 h-24 rounded-2xl overflow-hidden bg-slate-100 shrink-0 border-2 border-amber-400 shadow-md">
                 <img
-                  src="/images/default_graduate.png"
-                  alt=""
+                  src={selectedStudent.image || DEFAULT_GRADUATE_IMAGE}
+                  alt={selectedStudent.image ? selectedStudent.name : ""}
+                  onError={handleImageError}
                   className="w-full h-full object-cover object-top"
                 />
               </div>

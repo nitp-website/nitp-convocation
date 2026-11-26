@@ -17,6 +17,14 @@ import {
 
 type MedalCategory = "ALL" | "PRESIDENT" | "INSTITUTE" | "MERIT" | "BEST_GRAD" | "ENDOWMENT";
 
+const DEFAULT_GRADUATE_IMAGE = "/images/default_graduate.png";
+
+const handleImageError = (e: React.SyntheticEvent<HTMLImageElement>) => {
+  if (!e.currentTarget.src.endsWith(DEFAULT_GRADUATE_IMAGE)) {
+    e.currentTarget.src = DEFAULT_GRADUATE_IMAGE;
+  }
+};
+
 export default function AwardsPageClient({ data }: { data: any }) {
   const { medals } = data;
   const UG_GOLD_MEDALISTS = medals?.UG_GOLD_MEDALISTS || [];
@@ -166,8 +174,9 @@ export default function AwardsPageClient({ data }: { data: any }) {
                 <div className="bg-white rounded-2xl p-6 border border-amber-200/90 shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col sm:flex-row items-center sm:items-start gap-5 group">
                   <div className="w-24 h-28 rounded-2xl overflow-hidden bg-slate-100 shrink-0 border-2 border-amber-400 shadow-md group-hover:scale-105 transition-transform duration-200">
                     <img
-                      src={ugPresidentMedalist.image || "/images/default_graduate.png"}
+                      src={ugPresidentMedalist.image || DEFAULT_GRADUATE_IMAGE}
                       alt={ugPresidentMedalist.name}
+                      onError={handleImageError}
                       className="w-full h-full object-cover object-top"
                     />
                   </div>
@@ -194,8 +203,9 @@ export default function AwardsPageClient({ data }: { data: any }) {
                 <div className="bg-white rounded-2xl p-6 border border-amber-200/90 shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col sm:flex-row items-center sm:items-start gap-5 group">
                   <div className="w-24 h-28 rounded-2xl overflow-hidden bg-slate-100 shrink-0 border-2 border-amber-400 shadow-md group-hover:scale-105 transition-transform duration-200">
                     <img
-                      src={pgPresidentMedalist.image || "/images/default_graduate.png"}
+                      src={pgPresidentMedalist.image || DEFAULT_GRADUATE_IMAGE}
                       alt={pgPresidentMedalist.name}
+                      onError={handleImageError}
                       className="w-full h-full object-cover object-top"
                     />
                   </div>
@@ -294,8 +304,10 @@ export default function AwardsPageClient({ data }: { data: any }) {
                         <div className="flex items-center space-x-4 mb-4">
                           <div className="w-16 h-20 rounded-2xl overflow-hidden bg-slate-100 shrink-0 border-2 border-amber-300 shadow-sm group-hover:scale-105 transition-transform">
                             <img
-                              src={med.image || "/images/default_graduate.png"}
+                              src={med.image || DEFAULT_GRADUATE_IMAGE}
                               alt={med.name}
+                              loading="lazy"
+                              onError={handleImageError}
                               className="w-full h-full object-cover object-top"
                             />
                           </div>
@@ -341,8 +353,10 @@ export default function AwardsPageClient({ data }: { data: any }) {
                         <div className="flex items-center space-x-4 mb-4">
                           <div className="w-16 h-20 rounded-2xl overflow-hidden bg-slate-100 shrink-0 border-2 border-amber-300 shadow-sm group-hover:scale-105 transition-transform">
                             <img
-                              src={med.image || "/images/default_graduate.png"}
+                              src={med.image || DEFAULT_GRADUATE_IMAGE}
                               alt={med.name}
+                              loading="lazy"
+                              onError={handleImageError}
                               className="w-full h-full object-cover object-top"
                             />
                           </div>
@@ -397,8 +411,10 @@ export default function AwardsPageClient({ data }: { data: any }) {
                 >
                   <div className="w-20 h-24 rounded-2xl overflow-hidden bg-slate-100 shrink-0 border-2 border-indigo-400 shadow-sm group-hover:scale-105 transition-transform">
                     <img
-                      src={med.image || "/images/default_graduate.png"}
+                      src={med.image || DEFAULT_GRADUATE_IMAGE}
                       alt={med.name}
+                      loading="lazy"
+                      onError={handleImageError}
                       className="w-full h-full object-cover object-top"
                     />
                   </div>

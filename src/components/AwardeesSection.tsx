@@ -8,6 +8,14 @@ import { Award, Medal, ArrowRight } from "lucide-react";
 import { useConvocation } from "@/context/ConvocationContext";
 
 
+const DEFAULT_GRADUATE_IMAGE = "/images/default_graduate.png";
+
+const handleImageError = (e: React.SyntheticEvent<HTMLImageElement>) => {
+  if (!e.currentTarget.src.endsWith(DEFAULT_GRADUATE_IMAGE)) {
+    e.currentTarget.src = DEFAULT_GRADUATE_IMAGE;
+  }
+};
+
 export default function AwardeesSection() {
   const { data } = useConvocation();
   const pathname = usePathname();
@@ -114,6 +122,8 @@ export default function AwardeesSection() {
                         <img
                           src={awardee.image}
                           alt={awardee.name}
+                          loading="lazy"
+                          onError={handleImageError}
                           className="w-full h-full object-cover object-top"
                         />
                       ) : (

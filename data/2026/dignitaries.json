@@ -6,7 +6,13 @@
     "org": "Government of India",
     "image": "/images/souvenir/droupadi_murmu.png",
     "highlight": true,
-    "badge": "Visitor"
+    "badge": "Visitor",
+    "profileUrl": "https://www.presidentofindia.gov.in/Profile",
+    "bio": [
+      "Smt. Droupadi Murmu was sworn in as the 15th President of India on July 25, 2022. Prior to this, she served as the 9th Governor of the state of Jharkhand from 2015 to 2021.",
+      "Born on June 20, 1958, in Uparbeda in the Mayurbhanj district of Odisha, she graduated with a Bachelor of Arts degree in Political Science and Economics in 1979 from Ramadevi Women’s College, Bhubaneswar, and served across grassroots, legislative, ministerial, and gubernatorial offices.",
+      "Smt. Murmu has championed inclusive governance, women and girls' education, and the preservation of India’s cultural and linguistic diversity, including constitutional recognition of the Santali language."
+    ]
   },
   {
     "name": "Shri Narendra Modi",
@@ -15,7 +21,13 @@
     "org": "Government of India",
     "image": "/images/souvenir/narendra_modi.jpg",
     "highlight": true,
-    "badge": "Chief Patron"
+    "badge": "Chief Patron",
+    "profileUrl": "https://www.pmindia.gov.in/en/",
+    "bio": [
+      "Shri Narendra Modi was sworn-in as India’s Prime Minister for the third time on 9th June 2024, following the 2024 Parliamentary elections—marking his third consecutive term.",
+      "His leadership focuses on economic development, national security, and social welfare programmes.",
+      "Dedicated the 125-acre Bihta Campus of NIT Patna to the Nation on 4th October 2025."
+    ]
   },
   {
     "name": "Shri Pralhad Joshi",
@@ -24,7 +36,12 @@
     "org": "Government of India",
     "image": "/images/souvenir/prahlad_joshi.png",
     "highlight": true,
-    "badge": "Patron"
+    "badge": "Patron",
+    "bio": [
+      "Shri Pralhad Venkatesh Joshi serves as the Union Cabinet Minister of Education, Government of India, alongside his portfolios as Minister of Consumer Affairs, Food and Public Distribution and Minister of New and Renewable Energy.",
+      "Representing the Dharwad parliamentary constituency of Karnataka, he has been elected as a Member of Parliament to the Lok Sabha for five consecutive terms (14th through 18th Lok Sabha, 2004–present).",
+      "Born on November 27, 1962, in Vijayapur, Karnataka, he graduated with a B.A. from K.S. Arts College, Hubli (Karnataka University, Dharwad), and previously served as Union Minister of Parliamentary Affairs, Coal, and Mines (2019–2024)."
+    ]
   },
   {
     "name": "Hon’ble Chief Guest",
@@ -47,7 +64,11 @@
     "org": "NIT Patna & Eden Group",
     "image": "/images/souvenir/ashok_modi.jpg",
     "highlight": false,
-    "badge": "Chairperson, BOG"
+    "badge": "Chairperson, BOG",
+    "bio": [
+      "Shri Ashok Kumar Modi is a prolific entrepreneur and passionate social worker. In the face of several adversities, he founded Eden Group, a Real Estate developer of Kolkata in the year 1987. He is also into the business of High quality Tea Manufacturing in upper Assam for several decades. In the past, he has had valuable experience running many businesses like textile manufacturing and fan manufacturing.",
+      "More passionate about social work and nation building than even his businesses, he has mentored scores of social sector organizations and been a founding member of prominent NGO’s like Friends of Tribals Society (FTS) running about 80,000+ Ekal Vidyalaya in the interiors of Bharat."
+    ]
   },
   {
     "name": "Prof. Pradip Kumar Jain",
@@ -56,6 +77,12 @@
     "org": "NIT Patna",
     "image": "/images/souvenir/pradip_jain.jpg",
     "highlight": false,
-    "badge": "Director"
+    "badge": "Director",
+    "profileUrl": "https://nitp.ac.in/Institute/Director",
+    "bio": [
+      "Professor Pradip Kumar Jain is the Director of National Institute of Technology Patna since November 2017. A Professor of Electronics and Communication Engineering at IIT (BHU) Varanasi, he previously held administrative positions including Dean (Research and Development), Head of Electronics Engineering Department, Coordinator of the Centre of Research in Microwave Tubes, and Center of Advanced Study.",
+      "A well-known researcher in high-power RF and Microwave devices and circuits, Prof. Jain has executed collaborative R&D projects with CSIR, DRDO, DAE, DST, and MeitY, supervised one D.Sc., more than 35 Ph.D., and 75 M.Tech students, published over 250 papers in international journals, and holds 13 patents.",
+      "He also served as a Visiting Scientist at Pennsylvania State University and Massachusetts Institute of Technology (2007–2008), held additional charge as Director, IIIT Bhagalpur (July 2023 – June 2025), and is a Senior Member of IEEE and Fellow of IE, ISTE, VEDS, and IETE."
+    ]
   }
 ]

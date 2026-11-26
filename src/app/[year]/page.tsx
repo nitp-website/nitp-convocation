@@ -5,6 +5,7 @@ import React from "react";
 import Navbar from "@/components/Navbar";
 // import FlashNews from "@/components/FlashNews";
 import HeroSection from "@/components/HeroSection";
+import ConvocationBannerSection from "@/components/ConvocationBannerSection";
 import DignitariesSection from "@/components/DignitariesSection";
 import AwardeesSection from "@/components/AwardeesSection";
 import DegreeRecipientsSection from "@/components/DegreeRecipientsSection";
@@ -36,6 +37,7 @@ export default async function YearHomePage({
 
         <main className="flex-1">
           <HeroSection />
+          <ConvocationBannerSection />
           {/* <FlashNews /> */}
           <DignitariesSection />
           <AwardeesSection />

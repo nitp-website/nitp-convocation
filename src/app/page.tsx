@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import React from "react";
 import Navbar from "@/components/Navbar";
 import HeroSection from "@/components/HeroSection";
+import ConvocationBannerSection from "@/components/ConvocationBannerSection";
 import DignitariesSection from "@/components/DignitariesSection";
 import AwardeesSection from "@/components/AwardeesSection";
 import DegreeRecipientsSection from "@/components/DegreeRecipientsSection";
@@ -25,6 +26,9 @@ export default async function Home() {
       <main className="flex-1">
         {/* 2, 3, 4. Hero Section + Stats + Announcement Strip + Notice Board */}
         <HeroSection />
+
+        {/* Official Convocation Poster & QR Access */}
+        <ConvocationBannerSection />
 
         {/* Dignitaries */}
         <DignitariesSection />
