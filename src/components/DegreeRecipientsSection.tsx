@@ -34,19 +34,19 @@ export default function DegreeRecipientsSection() {
       pendingBadge: "M.Tech / M.Arch"
     },
     {
-      label: "DOCTORAL (Ph.D.)",
+      label: "DOCTORAL (PhD)",
       value: INSTITUTE_INFO.phdScholars,
       subtext: "Doctor of Philosophy Scholars",
       icon: <FlaskConical className="w-6 h-6" />,
       numericBadge: `${INSTITUTE_INFO.phdScholars || 0} Scholars`,
-      pendingBadge: "Ph.D. Research"
+      pendingBadge: "PhD Research"
     },
     {
       label: "TOTAL GRADUATES",
       value: INSTITUTE_INFO.totalGraduates,
       subtext: isNumeric(INSTITUTE_INFO.phdScholars)
         ? "Conferred Across 11 Departments"
-        : "UG & PG Published • Ph.D. Updated Soon",
+        : "UG & PG Published • PhD Updated Soon",
       icon: <Users className="w-6 h-6" />,
       numericBadge: `${INSTITUTE_INFO.totalGraduates || 0} Recipients`,
       pendingBadge: "Class of 2026"

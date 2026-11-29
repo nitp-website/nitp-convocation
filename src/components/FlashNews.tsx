@@ -80,8 +80,8 @@ export default function FlashNews() {
     const hasPhdCount = /^\d+[\d,]*\+?$/.test(String(INSTITUTE_INFO.phdScholars ?? "").trim());
     newsItems.push({
       title: hasPhdCount
-        ? `${INSTITUTE_INFO.totalGraduates} Degree Recipients & ${INSTITUTE_INFO.phdScholars} Ph.D. Scholars directory now searchable online.`
-        : `${INSTITUTE_INFO.totalGraduates} UG & PG Degree Recipients directory now searchable online (Ph.D. scholars updated soon).`,
+        ? `${INSTITUTE_INFO.totalGraduates} Degree Recipients & ${INSTITUTE_INFO.phdScholars} PhD Scholars directory now searchable online.`
+        : `${INSTITUTE_INFO.totalGraduates} UG & PG Degree Recipients directory now searchable online (PhD scholars updated soon).`,
       link: graduatesLink
     });
   }

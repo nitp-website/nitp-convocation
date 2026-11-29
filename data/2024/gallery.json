@@ -52,5 +52,23 @@
     "themeColor": "from-amber-700/80 to-orange-950/90",
     "svgScene": "medal",
     "image": null
+  },
+  {
+    "id": 7,
+    "title": "13th Convocation - Institutional Citation",
+    "category": "Ceremony Highlights",
+    "aspect": "aspect-[4/3]",
+    "themeColor": "from-slate-800/80 to-slate-950/90",
+    "svgScene": "citation",
+    "image": null
+  },
+  {
+    "id": 8,
+    "title": "13th Convocation - Lighting of the Ceremonial Lamp",
+    "category": "Inaugural Ceremony",
+    "aspect": "aspect-[4/3]",
+    "themeColor": "from-amber-700/80 to-slate-900/90",
+    "svgScene": "lamp",
+    "image": null
   }
 ]

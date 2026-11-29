@@ -4,14 +4,14 @@ import React, { useState, useEffect } from "react";
 import { 
   MapPin, 
   ShieldAlert, 
-  FileText,
-  Clock
+  FileText
 } from "lucide-react";
 import { useConvocation } from "@/context/ConvocationContext";
 
 export default function CeremonySchedule() {
   const { data } = useConvocation();
   const { INSTITUTE_INFO = {}, PROGRAMME_EVENTS = [] } = data?.info || {};
+  const hasSchedule = PROGRAMME_EVENTS.length > 0;
 
   const [modalOpen, setModalOpen] = useState(false);
 
@@ -45,15 +45,17 @@ export default function CeremonySchedule() {
             Day of the <span className="bg-gradient-to-r from-amber-400 via-orange-400 to-rose-400 bg-clip-text text-transparent">Ceremony</span>
           </h2>
           <p className="text-slate-300 text-sm sm:text-base leading-relaxed max-w-2xl">
-            Official order of ceremonial proceedings for graduating students, guests, and families attending the {(INSTITUTE_INFO?.edition || "Convocation").split(" ")[0]} Convocation at {venueName}, NIT Patna.
+            {hasSchedule
+              ? `Official order of ceremonial proceedings for graduating students, guests, and families attending the ${(INSTITUTE_INFO?.edition || "Convocation").split(" ")[0]} Convocation at ${venueName}, NIT Patna.`
+              : `Ceremony venue and reporting details for graduating students, guests, and families attending the ${(INSTITUTE_INFO?.edition || "Convocation").split(" ")[0]} Convocation at ${venueName}, NIT Patna.`}
           </p>
         </div>
 
-        {/* 2-Column Layout */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+        {/* Content Layout */}
+        <div className={hasSchedule ? "grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start" : "block"}>
           
-          {/* Left Column */}
-          <div className="lg:col-span-5 space-y-6">
+          {/* Venue, Date & Optional Schedule Summary Cards */}
+          <div className={hasSchedule ? "lg:col-span-5 space-y-6" : "grid grid-cols-1 md:grid-cols-2 gap-6"}>
             
             {/* 1. Venue Card */}
             <div className="bg-gradient-to-br from-white/10 to-white/5 backdrop-blur-md rounded-3xl p-6 sm:p-7 border border-white/15 shadow-xl hover:border-blue-400/40 transition-all">
@@ -93,23 +95,21 @@ export default function CeremonySchedule() {
             </div>
 
             {/* 3. Detailed Schedule Card */}
-            <div className="bg-gradient-to-br from-white/10 to-white/5 backdrop-blur-md rounded-3xl p-6 sm:p-7 border border-white/15 shadow-xl hover:border-rose-400/40 transition-all">
-              <div className="flex items-start space-x-4">
-                <div className="w-12 h-12 rounded-2xl bg-rose-500/20 border border-rose-400/40 flex items-center justify-center shrink-0">
-                  <FileText className="w-6 h-6 text-rose-400" aria-hidden="true" />
-                </div>
-                <div className="space-y-3 flex-1">
-                  <div>
-                    <span className="text-[10px] font-extrabold uppercase tracking-widest text-rose-300">
-                      DETAILED SCHEDULE
-                    </span>
-                    <p className="text-xs sm:text-sm text-slate-200 pt-1 leading-relaxed">
-                      {PROGRAMME_EVENTS.length > 0
-                        ? "Download or view the complete minute-by-minute ceremonial order as published in the Souvenir draft."
-                        : "Official ceremonial order and event timings will be updated soon."}
-                    </p>
+            {hasSchedule && (
+              <div className="bg-gradient-to-br from-white/10 to-white/5 backdrop-blur-md rounded-3xl p-6 sm:p-7 border border-white/15 shadow-xl hover:border-rose-400/40 transition-all">
+                <div className="flex items-start space-x-4">
+                  <div className="w-12 h-12 rounded-2xl bg-rose-500/20 border border-rose-400/40 flex items-center justify-center shrink-0">
+                    <FileText className="w-6 h-6 text-rose-400" aria-hidden="true" />
                   </div>
-                  {PROGRAMME_EVENTS.length > 0 ? (
+                  <div className="space-y-3 flex-1">
+                    <div>
+                      <span className="text-[10px] font-extrabold uppercase tracking-widest text-rose-300">
+                        DETAILED SCHEDULE
+                      </span>
+                      <p className="text-xs sm:text-sm text-slate-200 pt-1 leading-relaxed">
+                        Download or view the complete minute-by-minute ceremonial order as published in the Souvenir draft.
+                      </p>
+                    </div>
                     <button
                       type="button"
                       onClick={() => setModalOpen(true)}
@@ -117,21 +117,16 @@ export default function CeremonySchedule() {
                     >
                       <span>View Official Order</span>
                     </button>
-                  ) : (
-                    <span className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-amber-400/15 border border-amber-400/30 text-amber-300 text-xs font-bold">
-                      <Clock className="w-3.5 h-3.5" aria-hidden="true" />
-                      <span>Updated Soon</span>
-                    </span>
-                  )}
+                  </div>
                 </div>
               </div>
-            </div>
+            )}
 
           </div>
 
-          {/* Right Column: Glowing Timeline or Updated Soon State */}
-          <div className="lg:col-span-7">
-            {PROGRAMME_EVENTS.length > 0 ? (
+          {/* Right Column: Glowing Timeline */}
+          {hasSchedule && (
+            <div className="lg:col-span-7">
               <div className="relative pl-6 sm:pl-8 space-y-7 before:absolute before:left-[11px] sm:before:left-[15px] before:top-3 before:bottom-3 before:w-[2px] before:bg-gradient-to-b before:from-amber-400 before:via-blue-500 before:to-amber-500/20">
                 {PROGRAMME_EVENTS.slice(0, 7).map((item: any, idx: number) => (
                   <div key={idx} className="relative group">
@@ -153,23 +148,8 @@ export default function CeremonySchedule() {
                   </div>
                 ))}
               </div>
-            ) : (
-              <div className="bg-gradient-to-br from-white/10 to-white/5 backdrop-blur-md rounded-3xl p-8 sm:p-10 border border-white/15 shadow-xl text-center space-y-4">
-                <div className="w-14 h-14 rounded-2xl bg-amber-500/20 border border-amber-400/40 flex items-center justify-center mx-auto">
-                  <Clock className="w-7 h-7 text-amber-400" aria-hidden="true" />
-                </div>
-                <span className="inline-block px-3 py-1 rounded-full bg-amber-400/15 border border-amber-400/30 text-amber-300 text-xs font-extrabold uppercase tracking-widest">
-                  Updated Soon
-                </span>
-                <h3 className="text-2xl font-serif font-bold text-white">
-                  Ceremony Schedule &amp; Timings
-                </h3>
-                <p className="text-sm text-slate-300 max-w-md mx-auto leading-relaxed">
-                  The official minute-by-minute programme schedule and reporting timings for {INSTITUTE_INFO.date || "the ceremony"} will be updated soon.
-                </p>
-              </div>
-            )}
-          </div>
+            </div>
+          )}
 
         </div>
 

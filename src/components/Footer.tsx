@@ -102,7 +102,7 @@ export default function Footer() {
             <ul className="space-y-2.5 text-[13px] text-slate-400 font-medium">
               <li>
                 <Link href={year === "2026" ? "/#schedule" : `/${year}#schedule`} className="hover:text-white transition-colors duration-200">
-                  Order of Ceremony &amp; Timetable
+                  Ceremony Venue &amp; Date
                 </Link>
               </li>
               <li>

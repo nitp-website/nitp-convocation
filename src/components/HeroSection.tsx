@@ -5,6 +5,7 @@ import React from "react";
 import {
   Award,
   GraduationCap,
+  BookOpen,
   Users,
   Calendar,
   Clock,
@@ -71,46 +72,65 @@ export default function HeroSection() {
             </div>
 
             {/* Metric / Stat Cards */}
-            <div className="grid grid-cols-3 gap-3 sm:gap-4 max-w-xl">
-              {/* Card 1 */}
-              <div className="bg-white/80 backdrop-blur-xl rounded-2xl p-4 sm:p-5 text-center shadow-sm border border-slate-200/80 hover:shadow-md transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between">
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-3.5 max-w-2xl">
+              {/* Card 1: Convocation Edition */}
+              <div className="bg-white/80 backdrop-blur-xl rounded-2xl p-4 text-center shadow-sm border border-slate-200/80 hover:shadow-md transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between">
                 <div className="w-9 h-9 sm:w-10 sm:h-10 mx-auto mb-2 sm:mb-3 bg-blue-50 text-blue-700 rounded-xl flex items-center justify-center">
                   <Award className="w-5 h-5" aria-hidden="true" />
                 </div>
-                <div className="text-xl sm:text-3xl font-extrabold text-slate-900">
+                <div className="text-xl sm:text-2xl lg:text-3xl font-extrabold text-slate-900">
                   {INSTITUTE_INFO?.edition?.split(" ")[0]}
                 </div>
-                <div className="text-[11px] sm:text-xs font-semibold text-slate-500 uppercase tracking-wider mt-1">
+                <div className="text-[10px] sm:text-[11px] font-semibold text-slate-500 uppercase tracking-wider mt-1">
                   Convocation
                 </div>
               </div>
 
-              {/* Card 2 */}
-              <div className="bg-white/80 backdrop-blur-xl rounded-2xl p-4 sm:p-5 text-center shadow-sm border border-slate-200/80 hover:shadow-md transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between">
+              {/* Card 2: Undergraduates */}
+              <div className="bg-white/80 backdrop-blur-xl rounded-2xl p-4 text-center shadow-sm border border-slate-200/80 hover:shadow-md transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between">
                 <div className="w-9 h-9 sm:w-10 sm:h-10 mx-auto mb-2 sm:mb-3 bg-blue-50 text-blue-700 rounded-xl flex items-center justify-center">
                   <GraduationCap className="w-5 h-5" aria-hidden="true" />
                 </div>
-                {isNumeric(INSTITUTE_INFO?.totalGraduates) ? (
-                  <div className="text-xl sm:text-3xl font-extrabold text-slate-900 truncate">
-                    {INSTITUTE_INFO?.totalGraduates}
+                {isNumeric(INSTITUTE_INFO?.ugGraduates) ? (
+                  <div className="text-xl sm:text-2xl lg:text-3xl font-extrabold text-slate-900 truncate">
+                    {INSTITUTE_INFO?.ugGraduates}
                   </div>
                 ) : (
                   <div className="text-[11px] sm:text-xs font-bold text-slate-700 leading-tight py-1">
-                    {INSTITUTE_INFO?.totalGraduates || "Updated Soon"}
+                    {INSTITUTE_INFO?.ugGraduates || "Updated Soon"}
                   </div>
                 )}
-                <div className="text-[11px] sm:text-xs font-semibold text-slate-500 uppercase tracking-wider mt-1">
-                  Graduates
+                <div className="text-[10px] sm:text-[11px] font-semibold text-slate-500 uppercase tracking-wider mt-1">
+                  Undergraduates
                 </div>
               </div>
 
-              {/* Card 3 */}
-              <div className="bg-white/80 backdrop-blur-xl rounded-2xl p-4 sm:p-5 text-center shadow-sm border border-slate-200/80 hover:shadow-md transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between">
+              {/* Card 3: Postgraduates */}
+              <div className="bg-white/80 backdrop-blur-xl rounded-2xl p-4 text-center shadow-sm border border-slate-200/80 hover:shadow-md transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between">
+                <div className="w-9 h-9 sm:w-10 sm:h-10 mx-auto mb-2 sm:mb-3 bg-indigo-50 text-indigo-700 rounded-xl flex items-center justify-center">
+                  <BookOpen className="w-5 h-5" aria-hidden="true" />
+                </div>
+                {isNumeric(INSTITUTE_INFO?.pgGraduates) ? (
+                  <div className="text-xl sm:text-2xl lg:text-3xl font-extrabold text-slate-900 truncate">
+                    {INSTITUTE_INFO?.pgGraduates}
+                  </div>
+                ) : (
+                  <div className="text-[11px] sm:text-xs font-bold text-slate-700 leading-tight py-1">
+                    {INSTITUTE_INFO?.pgGraduates || "Updated Soon"}
+                  </div>
+                )}
+                <div className="text-[10px] sm:text-[11px] font-semibold text-slate-500 uppercase tracking-wider mt-1">
+                  Postgraduates
+                </div>
+              </div>
+
+              {/* Card 4: PhD Scholars */}
+              <div className="bg-white/80 backdrop-blur-xl rounded-2xl p-4 text-center shadow-sm border border-slate-200/80 hover:shadow-md transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between">
                 <div className="w-9 h-9 sm:w-10 sm:h-10 mx-auto mb-2 sm:mb-3 bg-amber-50 text-amber-700 rounded-xl flex items-center justify-center">
                   <Users className="w-5 h-5" aria-hidden="true" />
                 </div>
                 {isNumeric(INSTITUTE_INFO?.phdScholars) ? (
-                  <div className="text-xl sm:text-3xl font-extrabold text-slate-900 truncate">
+                  <div className="text-xl sm:text-2xl lg:text-3xl font-extrabold text-slate-900 truncate">
                     {INSTITUTE_INFO?.phdScholars}
                   </div>
                 ) : (
@@ -118,15 +138,15 @@ export default function HeroSection() {
                     {INSTITUTE_INFO?.phdScholars || "Updated Soon"}
                   </div>
                 )}
-                <div className="text-[11px] sm:text-xs font-semibold text-slate-500 tracking-wider mt-1">
-                  Ph.D. Scholars
+                <div className="text-[10px] sm:text-[11px] font-semibold text-slate-500 tracking-wider mt-1">
+                  PhD <span className="uppercase">Scholars</span>
                 </div>
               </div>
             </div>
 
             {/* Official Registration & Graduate Directory CTA */}
             {INSTITUTE_INFO?.registrationUrl && (
-              <div className="max-w-xl bg-white/95 backdrop-blur-xl rounded-2xl p-4 sm:p-5 border border-blue-200/80 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div className="max-w-2xl bg-white/95 backdrop-blur-xl rounded-2xl p-4 sm:p-5 border border-blue-200/80 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                 <div className="space-y-1 min-w-0">
                   <p className="text-sm font-bold text-slate-900 leading-snug">
                     15th Convocation Registration Link is active now.
@@ -150,7 +170,9 @@ export default function HeroSection() {
                     href={data.year === "2026" ? "/graduates" : `/${data.year}/graduates`}
                     className="inline-flex items-center justify-center gap-1.5 min-h-[44px] px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold text-xs sm:text-sm border border-slate-200 transition-colors focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-slate-700"
                   >
-                    <span>Directory</span>
+                    <span>
+                      Directory{isNumeric(INSTITUTE_INFO?.totalGraduates) ? ` (${INSTITUTE_INFO.totalGraduates})` : ""}
+                    </span>
                     <ArrowRight className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
                   </Link>
                 </div>

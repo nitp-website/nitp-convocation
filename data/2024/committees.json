@@ -3,31 +3,44 @@
   "deans": [
     {
       "name": "Dr. Asit Narayan",
-      "designation": "Registrar & Member Secretary, Senate & BOG"
+      "designation": "Registrar & Member Secretary, Senate & BOG",
+      "profileUrl": "https://www.nitp.ac.in/profile/registrar@nitp.ac.in"
     },
     {
       "name": "Prof. M.P. Singh",
-      "designation": "Dean (Academic)"
+      "designation": "Dean (Academic)",
+      "profileUrl": "https://www.nitp.ac.in/profile/mps@nitp.ac.in",
+      "image": "https://lh3.googleusercontent.com/d/1f2bFo1KIY1xF6MOmTAjM3gNYZcUySBaG=w320"
     },
     {
       "name": "Prof. Ramesh Kumar",
-      "designation": "Dean (Research & Consultancy)"
+      "designation": "Dean (Research & Consultancy)",
+      "profileUrl": "https://www.nitp.ac.in/profile/ramesh@nitp.ac.in",
+      "image": "https://lh3.googleusercontent.com/d/1SN6bi6oB4jTvya0mPtmEfrAs2WPjqmUI=w320"
     },
     {
       "name": "Prof. Prakash Chandra",
-      "designation": "Dean (Faculty Welfare)"
+      "designation": "Dean (Faculty Welfare)",
+      "profileUrl": "https://www.nitp.ac.in/profile/prakash@nitp.ac.in",
+      "image": "https://lh3.googleusercontent.com/d/1ZTd8RKh4GeeBHokdnK0q01hw2sqo9uXB=w320"
     },
     {
       "name": "Prof. Sanjeev Sinha",
-      "designation": "Dean (Planning & Development)"
+      "designation": "Dean (Planning & Development)",
+      "profileUrl": "https://www.nitp.ac.in/profile/sanjeev@nitp.ac.in",
+      "image": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/1774791993875-296d0eea67abcced.jpeg"
     },
     {
       "name": "Prof. Prabhat Kumar",
-      "designation": "Dean (Student Welfare) & Head - CCIS"
+      "designation": "Dean (Student Welfare) & Head - CCIS",
+      "profileUrl": "https://www.nitp.ac.in/profile/prabhat@nitp.ac.in",
+      "image": "https://lh3.googleusercontent.com/d/1Wo3brk1eLURvly3-gqn8-foUj9DmpU0h=w320"
     },
     {
       "name": "Dr. Sanjay Kumar",
-      "designation": "Dean (Outreach & Alumni Affairs)"
+      "designation": "Dean (Outreach & Alumni Affairs)",
+      "profileUrl": "https://www.nitp.ac.in/profile/sanjay@nitp.ac.in",
+      "image": "https://lh3.googleusercontent.com/d/1r6uJ6wh_QEE-gl_5gQIbm0QshKk0p9ox=w320"
     }
   ]
 }

@@ -123,10 +123,10 @@ export default function GraduatesDirectoryClient({ data }: { data: any }) {
           </h1>
           <p className="text-slate-300 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
             {INSTITUTE_INFO.isUpcoming
-              ? `Official searchable directory of degree recipients across Ph.D., Post-Graduate, and Under-Graduate programmes of NIT Patna (${data.year || "2026"}).`
+              ? `Official searchable directory of degree recipients across PhD, Post-Graduate, and Under-Graduate programmes of NIT Patna (${data.year || "2026"}).`
               : /^\d+[\d,]*\+?$/.test(String(INSTITUTE_INFO.phdScholars ?? "").trim())
-              ? `Search and verify all ${INSTITUTE_INFO.totalGraduates || graduates.length} degree recipients across Ph.D., Post-Graduate, and Under-Graduate programmes of NIT Patna.`
-              : `Search and verify ${graduates.length} UG & PG degree recipients of NIT Patna (Ph.D. scholars list will be updated soon).`}
+              ? `Search and verify all ${INSTITUTE_INFO.totalGraduates || graduates.length} degree recipients across PhD, Post-Graduate, and Under-Graduate programmes of NIT Patna.`
+              : `Search and verify ${graduates.length} UG & PG degree recipients of NIT Patna (PhD scholars list will be updated soon).`}
           </p>
         </div>
       </section>
@@ -146,7 +146,7 @@ export default function GraduatesDirectoryClient({ data }: { data: any }) {
                 Graduate Directory Coming Soon
               </h2>
               <p className="text-slate-600 max-w-xl mx-auto text-sm sm:text-base leading-relaxed">
-                The official directory of eligible degree recipients for B.Tech, B.Arch, M.Tech, MURP, and Ph.D. programmes for the {INSTITUTE_INFO.editionRoman || "15th Convocation"} ({data.year || "2026"}) is currently being compiled by the Academic Section. Verification instructions will be posted under Official Notices.
+                The official directory of eligible degree recipients for B.Tech, B.Arch, M.Tech, MURP, and PhD programmes for the {INSTITUTE_INFO.editionRoman || "15th Convocation"} ({data.year || "2026"}) is currently being compiled by the Academic Section. Verification instructions will be posted under Official Notices.
               </p>
             </div>
             
@@ -175,7 +175,7 @@ export default function GraduatesDirectoryClient({ data }: { data: any }) {
             { id: "ALL", label: "All Candidates", count: graduates.length, icon: <GraduationCap className="w-4 h-4" /> },
             {
               id: "PHD",
-              label: "Ph.D. Scholars",
+              label: "PhD Scholars",
               count: graduates.filter(g => g.prog?.startsWith("Ph.D")).length,
               badgeText: !/^\d+[\d,]*\+?$/.test(String(INSTITUTE_INFO.phdScholars ?? "").trim()) && graduates.filter(g => g.prog?.startsWith("Ph.D")).length === 0 ? "Updated Soon" : undefined,
               icon: <FlaskConical className="w-4 h-4" />
@@ -291,12 +291,12 @@ export default function GraduatesDirectoryClient({ data }: { data: any }) {
             <GraduationCap className="w-12 h-12 text-slate-300 mx-auto" />
             <h3 className="text-lg font-bold text-slate-800">
               {selectedCategory === "PHD" && !/^\d+[\d,]*\+?$/.test(String(INSTITUTE_INFO.phdScholars ?? "").trim())
-                ? "Ph.D. Scholars — Updated Soon"
+                ? "PhD Scholars — Updated Soon"
                 : "No degree recipients found"}
             </h3>
             <p className="text-xs text-slate-500 max-w-sm mx-auto">
               {selectedCategory === "PHD" && !/^\d+[\d,]*\+?$/.test(String(INSTITUTE_INFO.phdScholars ?? "").trim())
-                ? "The official list of Ph.D. scholars for this convocation is not finalized yet and will be updated soon."
+                ? "The official list of PhD scholars for this convocation is not finalized yet and will be updated soon."
                 : "Try adjusting your search query, department filter, or degree category."}
             </p>
           </div>
@@ -339,7 +339,7 @@ export default function GraduatesDirectoryClient({ data }: { data: any }) {
                             ? "bg-indigo-50 text-indigo-800 border border-indigo-200"
                             : "bg-blue-50 text-blue-800 border border-blue-200"
                         }`}>
-                          {student.prog?.startsWith("Ph.D") ? "Ph.D." : student.prog}
+                          {student.prog?.startsWith("Ph.D") ? "PhD" : student.prog}
                         </span>
                         <span className="text-xs font-mono font-bold text-slate-500">
                           {student.roll}
@@ -437,7 +437,7 @@ export default function GraduatesDirectoryClient({ data }: { data: any }) {
               
               <div className="space-y-1">
                 <span className="text-[10px] font-extrabold bg-blue-50 text-blue-800 px-2.5 py-1 rounded-md border border-blue-200">
-                  {selectedStudent.prog?.startsWith("Ph.D") ? "Ph.D." : selectedStudent.prog}
+                  {selectedStudent.prog?.startsWith("Ph.D") ? "PhD" : selectedStudent.prog}
                 </span>
                 <h3 id="graduate-modal-title" className="text-xl font-bold font-serif text-slate-900">
                   {selectedStudent.prog?.startsWith("Ph.D") && !selectedStudent.name.startsWith("Dr.") ? `Dr. ${selectedStudent.name}` : selectedStudent.name}

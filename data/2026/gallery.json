@@ -52,5 +52,23 @@
     "themeColor": "from-emerald-700/80 to-emerald-900/90",
     "svgScene": "hall",
     "image": null
+  },
+  {
+    "id": 7,
+    "title": "15th Convocation - Conferral of Honours",
+    "category": "Degree Presentation",
+    "aspect": "aspect-[4/3]",
+    "themeColor": "from-indigo-700/80 to-indigo-900/90",
+    "svgScene": "female_medal",
+    "image": null
+  },
+  {
+    "id": 8,
+    "title": "15th Convocation - Lighting of the Ceremonial Lamp",
+    "category": "Inaugural Ceremony",
+    "aspect": "aspect-[4/3]",
+    "themeColor": "from-amber-700/80 to-slate-900/90",
+    "svgScene": "lamp",
+    "image": null
   }
 ]

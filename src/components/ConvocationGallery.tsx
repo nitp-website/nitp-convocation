@@ -10,7 +10,7 @@ interface GalleryPhoto {
   category: string;
   aspect: string;
   themeColor: string;
-  svgScene: "medal" | "carpet" | "procession" | "podium" | "citation" | "female_medal" | "hall";
+  svgScene: "medal" | "carpet" | "procession" | "podium" | "citation" | "female_medal" | "hall" | "lamp";
   image?: string | null;
 }
 
@@ -279,6 +279,42 @@ function GalleryScene({ scene }: { scene: string; title?: string; isLarge?: bool
               ))}
             </g>
           ))}
+        </svg>
+      )}
+
+      {scene === "lamp" && (
+        <svg viewBox="0 0 400 300" className="w-full h-full object-cover">
+          <rect width="400" height="300" fill="#1E293B" />
+          {/* Ambient Glow Circles */}
+          <circle cx="200" cy="115" r="78" fill="#F59E0B" opacity="0.12" />
+          <circle cx="200" cy="115" r="46" fill="#FBBF24" opacity="0.18" />
+          {/* Header Label */}
+          <text x="200" y="45" fill="#FDE68A" fontSize="13" fontWeight="bold" textAnchor="middle" fontFamily="serif">
+            LIGHTING OF THE CEREMONIAL LAMP
+          </text>
+          {/* Brass Deepam Pedestal & Stand */}
+          <polygon points="155,270 245,270 230,250 170,250" fill="#B45309" />
+          <rect x="190" y="160" width="20" height="90" fill="#D97706" />
+          <circle cx="200" cy="195" r="14" fill="#F59E0B" />
+          <circle cx="200" cy="225" r="16" fill="#FBBF24" />
+          {/* Brass Lamp Bowl */}
+          <path d="M135 150 Q200 185 265 150 L245 168 Q200 180 155 168 Z" fill="#F59E0B" />
+          {/* Top Finial */}
+          <polygon points="196,122 204,122 208,155 192,155" fill="#D97706" />
+          {/* Multiple Flames */}
+          <path d="M150 148 Q144 128 152 118 Q160 128 154 148 Z" fill="#FBBF24" />
+          <path d="M250 148 Q242 128 250 118 Q258 128 252 148 Z" fill="#FBBF24" />
+          <path d="M200 118 Q190 92 200 78 Q210 92 200 118 Z" fill="#FDE68A" />
+          <circle cx="151" cy="137" r="4" fill="#FFFBEB" />
+          <circle cx="250" cy="137" r="4" fill="#FFFBEB" />
+          <circle cx="200" cy="102" r="5" fill="#FFFBEB" />
+          {/* Flanking Dignitary Silhouettes */}
+          <circle cx="85" cy="150" r="20" fill="#FDE68A" />
+          <path d="M55 300 C55 205 70 185 85 185 C100 185 115 205 115 300 Z" fill="#0F172A" />
+          <path d="M77 185 L77 280 L83 280 L83 185 Z M89 185 L89 280 L95 280 L95 185 Z" fill="#F59E0B" />
+          <circle cx="315" cy="150" r="20" fill="#FDE68A" />
+          <path d="M285 300 C285 205 300 185 315 185 C330 185 345 205 345 300 Z" fill="#0F172A" />
+          <path d="M307 185 L307 280 L313 280 L313 185 Z M319 185 L319 280 L325 280 L325 185 Z" fill="#DC2626" />
         </svg>
       )}
     </div>

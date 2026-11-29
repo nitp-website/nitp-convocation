@@ -8,145 +8,191 @@
           "slNo": 1,
           "name": "Prof. P. K. Jain",
           "designation": "Director",
-          "role": "Chairman"
+          "role": "Chairman",
+          "profileUrl": "https://www.nitp.ac.in/profile/pkjain@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1uHLAWL2-T5vA-QeUJyISAqSlRp7kyOeW=w320"
         },
         {
           "slNo": 2,
           "name": "Prof. M P Singh",
           "designation": "Professor (CSE) & Dean (Acad.)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/mps@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1f2bFo1KIY1xF6MOmTAjM3gNYZcUySBaG=w320"
         },
         {
           "slNo": 3,
           "name": "Prof. Ramesh Kumar",
           "designation": "Professor (EED) & Dean (R & C)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/ramesh@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1SN6bi6oB4jTvya0mPtmEfrAs2WPjqmUI=w320"
         },
         {
           "slNo": 4,
           "name": "Prof. Prakash Chandra",
           "designation": "Professor (MED) & Dean (FW)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/prakash@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1ZTd8RKh4GeeBHokdnK0q01hw2sqo9uXB=w320"
         },
         {
           "slNo": 5,
           "name": "Prof. Sanjeev Sinha",
           "designation": "Professor (CED) & Dean (P&D)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/sanjeev@nitp.ac.in",
+          "image": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/1774791993875-296d0eea67abcced.jpeg"
         },
         {
           "slNo": 6,
           "name": "Prof. Prabhat Kumar",
           "designation": "Professor (CSE) & Dean (SW)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/prabhat@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1Wo3brk1eLURvly3-gqn8-foUj9DmpU0h=w320"
         },
         {
           "slNo": 7,
           "name": "Dr. Sanjay Kumar",
           "designation": "Assoc. Professor (CED) & Dean (Alumni)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/sanjay@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1r6uJ6wh_QEE-gl_5gQIbm0QshKk0p9ox=w320"
         },
         {
           "slNo": 8,
           "name": "Prof. Samrat Mukherjee",
           "designation": "Professor (APME)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/samrat@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1lZlLuEiNG-dZ9vLED4VGk4gqkRqPNIfz=w320"
         },
         {
           "slNo": 9,
           "name": "Prof. Manoj Kumar",
           "designation": "Professor (Arch. & Planning)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/manoj@nitp.ac.in",
+          "image": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/notices/default/1791473212834-646d175231ea0094.jpeg"
         },
         {
           "slNo": 10,
           "name": "Prof. Anshuman Singh",
           "designation": "Professor (CED)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/asingh@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1rzRmDOfcCAqXuBJArVw0p4AxLi42MXhZ=w320"
         },
         {
           "slNo": 11,
           "name": "Prof. Sunita Kumari",
           "designation": "Professor (CED) & HoD",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/sunitafce@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/19bgEfHVqiudWw_t3DenXi_XIuPgvqJsI=w320"
         },
         {
           "slNo": 12,
           "name": "Prof. A R Quaff",
           "designation": "Professor (CED) & Associate Dean (Exam)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/arquaff@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/15W6UT6DAwHDjxUl8DVcXg57GeDg5DO0I=w320"
         },
         {
           "slNo": 13,
           "name": "Prof. A K Sinha",
           "designation": "Professor (CED)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/aksinha@nitp.ac.in"
         },
         {
           "slNo": 14,
           "name": "Prof. Baboo Rai",
           "designation": "Professor (CED)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/baboo.rai@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1lqzigSUVPgJaZuEApkYBSGPlZCvQJtPC=w320"
         },
         {
           "slNo": 15,
           "name": "Prof. L B Roy",
           "designation": "Professor (CED)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/lbroy@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1cF11AkpFUj7O29ChXXg8hTbo_r8tcNwS=w320"
         },
         {
           "slNo": 16,
           "name": "Prof. N S Maurya",
           "designation": "Professor (CED)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/nsmaurya@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1vdUT41BiOjGh33Fi854fIKz74g38d97C=w320"
         },
         {
           "slNo": 17,
           "name": "Prof. Ramakar Jha",
           "designation": "Professor (CED)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/rj@nitp.ac.in",
+          "image": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/1769997619482-68f86c67412470f8.jpg"
         },
         {
           "slNo": 18,
           "name": "Prof. S S Mishra",
           "designation": "Professor (CED)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/ssmishra@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1uC9S2_cKj8zJUKZP7-f3kUpwu1BpCXVT=w320"
         },
         {
           "slNo": 19,
           "name": "Prof. Pijush Samui",
           "designation": "Professor (CED)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/pijush@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1HvsePi58K0QZM1Hwe4NAeoW41lPFux-n=w320"
         },
         {
           "slNo": 20,
           "name": "Prof. Bharat Gupta",
           "designation": "Professor (ECE)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/bharat@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1sj6PJ0DyjOOMlZvfgerow2riwZonI9z0=w320"
         },
         {
           "slNo": 21,
           "name": "Prof. A.N. Sinha",
           "designation": "Professor (MED)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/ansinha@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1dJXSp4Ry0IntGfQbAK8YXLRdj07mdIbD=w320"
         },
         {
           "slNo": 22,
           "name": "Prof. Amit Kumar",
           "designation": "Professor (MED)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/amit@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1xtIowCLEmYuqGjoXD3gV_cMD5M8UHjK7=w320"
         },
         {
           "slNo": 23,
           "name": "Prof. Om Prakash",
           "designation": "Professor (MED)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/om.prakash@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1HX67ObtxAUjeU_reRjfR68O4ivAxNK7J=w320"
         },
         {
           "slNo": 24,
           "name": "Dr. Asit Narayan",
           "designation": "Registrar",
-          "role": "Convenor"
+          "role": "Convenor",
+          "profileUrl": "https://www.nitp.ac.in/profile/registrar@nitp.ac.in"
         }
       ]
     },
@@ -158,67 +204,86 @@
           "slNo": 1,
           "name": "Dr. Sanjay Kumar",
           "designation": "Associate Professor (CED) & Dean (Alumni)",
-          "role": "Convenor"
+          "role": "Convenor",
+          "profileUrl": "https://www.nitp.ac.in/profile/sanjay@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1r6uJ6wh_QEE-gl_5gQIbm0QshKk0p9ox=w320"
         },
         {
           "slNo": 2,
           "name": "Dr. Ajay Kumar",
           "designation": "Associate Professor (Arch & Plann.)",
-          "role": "Co-Convenor"
+          "role": "Co-Convenor",
+          "profileUrl": "https://www.nitp.ac.in/profile/arajay@nitp.ac.in"
         },
         {
           "slNo": 3,
           "name": "Dr. S. K. Mandal",
           "designation": "Associate Professor (Arch & Plann.)",
-          "role": "Co-Convenor"
+          "role": "Co-Convenor",
+          "profileUrl": "https://www.nitp.ac.in/profile/shailendra@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1h1nBszrFdiIEOP2OQPMMoBweMm3n9deQ=w320"
         },
         {
           "slNo": 4,
           "name": "Dr. Supriya Kumari",
           "designation": "Assistant Professor (Arch & Plann.)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/supriya.km24@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1uTP5JzJrrN6LK04rVMjQCMe7XezvUSKd=w320"
         },
         {
           "slNo": 5,
           "name": "Dr. Om Ji Shukla",
           "designation": "Assistant Professor (MED)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/omjishukla.me@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1DjE4O1KlfUzzXlRpSLQrw-CHzcB3eSbC=w320"
         },
         {
           "slNo": 6,
           "name": "Dr. Ravish Kumar",
           "designation": "Assistant Professor (Arch & Plann.)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/ravish@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1oSiVIXLO_163zhWZCw3k-FhWnruEzu8d=w320"
         },
         {
           "slNo": 7,
           "name": "Dr. Md. Danish",
           "designation": "Assistant Professor (Arch & Plann.)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/danish@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1Lqb78C4ae9tVFQwQzbFb4ic05nYMN8aQ=w320"
         },
         {
           "slNo": 8,
           "name": "Dr. Vineet Singh",
           "designation": "Assistant Professor (ECE)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/vineet.ec@nitp.ac.in",
+          "image": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/1770623073488-ba0a52c887c19741.jpg"
         },
         {
           "slNo": 9,
           "name": "Dr. Sanjeev Verma",
           "designation": "Assistant Professor (CST)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/sanjeev.ch@nitp.ac.in",
+          "image": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/1767869057308-edc1a176685fba01.jpg"
         },
         {
           "slNo": 10,
           "name": "Mr. Rajesh Kumar",
           "designation": "Deputy Registrar",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/dr.estb@nitp.ac.in"
         },
         {
           "slNo": 11,
           "name": "Mr. Shahzad Ahmad",
           "designation": "Assistant Registrar",
-          "role": "Coordinator"
+          "role": "Coordinator",
+          "profileUrl": "https://www.nitp.ac.in/profile/shahzad.ar@nitp.ac.in"
         }
       ]
     },
@@ -230,43 +295,55 @@
           "slNo": 1,
           "name": "Dr. Mukesh Kumar",
           "designation": "Assistant Professor (CSE)",
-          "role": "Convenor"
+          "role": "Convenor",
+          "profileUrl": "https://www.nitp.ac.in/profile/mukesh.kumar@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/11j7_vJET9V72HCUH9l7Tm8dv0XX-MK2G=w320"
         },
         {
           "slNo": 2,
           "name": "Dr. Rajan Agrahari",
           "designation": "Assistant Professor (ECE)",
-          "role": "Co-Convenor"
+          "role": "Co-Convenor",
+          "profileUrl": "https://www.nitp.ac.in/profile/rajan.ec@nitp.ac.in",
+          "image": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/notices/default/1794761743255-e07669724146966e.jpeg"
         },
         {
           "slNo": 3,
           "name": "Dr. Abhishek Kumar Bittu",
           "designation": "Assistant Professor (Arch. & Plng.)",
-          "role": "Co-Convenor"
+          "role": "Co-Convenor",
+          "profileUrl": "https://www.nitp.ac.in/profile/abhishek.ar@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1YGpRu1c2xxtQRHDhgaI7bDY038d3AUYc=w320"
         },
         {
           "slNo": 4,
           "name": "Dr. Lakshmi Kushwaha",
           "designation": "Assistant Professor (CST)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/lakshmi.ch@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1OWlKZLtnRVe3DfzgiGp75TdHRd9lCV5e=w320"
         },
         {
           "slNo": 5,
           "name": "Mr. Sunny Chaudhary",
           "designation": "Assistant Registrar",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/sunny@nitp.ac.in"
         },
         {
           "slNo": 6,
           "name": "Mr. Nitin Kumar Meena",
           "designation": "Supdt.",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/nitin.sup@nitp.ac.in",
+          "image": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/notices/default/1795409261778-52365159d8d93bde.jpg"
         },
         {
           "slNo": 7,
           "name": "Mr. Prince Kumar",
           "designation": "Assistant Registrar",
-          "role": "Coordinator"
+          "role": "Coordinator",
+          "profileUrl": "https://www.nitp.ac.in/profile/prince.ar@nitp.ac.in"
         }
       ]
     },
@@ -278,31 +355,39 @@
           "slNo": 1,
           "name": "Prof. Prakash Chandra",
           "designation": "Professor (MED)",
-          "role": "Convenor"
+          "role": "Convenor",
+          "profileUrl": "https://www.nitp.ac.in/profile/prakash@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1ZTd8RKh4GeeBHokdnK0q01hw2sqo9uXB=w320"
         },
         {
           "slNo": 2,
           "name": "Prof. Samrat Mukherjee",
           "designation": "Professor (APME)",
-          "role": "Co-Convenor"
+          "role": "Co-Convenor",
+          "profileUrl": "https://www.nitp.ac.in/profile/samrat@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1lZlLuEiNG-dZ9vLED4VGk4gqkRqPNIfz=w320"
         },
         {
           "slNo": 3,
           "name": "Dr. Sunil Singh Rana",
           "designation": "Assistant Professor (MED)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/sunilsingh.me@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1bfXS6bavQgnaZaTquPubkWRA_eLS6_ul=w320"
         },
         {
           "slNo": 4,
           "name": "Mr. J. P. Sharma",
           "designation": "Assistant Registrar",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/jpsharma@nitp.ac.in"
         },
         {
           "slNo": 5,
           "name": "Mr. Shahzad Ahmad",
           "designation": "Assistant Registrar",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/shahzad.ar@nitp.ac.in"
         }
       ]
     },
@@ -314,115 +399,144 @@
           "slNo": 1,
           "name": "Dr. Bikash Chandra Sahana",
           "designation": "Assoc. Professor (ECE)",
-          "role": "Convener"
+          "role": "Convener",
+          "profileUrl": "https://www.nitp.ac.in/profile/sahana@nitp.ac.in"
         },
         {
           "slNo": 2,
           "name": "Dr. Chetan Kumar Hirwani",
           "designation": "Asstt. Professor (MED)",
-          "role": "Co-Convenor"
+          "role": "Co-Convenor",
+          "profileUrl": "https://www.nitp.ac.in/profile/chetank.me@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1j8Oos7Y4-HxvuGFymoo-yZ8SC9Z4TStT=w320"
         },
         {
           "slNo": 3,
           "name": "Dr. Banavath Balaji Naik",
           "designation": "Asstt. Professor (CSE)",
-          "role": "Co-Convenor"
+          "role": "Co-Convenor",
+          "profileUrl": "https://www.nitp.ac.in/profile/balaji.cs@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1Abn5VMv4oWnpUYyNtO_j-mrh5YBNzD-C=w320"
         },
         {
           "slNo": 4,
           "name": "Dr. Golak Bihari Mahanta",
           "designation": "Asstt. Professor (MAE)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/golak.mae@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1tod_tWcKHcvKSB3RPBUw24wgYOYHltKF=w320"
         },
         {
           "slNo": 5,
           "name": "Dr. Ankur Chaurasia",
           "designation": "Asstt. Professor (AP&ME)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/ankur.ph@nitp.ac.in",
+          "image": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/1786815414302-2d3a0c13b9909615.png"
         },
         {
           "slNo": 6,
           "name": "Dr. Sumit",
           "designation": "Asstt. Professor (MAE)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/sumit.mae@nitp.ac.in",
+          "image": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/1789655475781-c3296e1b5a455057.jpg"
         },
         {
           "slNo": 7,
           "name": "Dr. Shiv Shankar Kumar",
           "designation": "Assistant Professor (CED)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/k.shiv.ce@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1_SJv2Lp-CyTDfUHXvAWMyZf0mz6FQfNH=w320"
         },
         {
           "slNo": 8,
           "name": "Prof. M. P. Singh",
           "designation": "Professor (CSE) & Dean (Acad.)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/mps@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1f2bFo1KIY1xF6MOmTAjM3gNYZcUySBaG=w320"
         },
         {
           "slNo": 9,
           "name": "Prof. A.R. Quaff",
           "designation": "Professor (CED) & Associate Dean (Exam.)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/arquaff@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/15W6UT6DAwHDjxUl8DVcXg57GeDg5DO0I=w320"
         },
         {
           "slNo": 10,
           "name": "Prof. Anshuman Singh",
           "designation": "Professor (CED) & HoD",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/asingh@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1rzRmDOfcCAqXuBJArVw0p4AxLi42MXhZ=w320"
         },
         {
           "slNo": 11,
           "name": "Mrs. Bobby",
           "designation": "Dy. Registrar (Exam.)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/bobby@nitp.ac.in"
         },
         {
           "slNo": 12,
           "name": "Mr. Praveen Kr Chourasiya",
           "designation": "Supdt. (Acad.)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/praveen@nitp.ac.in"
         },
         {
           "slNo": 13,
           "name": "Mr. Aditya Abhinav",
           "designation": "Supdt. (Acad.)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/aditya.acad@nitp.ac.in"
         },
         {
           "slNo": 14,
           "name": "Mr. Amardeep Kumar",
           "designation": "Supdt. (Acad.)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/amardeep.adm@nitp.ac.in"
         },
         {
           "slNo": 15,
           "name": "Mr. Sagar Kumar",
           "designation": "Jr. Asstt. (Acad.)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/sagar.ja@nitp.ac.in"
         },
         {
           "slNo": 16,
           "name": "Mr. Rahul Kumar Singh",
           "designation": "Jr. Asstt. (Acad.)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/rahulkr.acad@nitp.ac.in"
         },
         {
           "slNo": 17,
           "name": "Mr. Dharmendra Kumar",
           "designation": "Office Attendant (Acad.)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/dharmendra@nitp.ac.in"
         },
         {
           "slNo": 18,
           "name": "Mr. Prashant Meena",
           "designation": "Jr. Asstt. (Exam.)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/prashant.ja@nitp.ac.in",
+          "image": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/1788794869380-928b596bdd7463aa.jpg"
         },
         {
           "slNo": 19,
           "name": "Mr. Rakesh Kumar Balmiki",
           "designation": "Office Attendant (Exam.)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/rbalmiki14111977@gmail.com"
         },
         {
           "slNo": 20,
@@ -452,7 +566,9 @@
           "slNo": 24,
           "name": "Mr. Abhay Kumar",
           "designation": "Assistant Registrar",
-          "role": "Coordinator"
+          "role": "Coordinator",
+          "profileUrl": "https://www.nitp.ac.in/profile/abhay.ar@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1_5PoUwGM7g9br6siyoPNnXOllx6x2wcU=w320"
         }
       ]
     },
@@ -464,43 +580,55 @@
           "slNo": 1,
           "name": "Dr. J.P. Singh",
           "designation": "Assoc. Professor (CSE)",
-          "role": "Convenor"
+          "role": "Convenor",
+          "profileUrl": "https://www.nitp.ac.in/profile/jps@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1ugHcjYZUjWnF0DdKJ-4yEAO0EsLdY3xk=w320"
         },
         {
           "slNo": 2,
           "name": "Dr. Balaji Naik",
           "designation": "Asstt. Professor (CSE)",
-          "role": "Co-Convenor"
+          "role": "Co-Convenor",
+          "profileUrl": "https://www.nitp.ac.in/profile/balaji.cs@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1Abn5VMv4oWnpUYyNtO_j-mrh5YBNzD-C=w320"
         },
         {
           "slNo": 3,
           "name": "Dr. Devarani Devi Ningombam",
           "designation": "Asstt. Professor (CSE)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/devarani.cs@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1QI4AcdVDmC8HRbmbcqLU2x185et1RuhH=w320"
         },
         {
           "slNo": 4,
           "name": "Prof. Prabhat Kumar",
           "designation": "Professor (CSE)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/prabhat@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1Wo3brk1eLURvly3-gqn8-foUj9DmpU0h=w320"
         },
         {
           "slNo": 5,
           "name": "Mr. Coomar Kislay",
           "designation": "TA (ERP)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/kislay.mis@nitp.ac.in"
         },
         {
           "slNo": 6,
           "name": "Mr. Aakash Kumar",
           "designation": "TA (ERP)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/aakash.mis@nitp.ac.in"
         },
         {
           "slNo": 7,
           "name": "Dr. Santosh Kumar",
           "designation": "Sr. Scientific Officer",
-          "role": "Coordinator"
+          "role": "Coordinator",
+          "profileUrl": "https://www.nitp.ac.in/profile/santosh@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1rccMhOkGBdDBOzyJca04sgvRzTvW80JW=w320"
         }
       ]
     },
@@ -512,43 +640,56 @@
           "slNo": 1,
           "name": "Dr. Bambam Kumar",
           "designation": "Assistant Professor (ECE)",
-          "role": "Convenor"
+          "role": "Convenor",
+          "profileUrl": "https://www.nitp.ac.in/profile/bambam.ec@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1MJimpe0XEGPIy9JYI8Mru9AJ5_05MHmx=w320"
         },
         {
           "slNo": 2,
           "name": "Dr. Anil Kumar Sharma",
           "designation": "Assistant Professor (CED)",
-          "role": "Co-Convenor"
+          "role": "Co-Convenor",
+          "profileUrl": "https://www.nitp.ac.in/profile/aks.ce@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1cF9lEGuEw9ZjEZb6l1q77zCLeCNoGte3=w320"
         },
         {
           "slNo": 3,
           "name": "Dr. Sonu Rajak",
           "designation": "Assistant Professor (MED)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/sonu.me@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/14Q5oMmItGzsHFJc_8M4PDvCES7cLSLxO=w320"
         },
         {
           "slNo": 4,
           "name": "Dr. Mukesh Choudhary",
           "designation": "Assoc. Professor (CST)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/mukesh@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1vT9kXfGHgowxnaV3sIlGZb6wLOkvJoyV=w320"
         },
         {
           "slNo": 5,
           "name": "Dr. Abhimanyu Kumar",
           "designation": "Assistant Professor (CSE)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/abhimanyu.cs@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1cuKH1yy0nfxL2tgIpRfcw_qRApgIXsZ6=w320"
         },
         {
           "slNo": 6,
           "name": "Dr. Ravi Kumar",
           "designation": "Assistant Professor (MED)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/ravikumar.me@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1tOBwHCQfD_lctB8nouYpYFnNLZ8ivSMz=w320"
         },
         {
           "slNo": 7,
           "name": "Mr. J. P. Sharma",
           "designation": "Assistant Registrar",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/jpsharma@nitp.ac.in"
         }
       ]
     },
@@ -560,31 +701,38 @@
           "slNo": 1,
           "name": "Prof. Prabhat Kumar",
           "designation": "Professor (CSE)",
-          "role": "Convenor"
+          "role": "Convenor",
+          "profileUrl": "https://www.nitp.ac.in/profile/prabhat@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1Wo3brk1eLURvly3-gqn8-foUj9DmpU0h=w320"
         },
         {
           "slNo": 2,
           "name": "Dr. Santosh Kumar",
           "designation": "Sr. Scientific Officer",
-          "role": "Co-Convenor"
+          "role": "Co-Convenor",
+          "profileUrl": "https://www.nitp.ac.in/profile/santosh@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1rccMhOkGBdDBOzyJca04sgvRzTvW80JW=w320"
         },
         {
           "slNo": 3,
           "name": "Mr. Ritesh Kumar",
           "designation": "Technical Assistant",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/ritesh.its@nitp.ac.in"
         },
         {
           "slNo": 4,
           "name": "Mr. Paritosh Bhushan",
           "designation": "Technical Assistant",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/paritosh.its@nitp.ac.in"
         },
         {
           "slNo": 5,
           "name": "Mr. Purushottam Kumar",
           "designation": "Technical Assistant",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/purushottam.ccis@nitp.ac.in"
         }
       ]
     },
@@ -596,151 +744,197 @@
           "slNo": 1,
           "name": "Dr. Mazharul Haque",
           "designation": "Assoc. Professor (Arch. & Plng.)",
-          "role": "Convenor"
+          "role": "Convenor",
+          "profileUrl": "https://www.nitp.ac.in/profile/mazharul@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1bcQ94pA3kU7LJ-41iR6V0yLsvnnu933K=w320"
         },
         {
           "slNo": 2,
           "name": "Dr. Vimlesh Verma",
           "designation": "Assoc. Professor (EED)",
-          "role": "Co-Convenor"
+          "role": "Co-Convenor",
+          "profileUrl": "https://www.nitp.ac.in/profile/vimlesh.verma@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/18OXxQjiUSJGMFbC6UIsxBnhwGmhxQfi2=w320"
         },
         {
           "slNo": 3,
           "name": "Dr. Ambarish Maurya",
           "designation": "Asstt. Professor (MED)",
-          "role": "Co-Convenor"
+          "role": "Co-Convenor",
+          "profileUrl": "https://www.nitp.ac.in/profile/amaurya.me@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1kL7rSG-zYexkszhKgY8jCsNGkSXRxgBL=w320"
         },
         {
           "slNo": 4,
           "name": "Dr. Mala De",
           "designation": "Assoc. Professor (EED)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/mala@nitp.ac.in"
         },
         {
           "slNo": 5,
           "name": "Dr. Abhishek Singh",
           "designation": "Associate Professor (MED)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/abhishek.singh@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/12KFuVjqS9dkkQhuBfYe0CHiycVcCgPxV=w320"
         },
         {
           "slNo": 6,
           "name": "Dr. Lini Dev K",
           "designation": "Asstt. Professor (CED)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/linisubheesh@nitp.ac.in"
         },
         {
           "slNo": 7,
           "name": "Dr. Sandeep Kumar",
           "designation": "Asstt. Professor (Arch. & Plng.)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/sandeep.ar@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1uMQnpVeDuA2fYz7Kv-EkLdJ3RyGRdn0D=w320"
         },
         {
           "slNo": 8,
           "name": "Dr. Anand Bhushan",
           "designation": "Assoc. Professor (MED)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/anand.bhushan@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1mMCoqCOELrODk6-GtlV_wYNL9HPVJUk9=w320"
         },
         {
           "slNo": 9,
           "name": "Dr. Gowrisankar S",
           "designation": "Assoc. Professor (MCT)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/s.gowri@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1-TK7XcNCqXlnNON5BWASENxjYXsw_ouB=w320"
         },
         {
           "slNo": 10,
           "name": "Dr. Anushri Barman",
           "designation": "Asstt. Professor (Arch. & Plng.)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/anushribarman@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/16TEs6OgHH79BNm94VGG8sdLA2MvB4_Gd=w320"
         },
         {
           "slNo": 11,
           "name": "Dr. Satyajit Mondal",
           "designation": "Asstt. Professor (CED)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/satyajit.ce@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1YEEE-Os_nK78RxAJQWGm7G_AmLH_lfOz=w320"
         },
         {
           "slNo": 12,
           "name": "Dr. Nishat Anwar",
           "designation": "Asstt. Professor (EED)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/nishat@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1H4H7Pgg0JiPMxfoI_VRjsJly6NLy_3jD=w320"
         },
         {
           "slNo": 13,
           "name": "Dr. Govind Mohan",
           "designation": "Asstt. Professor (CED)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/govindmohan.ce@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1dWn0rpuEXUCSQofnz4LAzB3oeqsqZg7F=w320"
         },
         {
           "slNo": 14,
           "name": "Ar. Abhishek Kumar Bittu",
           "designation": "Asstt. Professor (Arch. & Plng.)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/abhishek.ar@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1YGpRu1c2xxtQRHDhgaI7bDY038d3AUYc=w320"
         },
         {
           "slNo": 15,
           "name": "Dr. Seemanti Saha",
           "designation": "Assoc. Professor (ECE)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/seemanti@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/15NivcI4DpzUnAJVFlfXzaxwjf9rpmFoa=w320"
         },
         {
           "slNo": 16,
           "name": "Dr. Awadh Kisore",
           "designation": "Asstt. Professor (CST)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/awadh.ch@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/106RoK_YdZ0xBIWMt1AFt-UN-tasZkSe7=w320"
         },
         {
           "slNo": 17,
           "name": "Dr. Shiv Shankar Kumar",
           "designation": "Asstt. Professor (CED)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/k.shiv.ce@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1_SJv2Lp-CyTDfUHXvAWMyZf0mz6FQfNH=w320"
         },
         {
           "slNo": 18,
           "name": "Dr. Anindya Malas",
           "designation": "Asstt. Professor (MED)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/anindya@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1O1m5vNno-wDOSaK2iJ24GTWVvaXpT-S9=w320"
         },
         {
           "slNo": 19,
           "name": "Dr. Piyush Kumar",
           "designation": "Asstt. Professor (CSE)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/piyush.cs@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1x1kBAtX2WkbDmcjPDgO_TtPOixWPsXKf=w320"
         },
         {
           "slNo": 20,
           "name": "Dr. Rakesh Ranjan",
           "designation": "Assoc. Professor (ECE)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/rr@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1EUMP800fX8beOIjOnSfp2TjblqfMb5Rm=w320"
         },
         {
           "slNo": 21,
           "name": "Dr. Sunil Singh Rana",
           "designation": "Asstt. Professor (MED)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/sunilsingh.me@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1bfXS6bavQgnaZaTquPubkWRA_eLS6_ul=w320"
         },
         {
           "slNo": 22,
           "name": "Dr. Asim",
           "designation": "Asstt. Professor (EED)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/aasim.ee@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1zPl2NkOQ00yiUWC830ZtFWzUiNbydhUO=w320"
         },
         {
           "slNo": 23,
           "name": "Dr. Sonu Rajak",
           "designation": "Asstt. Professor (MED)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/sonu.me@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/14Q5oMmItGzsHFJc_8M4PDvCES7cLSLxO=w320"
         },
         {
           "slNo": 24,
           "name": "Mr. Saket Narayan Choudhary",
           "designation": "Asstt. Engineer (ESU)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/saket@nitp.ac.in"
         },
         {
           "slNo": 25,
           "name": "Mr. Jawed Alam",
           "designation": "Sr. Technician (ESU)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/jawed.tech@nitp.ac.in"
         }
       ]
     },
@@ -752,85 +946,113 @@
           "slNo": 1,
           "name": "Dr. Amit Kumar Singh",
           "designation": "Assoc. Professor (CSE)",
-          "role": "Convener"
+          "role": "Convener",
+          "profileUrl": "https://www.nitp.ac.in/profile/amit.singh@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1v2jlADs0iPttRin4thdy38Dge9g-ibB3=w320"
         },
         {
           "slNo": 2,
           "name": "Dr. Anmesh Kr. Srivastava",
           "designation": "Asstt. Professor (MED)",
-          "role": "Co-Convener"
+          "role": "Co-Convener",
+          "profileUrl": "https://www.nitp.ac.in/profile/anmesh.me@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1XTJNXeZ3KEvIKEP84tfwifRFDX166nOo=w320"
         },
         {
           "slNo": 3,
           "name": "Dr. Preksha Gupta",
           "designation": "Asstt. Professor (Arch. & Plng.)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/preksha.ar@nitp.ac.in",
+          "image": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/1769830789687-12a2d5cf1913e370.jpg"
         },
         {
           "slNo": 4,
           "name": "Dr. Anjali Sharma",
           "designation": "Asstt. Professor (Arch. & Plng.)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/anjalisharma@nitp.ac.in",
+          "image": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/1779360275675-9ac210b28353b775.jpeg"
         },
         {
           "slNo": 5,
           "name": "Dr. B Anil Kumar Naik",
           "designation": "Asstt. Professor (CST)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/anil.ch@nitp.ac.in",
+          "image": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/1788753430972-c34fad6bbf0c8920.jpg"
         },
         {
           "slNo": 6,
           "name": "Dr. Anushree Tripathi",
           "designation": "Asstt. Professor (CSE)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/anushree.cs@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1sHuIHW-ZJmyc63w514qS7cIoyGtYc2QU=w320"
         },
         {
           "slNo": 7,
           "name": "Dr. Gaurav Varshney",
           "designation": "Asstt. Professor (ECE)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/gaurav.ec@nitp.ac.in",
+          "image": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/notices/default/1791543095747-4f94f78c7d639c20.png"
         },
         {
           "slNo": 8,
           "name": "Dr. Satyajit Mandal",
           "designation": "Asstt. Professor (CED)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/satyajit.ce@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1YEEE-Os_nK78RxAJQWGm7G_AmLH_lfOz=w320"
         },
         {
           "slNo": 9,
           "name": "Dr. Shiv Shankar Kumar",
           "designation": "Asstt. Professor (CED)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/k.shiv.ce@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1_SJv2Lp-CyTDfUHXvAWMyZf0mz6FQfNH=w320"
         },
         {
           "slNo": 10,
           "name": "Dr. Ankur Chaurasia",
           "designation": "Asstt. Professor (Arch. & Plng.)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/ankur.ph@nitp.ac.in",
+          "image": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/1786815414302-2d3a0c13b9909615.png"
         },
         {
           "slNo": 11,
           "name": "Dr. Piyush Kumar",
           "designation": "Asstt. Professor (CSE)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/piyush.cs@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1x1kBAtX2WkbDmcjPDgO_TtPOixWPsXKf=w320"
         },
         {
           "slNo": 12,
           "name": "Dr. Somaraju Suvvari",
           "designation": "Asstt. Professor (CSE)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/somaraju@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1_q4rJ9Qtqy8g5kP47a0nSrpil7Uhyn9S=w320"
         },
         {
           "slNo": 13,
           "name": "Dr. Suddhasil De",
           "designation": "Asstt. Professor (CSE)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/suddhasil@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/10jiGmbw7ciKsVI3XYOd4JVhoDFryRyC6=w320"
         },
         {
           "slNo": 14,
           "name": "Dr. Ritesh Kumar",
           "designation": "Asstt. Professor (MAE)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/ritesh.mae@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1Wj8HeLjEqmzMq3q1afu7TBgi8bqz8nmj=w320"
         }
       ]
     },
@@ -842,115 +1064,149 @@
           "slNo": 1,
           "name": "Prof. Amit Kumar",
           "designation": "Professor (MED)",
-          "role": "Convener"
+          "role": "Convener",
+          "profileUrl": "https://www.nitp.ac.in/profile/amit@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1xtIowCLEmYuqGjoXD3gV_cMD5M8UHjK7=w320"
         },
         {
           "slNo": 2,
           "name": "Dr. Deepak Kr. Behera",
           "designation": "Assoc. Prof (HSS)",
-          "role": "Co-Convener"
+          "role": "Co-Convener",
+          "profileUrl": "https://www.nitp.ac.in/profile/dkb@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1SNizQP1nCCmog6hjxw3AwhsX0ROXQsu9=w320"
         },
         {
           "slNo": 3,
           "name": "Dr. Gowrisankar S",
           "designation": "Assoc. Professor (MCT)",
-          "role": "Co-Convener"
+          "role": "Co-Convener",
+          "profileUrl": "https://www.nitp.ac.in/profile/s.gowri@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1-TK7XcNCqXlnNON5BWASENxjYXsw_ouB=w320"
         },
         {
           "slNo": 4,
           "name": "Dr. Abhishek Singh",
           "designation": "Assoc. Professor (MED)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/abhishek.singh@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/12KFuVjqS9dkkQhuBfYe0CHiycVcCgPxV=w320"
         },
         {
           "slNo": 5,
           "name": "Dr. Ambarisha Mishra",
           "designation": "Asstt. Professor (EED)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/ambrish.mishra@nitp.ac.in",
+          "image": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/1784444062910-08bbcab08da8405f.jpg"
         },
         {
           "slNo": 6,
           "name": "Dr. Ram Narayan Chauhan",
           "designation": "Asstt. Professor (AP&ME)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/ram@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1WhKZYPk4Ggs2Ti8WPdL4MntKirq5IUVX=w320"
         },
         {
           "slNo": 7,
           "name": "Dr. Ajay Kumar Maurya",
           "designation": "Asstt. Professor (ECE)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/ajay.ec@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1t-gqxxKD_S8om8rw31ZTDJCo6ob-z_o2=w320"
         },
         {
           "slNo": 8,
           "name": "Dr. Sangeeta Singh",
           "designation": "Asstt. Professor (ECE)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/sangeeta.singh@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1DvN3ZfoClAXPgRk5YuUOXObqfhPR5n3k=w320"
         },
         {
           "slNo": 9,
           "name": "Dr. Sonu Rajak",
           "designation": "Asstt. Professor (MED)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/sonu.me@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/14Q5oMmItGzsHFJc_8M4PDvCES7cLSLxO=w320"
         },
         {
           "slNo": 10,
           "name": "Dr. Bhabani Shankar Das",
           "designation": "Asstt. Professor (CED)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/bsd.ce@nitp.ac.in",
+          "image": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/1784096489531-0c679b01e452ca20.jpeg"
         },
         {
           "slNo": 11,
           "name": "Dr. Hari Narayan Singh Yadav",
           "designation": "Asstt. Professor (MED)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/hari.me@nitp.ac.in",
+          "image": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/1789367763606-7a48ab362b4bccdc.jpeg"
         },
         {
           "slNo": 12,
           "name": "Dr. Govind Mohan",
           "designation": "Asstt. Professor (CED)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/govindmohan.ce@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1dWn0rpuEXUCSQofnz4LAzB3oeqsqZg7F=w320"
         },
         {
           "slNo": 13,
           "name": "Dr. Pagidi Madhukar",
           "designation": "Asstt. Professor (MED)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/pmadhukar.me@nitp.ac.in",
+          "image": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/1790138501073-f99b5cc192b4e8ed.PNG"
         },
         {
           "slNo": 14,
           "name": "Dr. Sanjeev Verma",
           "designation": "Asstt. Professor (CST)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/sanjeev.ch@nitp.ac.in",
+          "image": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/1767869057308-edc1a176685fba01.jpg"
         },
         {
           "slNo": 15,
           "name": "Mr. Mani Shankar Singh",
           "designation": "Joint Registrar (F & A)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/jr.fa@nitp.ac.in"
         },
         {
           "slNo": 16,
           "name": "Mr. Nitin Kumar Meena",
           "designation": "Suptd. Procurement Section",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/nitin.sup@nitp.ac.in",
+          "image": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/notices/default/1795409261778-52365159d8d93bde.jpg"
         },
         {
           "slNo": 17,
           "name": "Mr. Abhineet Chaudhary",
           "designation": "Suptd. (F &A)",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/abhineet@nitp.ac.in"
         },
         {
           "slNo": 18,
           "name": "Mr. Gaurav Kuma Singh",
           "designation": "J A Director's Office",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/gaurav.adm@nitp.ac.in"
         },
         {
           "slNo": 19,
           "name": "Mr. Praneet Kumar Jha",
           "designation": "J A Procurement Section",
-          "role": "Member"
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/praneet.ja@nitp.ac.in"
         }
       ]
     }

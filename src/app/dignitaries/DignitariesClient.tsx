@@ -17,9 +17,121 @@ interface Dignitary {
   profileUrl?: string;
 }
 
-interface Dean {
+interface CommitteeMember {
+  slNo?: number;
   name: string;
   designation: string;
+  role?: string;
+  image?: string;
+  profileUrl?: string;
+}
+
+interface Committee {
+  id: string;
+  name: string;
+  members?: CommitteeMember[];
+}
+
+const ROLE_BADGE_STYLES: Record<string, string> = {
+  chairman: "bg-amber-100 text-amber-900 border-amber-300",
+  convenor: "bg-blue-100 text-blue-900 border-blue-200",
+  convener: "bg-blue-100 text-blue-900 border-blue-200",
+  "co-convenor": "bg-indigo-100 text-indigo-900 border-indigo-200",
+  "co-convener": "bg-indigo-100 text-indigo-900 border-indigo-200",
+  coordinator: "bg-purple-100 text-purple-900 border-purple-200",
+};
+
+const HONORIFIC_RE = /^(prof|dr|ar|shri|smt|sri|mr|mrs|ms|miss|er)\.?$/i;
+
+function getMemberInitials(name: string): string {
+  const words = (name || "")
+    .replace(/[^a-zA-Z\s]/g, " ")
+    .trim()
+    .split(/\s+/)
+    .filter((w) => w && !HONORIFIC_RE.test(w));
+  if (words.length === 0) return "NP";
+  if (words.length === 1) return words[0].slice(0, 2).toUpperCase();
+  return `${words[0][0]}${words[words.length - 1][0]}`.toUpperCase();
+}
+
+/**
+ * Renders a committee member or dean card with NIT Patna portrait/initials fallback
+ * and optional external redirect to their official NITP profile page.
+ */
+function FacultyMemberCard({ member }: { member: CommitteeMember }) {
+  const [imgFailed, setImgFailed] = useState(false);
+  const roleNormalized = (member.role || "").trim().toLowerCase();
+  const roleBadgeClass =
+    ROLE_BADGE_STYLES[roleNormalized] || "bg-slate-100 text-slate-700 border-slate-200";
+  const showImage = Boolean(member.image && !imgFailed);
+
+  const cardContent = (
+    <>
+      <div className="flex items-start gap-3.5">
+        <div className="w-14 h-16 rounded-xl overflow-hidden bg-gradient-to-br from-blue-50 to-indigo-100 border border-slate-200/90 shadow-xs shrink-0 flex items-center justify-center">
+          {showImage ? (
+            <img
+              src={member.image}
+              alt={member.name}
+              loading="lazy"
+              referrerPolicy="no-referrer"
+              onError={() => setImgFailed(true)}
+              className="w-full h-full object-cover object-top"
+            />
+          ) : (
+            <span className="text-sm font-bold text-indigo-800 tracking-wide">
+              {getMemberInitials(member.name)}
+            </span>
+          )}
+        </div>
+
+        <div className="min-w-0 flex-1 space-y-1">
+          {member.role && (
+            <div>
+              <span
+                className={`inline-block text-[10px] font-bold px-2 py-0.5 rounded-md border ${roleBadgeClass}`}
+              >
+                {member.role}
+              </span>
+            </div>
+          )}
+
+          <h4 className="font-serif font-bold text-sm sm:text-base text-slate-900 leading-snug group-hover:text-blue-700 transition-colors">
+            {member.name}
+          </h4>
+          <p className="text-xs text-slate-600 leading-relaxed">
+            {member.designation}
+          </p>
+        </div>
+      </div>
+
+      {member.profileUrl && (
+        <div className="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between text-[11px] font-bold uppercase tracking-wider text-blue-700 group-hover:text-blue-800">
+          <span>View NITP Profile</span>
+          <ExternalLink className="w-3.5 h-3.5 shrink-0 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
+        </div>
+      )}
+    </>
+  );
+
+  const baseClass =
+    "bg-slate-50/70 rounded-2xl p-4 border border-slate-200/90 flex flex-col justify-between text-left transition-all duration-200";
+
+  if (member.profileUrl) {
+    return (
+      <a
+        href={member.profileUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label={`View ${member.name} NIT Patna profile`}
+        className={`${baseClass} group hover:bg-white hover:border-blue-300 hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700`}
+      >
+        {cardContent}
+      </a>
+    );
+  }
+
+  return <div className={baseClass}>{cardContent}</div>;
 }
 
 const toDignitarySlug = (name: string) =>
@@ -32,10 +144,10 @@ const subscribeToPopstate = (onChange: () => void) => {
 const getClientProfileSlug = () => new URLSearchParams(window.location.search).get("profile");
 const getServerProfileSlug = () => null;
 
-export default function DignitariesPageClient({ data }: { data: { year?: string; dignitaries: Dignitary[]; info: { INSTITUTE_INFO: { edition?: string; date?: string; bihtaCampus?: string } }; committees: { committees: any[]; deans: Dean[] } } }) {
+export default function DignitariesPageClient({ data }: { data: { year?: string; dignitaries: Dignitary[]; info: { INSTITUTE_INFO: { edition?: string; date?: string; bihtaCampus?: string } }; committees: { committees: Committee[]; deans: CommitteeMember[] } } }) {
   const ALL_DIGNITARIES: Dignitary[] = useMemo(() => data.dignitaries || [], [data.dignitaries]);
-  const administrativeDeans: Dean[] = data.committees?.deans || [];
-  const commiteesList = data.committees?.committees || [];
+  const administrativeDeans: CommitteeMember[] = data.committees?.deans || [];
+  const commiteesList: Committee[] = data.committees?.committees || [];
 
   const [expandedCommittee, setExpandedCommittee] = useState<string | null>(commiteesList[0]?.id || "management");
   const [manualDignitary, setManualDignitary] = useState<Dignitary | null>(null);
@@ -152,9 +264,9 @@ export default function DignitariesPageClient({ data }: { data: { year?: string;
           </section>
         )}
 
-        {/* Administrative Deans (Rendered only when populated for archived editions) */}
+        {/* Administrative Deans */}
         {administrativeDeans && administrativeDeans.length > 0 && (
-          <section className="bg-white rounded-3xl p-8 shadow-sm border border-slate-200/90">
+          <section className="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-slate-200/90">
             <div className="flex items-center space-x-3 mb-6">
               <div className="w-10 h-10 rounded-2xl bg-blue-50 flex items-center justify-center text-blue-700 shadow-xs">
                 <Shield className="w-5 h-5" />
@@ -166,17 +278,9 @@ export default function DignitariesPageClient({ data }: { data: { year?: string;
                 <p className="text-xs text-slate-500">Executive administration of NIT Patna</p>
               </div>
             </div>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              {administrativeDeans.map((dean: any, idx: any) => (
-                <div
-                  key={idx}
-                  className="flex items-center justify-between p-4 bg-slate-50 rounded-2xl border border-slate-100 hover:border-blue-300 transition-colors"
-                >
-                  <div>
-                    <h4 className="font-bold text-slate-900 text-sm">{dean.name}</h4>
-                    <p className="text-xs text-blue-700 font-medium mt-0.5">{dean.designation}</p>
-                  </div>
-                </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+              {administrativeDeans.map((dean, idx) => (
+                <FacultyMemberCard key={dean.profileUrl || idx} member={dean} />
               ))}
             </div>
           </section>
@@ -200,10 +304,10 @@ export default function DignitariesPageClient({ data }: { data: { year?: string;
             </div>
 
             <div className="space-y-4">
-              {commiteesList.map((comm: any) => {
+              {commiteesList.map((comm) => {
                 const isExpanded = expandedCommittee === comm.id;
-                const leadMember = comm.members?.find((m: any) => m.role === 'Chairman') || 
-                                   comm.members?.find((m: any) => m.role === 'Convenor' || m.role === 'Convener') || 
+                const leadMember = comm.members?.find((m) => m.role === 'Chairman') || 
+                                   comm.members?.find((m) => m.role === 'Convenor' || m.role === 'Convener') || 
                                    comm.members?.[0];
 
                 return (
@@ -212,6 +316,8 @@ export default function DignitariesPageClient({ data }: { data: { year?: string;
                     className="border border-slate-200/90 rounded-2xl overflow-hidden transition-all shadow-xs"
                   >
                     <button
+                      type="button"
+                      aria-expanded={isExpanded}
                       onClick={() => setExpandedCommittee(isExpanded ? null : comm.id)}
                       className="w-full flex items-center justify-between p-4 sm:p-5 bg-slate-50/80 hover:bg-slate-100/90 text-left transition-colors cursor-pointer"
                     >
@@ -229,60 +335,14 @@ export default function DignitariesPageClient({ data }: { data: { year?: string;
                     </button>
 
                     {isExpanded && (
-                      <div className="p-4 sm:p-6 bg-white border-t border-slate-200/80 space-y-4">
-                        {/* Box Details Table matching official notification */}
-                        <div className="overflow-x-auto rounded-xl border border-slate-200">
-                          <table className="w-full text-left border-collapse text-xs sm:text-sm">
-                            <thead>
-                              <tr className="bg-slate-100 text-slate-700 border-b border-slate-200 text-[11px] sm:text-xs uppercase tracking-wider font-bold">
-                                <th className="py-3 px-3.5 sm:px-4 w-12 text-center">#</th>
-                                <th className="py-3 px-3.5 sm:px-4">Name</th>
-                                <th className="py-3 px-3.5 sm:px-4">Designation / Department</th>
-                                <th className="py-3 px-3.5 sm:px-4 w-36 text-center">Role</th>
-                              </tr>
-                            </thead>
-                            <tbody className="divide-y divide-slate-100 text-slate-800">
-                              {comm.members?.map((m: any, mIdx: number) => {
-                                const roleNormalized = (m.role || '').toLowerCase();
-                                const isChairman = roleNormalized === 'chairman';
-                                const isConvenor = roleNormalized === 'convenor' || roleNormalized === 'convener';
-                                const isCoConvenor = roleNormalized === 'co-convenor' || roleNormalized === 'co-convener';
-                                const isCoordinator = roleNormalized === 'coordinator';
-
-                                return (
-                                  <tr 
-                                    key={mIdx} 
-                                    className="hover:bg-blue-50/40 transition-colors"
-                                  >
-                                    <td className="py-3 px-3.5 sm:px-4 text-center font-mono text-xs text-slate-400 font-semibold">
-                                      {m.slNo || mIdx + 1}
-                                    </td>
-                                    <td className="py-3 px-3.5 sm:px-4 font-bold text-slate-900">
-                                      {m.name}
-                                    </td>
-                                    <td className="py-3 px-3.5 sm:px-4 text-slate-600">
-                                      {m.designation}
-                                    </td>
-                                    <td className="py-3 px-3.5 sm:px-4 text-center">
-                                      <span className={`inline-block text-[10px] sm:text-[11px] font-bold px-2.5 py-1 rounded-md ${
-                                        isChairman 
-                                          ? 'bg-amber-100 text-amber-900 border border-amber-300' 
-                                          : isConvenor 
-                                          ? 'bg-blue-100 text-blue-900 border border-blue-200' 
-                                          : isCoConvenor 
-                                          ? 'bg-indigo-100 text-indigo-900 border border-indigo-200' 
-                                          : isCoordinator 
-                                          ? 'bg-purple-100 text-purple-900 border border-purple-200' 
-                                          : 'bg-slate-100 text-slate-700 border border-slate-200'
-                                      }`}>
-                                        {m.role}
-                                      </span>
-                                    </td>
-                                  </tr>
-                                );
-                              })}
-                            </tbody>
-                          </table>
+                      <div className="p-4 sm:p-6 bg-white border-t border-slate-200/80">
+                        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                          {comm.members?.map((m, mIdx) => (
+                            <FacultyMemberCard
+                              key={m.profileUrl ? `${comm.id}-${m.profileUrl}-${mIdx}` : `${comm.id}-${mIdx}`}
+                              member={m}
+                            />
+                          ))}
                         </div>
                       </div>
                     )}
