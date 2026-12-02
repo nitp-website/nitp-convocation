@@ -17,13 +17,17 @@ export default function DignitariesSection() {
   const chiefGuest = (data.dignitaries || []).find((d: any) => 
     d.badge === 'Chief Guest' || d.role?.toLowerCase().includes('chief guest') || d.designation === 'Chief Guest'
   );
+  const distinguishedGuests = (data.dignitaries || []).filter((d: any) => 
+    d.badge === 'Distinguished Guest' || d.badge === 'Guest of Honour' || d.designation === 'Distinguished Guest of Honour'
+  );
   const chair = (data.dignitaries || []).find((d: any) => 
     d.badge === 'Chairperson, BOG' || d.badge === 'Chairperson' || d.badge === 'Presiding Officer' || d.name === 'Shri Ashok Kumar Modi'
   );
   const dir = (data.dignitaries || []).find((d: any) => 
     d.badge === 'Director' || d.badge === 'Chief Academic Officer' || d.name === 'Prof. Pradip Kumar Jain'
   );
-  const dignitariesList = [chiefGuest, chair, dir].filter(Boolean);
+  const dignitariesList = [chiefGuest, ...distinguishedGuests, chair, dir].filter(Boolean);
+  const useFourColumnGrid = dignitariesList.length >= 4;
   const toDignitarySlug = (name: string) =>
     (name || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
@@ -42,11 +46,11 @@ export default function DignitariesSection() {
         </div>
 
         {/* Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+        <div className={useFourColumnGrid ? "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-7 max-w-6xl mx-auto" : "grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto"}>
           {dignitariesList.map((person: any, idx: number) => (
             <div 
               key={idx} 
-              className="group bg-white rounded-3xl p-8 border border-slate-200/80 shadow-xl shadow-slate-200/40 hover:shadow-2xl transition-all duration-300 hover:-translate-y-1.5 flex flex-col items-center text-center cursor-pointer relative overflow-hidden justify-between"
+              className="group bg-white rounded-3xl p-7 border border-slate-200/80 shadow-xl shadow-slate-200/40 hover:shadow-2xl transition-all duration-300 hover:-translate-y-1.5 flex flex-col items-center text-center relative overflow-hidden justify-between"
             >
               <div className="w-full flex flex-col items-center">
 

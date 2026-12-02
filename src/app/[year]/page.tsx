@@ -11,6 +11,7 @@ import AwardeesSection from "@/components/AwardeesSection";
 import DegreeRecipientsSection from "@/components/DegreeRecipientsSection";
 import ConvocationGallery from "@/components/ConvocationGallery";
 import CeremonySchedule from "@/components/CeremonySchedule";
+import FaqSection from "@/components/FaqSection";
 import HelpDeskSection from "@/components/HelpDeskSection";
 import Footer from "@/components/Footer";
 
@@ -44,6 +45,7 @@ export default async function YearHomePage({
           <DegreeRecipientsSection />
           <CeremonySchedule />
           <ConvocationGallery />
+          <FaqSection />
           <HelpDeskSection />
         </main>
 

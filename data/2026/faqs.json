@@ -1,0 +1,186 @@
+[
+  {
+    "id": 1,
+    "category": "Schedule & Eligibility",
+    "question": "What is the date and time of the convocation?",
+    "answer": [
+      "Saturday, December 26, 2026, at 8:00 AM, for all UG, PG, and PhD graduands, including all Gold Medalists."
+    ]
+  },
+  {
+    "id": 2,
+    "category": "Registration",
+    "question": "Where is the venue for the on-campus registration?",
+    "answer": [
+      "No. Only online registration is permitted via the MIS portal. Physical registration at the campus is not allowed."
+    ],
+    "linkLabel": "Register Online",
+    "linkUrl": "https://mis.nitp.ac.in/"
+  },
+  {
+    "id": 3,
+    "category": "Schedule & Eligibility",
+    "question": "Who is eligible to participate in the convocation?",
+    "answer": [
+      "Graduating students who have successfully completed all the requirements of their program are eligible to participate. Please go through the list of graduands displayed on the convocation website."
+    ],
+    "linkLabel": "View Graduate Directory",
+    "linkUrl": "/graduates"
+  },
+  {
+    "id": 4,
+    "category": "Schedule & Eligibility",
+    "question": "Is attending rehearsal on 25th December mandatory? Is there a rehearsal before the convocation?",
+    "answer": [
+      "No physical rehearsal will be conducted. A video link demonstrating the convocation proceedings will be uploaded to the institute website for reference."
+    ]
+  },
+  {
+    "id": 5,
+    "category": "Schedule & Eligibility",
+    "question": "What time should I arrive at the venue?",
+    "answer": [
+      "Graduates should arrive at the venue at least 30 minutes before the ceremony."
+    ]
+  },
+  {
+    "id": 6,
+    "category": "Registration",
+    "question": "How do I register for the convocation?",
+    "answer": [
+      "Graduating students must register by 23rd December 2026, 11:59 PM. Visit the convocation portal to complete your registration."
+    ],
+    "linkLabel": "Open Convocation Portal",
+    "linkUrl": "https://mis.nitp.ac.in/"
+  },
+  {
+    "id": 7,
+    "category": "Dress Code",
+    "question": "What is the dress code for the event?",
+    "answer": [
+      "White kurta, pyjama for male students. The graduands will be provided the convocation Uttariya and Jacket.",
+      "White kurta, salwar/churidar/saree with white/golden color blouse for female students. The graduands will be provided the convocation Uttariya and Jacket.",
+      "Formal shoes or sandals only (please do not wear casual or bathroom slippers).",
+      "No graduands will be allowed to attend the Convocation ceremony in a dress other than one specified for the Convocation."
+    ]
+  },
+  {
+    "id": 8,
+    "category": "Dress Code",
+    "question": "When and where can I collect the dress for the event?",
+    "answer": [
+      "The dress can be collected on 25 December 2026, between 9:00 AM and 5:00 PM, from the Academic Office, NIT Patna."
+    ]
+  },
+  {
+    "id": 9,
+    "category": "Guests & Accommodation",
+    "question": "Can I bring guests to the convocation?",
+    "answer": [
+      "Yes, each graduate is allowed to bring one guest."
+    ]
+  },
+  {
+    "id": 10,
+    "category": "Media & Live Stream",
+    "question": "Will the convocation be live-streamed?",
+    "answer": [
+      "Yes, the convocation ceremony will be live-streamed on YouTube."
+    ],
+    "linkLabel": "Watch YouTube Live Stream",
+    "linkUrl": "https://www.youtube.com/live/DudSlqbP3CE?si=_7u8k1HvsWmVTF_0"
+  },
+  {
+    "id": 11,
+    "category": "Guests & Accommodation",
+    "question": "Is there accommodation available for graduands attending the convocation and wishing to stay on campus?",
+    "answer": [
+      "Yes, graduands attending the convocation who wish to stay on campus hostel can request accommodation."
+    ],
+    "email": "yogesh.me@nitp.ac.in",
+    "phone": "+91 94104 78242"
+  },
+  {
+    "id": 12,
+    "category": "Schedule & Eligibility",
+    "question": "Will I receive my degree certificate if I do not attend the convocation? What should I do if I cannot attend the convocation?",
+    "answer": [
+      "If you are unable to attend the ceremony, you can still receive your degree. Please contact the academic section after the convocation to collect your degree."
+    ]
+  },
+  {
+    "id": 13,
+    "category": "Schedule & Eligibility",
+    "question": "How long is the ceremony expected to last?",
+    "answer": [
+      "The ceremony will last approximately 2.5–3 hours. We recommend planning your day accordingly."
+    ]
+  },
+  {
+    "id": 14,
+    "category": "Media & Live Stream",
+    "question": "Can I request professional photos during the ceremony?",
+    "answer": [
+      "No, outside photographers are not allowed. The Institute will arrange a photographer to capture all the photos to the maximum possible extent. All the photos will be made available to the graduands."
+    ]
+  },
+  {
+    "id": 15,
+    "category": "Ceremony Conduct",
+    "question": "What are the behavior expectations during the ceremony?",
+    "answer": [
+      "Graduates and guests are expected to maintain respectful behavior throughout the ceremony. Disruptions, talking, or inappropriate actions are not permitted. Everyone is encouraged to remain seated and refrain from using cell phones except for taking photos."
+    ]
+  },
+  {
+    "id": 16,
+    "category": "Ceremony Conduct",
+    "question": "Can I use my phone during the ceremony?",
+    "answer": [
+      "Phones should be silenced during the ceremony. It is recommended to avoid making calls, or using phones for non-ceremony-related activities during the proceedings."
+    ]
+  },
+  {
+    "id": 17,
+    "category": "Ceremony Conduct",
+    "question": "Can I stand or leave my seat during the ceremony?",
+    "answer": [
+      "Graduates shall remain seated throughout the ceremony, except for designated moments, such as walking across the stage."
+    ]
+  },
+  {
+    "id": 18,
+    "category": "Ceremony Conduct",
+    "question": "What are the consequences of violating event policies?",
+    "answer": [
+      "Violating event policies, such as bringing prohibited items, engaging in disruptive behavior, or failing to comply with staff instructions, may result in removal from the event. In some cases, graduates may forfeit their right to participate in the ceremony or receive their degree."
+    ]
+  },
+  {
+    "id": 19,
+    "category": "Media & Live Stream",
+    "question": "Is it allowed to live stream or record videos/photos during the convocation ceremony?",
+    "answer": [
+      "Recording or photographing the convocation is prohibited. Additionally, posting any photos or videos related to the convocation on social media during the event is not permitted."
+    ]
+  },
+  {
+    "id": 20,
+    "category": "Support & Inquiries",
+    "question": "Who do I contact if I have more questions?",
+    "answer": [
+      "For additional questions or concerns, please contact the Dean’s office."
+    ],
+    "email": "ar.acad@nitp.ac.in"
+  },
+  {
+    "id": 21,
+    "category": "Guests & Accommodation",
+    "question": "Is there accommodation available for parents attending the convocation?",
+    "answer": [
+      "Yes. Limited accommodation facilities may be available for parents, subject to availability. Parents who require accommodation must inform the institute on or before 20 December 2026."
+    ],
+    "email": "yogesh.me@nitp.ac.in",
+    "phone": "+91 94104 78242"
+  }
+]

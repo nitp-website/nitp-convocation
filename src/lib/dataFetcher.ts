@@ -80,6 +80,7 @@ export async function getConvocationData(requestedYear?: string) {
   };
   const gallery = readJson(path.join(yearDir, 'gallery.json')) || [];
   const graduates = readJson(path.join(yearDir, 'graduates.json')) || [];
+  const faqs = readJson(path.join(yearDir, 'faqs.json')) || [];
   const localNotices = readJson(path.join(yearDir, 'notices.json')) || [];
   let notices = localNotices;
 
@@ -160,6 +161,7 @@ export async function getConvocationData(requestedYear?: string) {
     committees,
     graduates,
     gallery,
+    faqs,
     notices,
   };
 }

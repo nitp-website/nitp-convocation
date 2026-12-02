@@ -9,6 +9,7 @@ export interface ConvocationData {
   committees: any;
   graduates: any;
   gallery: any[];
+  faqs?: any[];
   notices?: any[];
 }
 

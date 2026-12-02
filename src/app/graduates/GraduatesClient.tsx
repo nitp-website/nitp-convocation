@@ -25,6 +25,7 @@ interface Graduate {
   prog: string;
   dept: string;
   honor?: string | null;
+  minor?: string | null;
   image?: string | null;
 }
 
@@ -77,7 +78,8 @@ export default function GraduatesDirectoryClient({ data }: { data: any }) {
         !q ||
         student.name.toLowerCase().includes(q) ||
         student.roll.toLowerCase().includes(q) ||
-        student.dept.toLowerCase().includes(q);
+        student.dept.toLowerCase().includes(q) ||
+        Boolean(student.minor?.toLowerCase().includes(q));
 
       let matchesCategory = true;
       if (selectedCategory === "PHD") {
@@ -364,6 +366,13 @@ export default function GraduatesDirectoryClient({ data }: { data: any }) {
                       {student.honor}
                     </div>
                   )}
+
+                  {/* Minor Specialization Note */}
+                  {student.minor && (
+                    <div className="mt-2.5 p-2 rounded-xl bg-indigo-50/80 border border-indigo-200/70 text-[11px] font-semibold text-indigo-900 leading-snug">
+                      Minor: {student.minor}
+                    </div>
+                  )}
                 </div>
 
 
@@ -477,6 +486,13 @@ export default function GraduatesDirectoryClient({ data }: { data: any }) {
                   <span className="font-bold text-amber-900 bg-amber-50 p-2 rounded-xl block border border-amber-200">
                     {selectedStudent.honor}
                   </span>
+                </div>
+              )}
+
+              {selectedStudent.minor && (
+                <div className="flex justify-between items-center py-2 border-b border-slate-100">
+                  <span className="text-slate-500 font-medium">Minor Specialization:</span>
+                  <span className="font-semibold text-indigo-900 text-right max-w-[250px]">{selectedStudent.minor}</span>
                 </div>
               )}
 

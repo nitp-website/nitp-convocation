@@ -115,6 +115,13 @@ export default function Footer() {
                   Event Gallery
                 </Link>
               </li>
+              {data?.faqs && data.faqs.length > 0 && (
+                <li>
+                  <Link href={year === "2026" ? "/#faqs" : `/${year}#faqs`} className="hover:text-white transition-colors duration-200">
+                    FAQs &amp; Guidelines
+                  </Link>
+                </li>
+              )}
               <li>
                 <a href="https://www.nitp.ac.in" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors duration-200 inline-flex items-center space-x-1.5 group">
                   <span>Official Institute Website</span>

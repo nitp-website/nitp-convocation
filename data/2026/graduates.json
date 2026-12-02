@@ -2288,6 +2288,14 @@
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2203013.jpg"
   },
   {
+    "name": "Ashish Yadav",
+    "roll": "2203019",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2203019.jpg"
+  },
+  {
     "name": "Rohit Kumar Verma",
     "roll": "2203020",
     "dept": "Civil Engineering",
@@ -2405,7 +2413,8 @@
     "dept": "Civil Engineering",
     "prog": "B.Tech",
     "honor": null,
-    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2203050.jpg"
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2203050.jpg",
+    "minor": "Microelectronics & VLSI Design"
   },
   {
     "name": "Golden Kumar",
@@ -2501,7 +2510,8 @@
     "dept": "Civil Engineering",
     "prog": "B.Tech",
     "honor": null,
-    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2203082.jpg"
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2203082.jpg",
+    "minor": "Artificial Intelligence"
   },
   {
     "name": "Kajal Kumari",
@@ -2573,7 +2583,8 @@
     "dept": "Civil Engineering",
     "prog": "B.Tech",
     "honor": null,
-    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2203093.jpg"
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2203093.jpg",
+    "minor": "Artificial Intelligence"
   },
   {
     "name": "Gauhar Maqubool",
@@ -2589,7 +2600,8 @@
     "dept": "Civil Engineering",
     "prog": "B.Tech",
     "honor": null,
-    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2203095.jpg"
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2203095.jpg",
+    "minor": "Internet of Things"
   },
   {
     "name": "Gopulapuram Vivek Shiva",
@@ -2614,6 +2626,14 @@
     "prog": "B.Tech",
     "honor": null,
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2203098.jpg"
+  },
+  {
+    "name": "Bhawna Roy",
+    "roll": "2203101",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2203101.jpg"
   },
   {
     "name": "Shekhar Dayal",
@@ -2693,7 +2713,8 @@
     "dept": "Civil Engineering",
     "prog": "B.Tech",
     "honor": null,
-    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2203115.jpg"
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2203115.jpg",
+    "minor": "Internet of Things"
   },
   {
     "name": "Rishav Anand",
@@ -2710,6 +2731,14 @@
     "prog": "B.Tech",
     "honor": null,
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2203118.jpg"
+  },
+  {
+    "name": "Annepu Divakar",
+    "roll": "2203119",
+    "dept": "Civil Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2203119.jpg"
   },
   {
     "name": "Nayan Kumar Nayan",
@@ -2773,7 +2802,8 @@
     "dept": "Civil Engineering",
     "prog": "B.Tech",
     "honor": null,
-    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2203128.jpg"
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2203128.jpg",
+    "minor": "Communication Engineering"
   },
   {
     "name": "Sandeep Kumar Ray",
@@ -3208,6 +3238,14 @@
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2206038.jpg"
   },
   {
+    "name": "Praveen Jha",
+    "roll": "2206039",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2206039.jpg"
+  },
+  {
     "name": "Chirag Kumar Hariom Kumar Rai",
     "roll": "2206040",
     "dept": "Computer Science & Engineering",
@@ -3254,6 +3292,14 @@
     "prog": "B.Tech",
     "honor": null,
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2206048.jpg"
+  },
+  {
+    "name": "Devulapalli Nagarjun",
+    "roll": "2206049",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2206049.jpg"
   },
   {
     "name": "Rupam Kumari",
@@ -3501,7 +3547,8 @@
     "dept": "Computer Science & Engineering",
     "prog": "B.Tech",
     "honor": null,
-    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2206091.jpg"
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2206091.jpg",
+    "minor": "Microelectronics & VLSI Design"
   },
   {
     "name": "Rishav Kumar",
@@ -4096,6 +4143,14 @@
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2206229.jpg"
   },
   {
+    "name": "Sanapala Sai Siddardha",
+    "roll": "2206230",
+    "dept": "Computer Science & Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2206230.jpg"
+  },
+  {
     "name": "Rahul Kumar",
     "roll": "2206232",
     "dept": "Computer Science & Engineering",
@@ -4624,6 +4679,14 @@
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2206303.jpg"
   },
   {
+    "name": "Akash Kumar",
+    "roll": "2002110",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2002110.jpg"
+  },
+  {
     "name": "Priyesh",
     "roll": "2102115",
     "dept": "Electrical Engineering",
@@ -4816,6 +4879,14 @@
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2202040.jpg"
   },
   {
+    "name": "Rameshwar Lal",
+    "roll": "2202041",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2202041.jpg"
+  },
+  {
     "name": "Shivam Pal",
     "roll": "2202043",
     "dept": "Electrical Engineering",
@@ -4830,6 +4901,14 @@
     "prog": "B.Tech",
     "honor": null,
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2202044.jpg"
+  },
+  {
+    "name": "Shubham Kumar",
+    "roll": "2202046",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2202046.jpg"
   },
   {
     "name": "Shiva Bharati",
@@ -4862,6 +4941,14 @@
     "prog": "B.Tech",
     "honor": null,
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2202055.jpg"
+  },
+  {
+    "name": "Dharavath Hom Sai",
+    "roll": "2202058",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2202058.jpg"
   },
   {
     "name": "Kirtan Patidar",
@@ -5014,6 +5101,14 @@
     "prog": "B.Tech",
     "honor": null,
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2202098.jpg"
+  },
+  {
+    "name": "Md Sohail",
+    "roll": "2202099",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2202099.jpg"
   },
   {
     "name": "Akash Verma",
@@ -5174,6 +5269,14 @@
     "prog": "B.Tech",
     "honor": null,
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2202130.jpg"
+  },
+  {
+    "name": "Gutti Madhu Kumar",
+    "roll": "2202131",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2202131.jpg"
   },
   {
     "name": "Mohd Kaif",
@@ -5504,6 +5607,14 @@
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2202176.jpg"
   },
   {
+    "name": "Harsh Sharma",
+    "roll": "2202177",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2202177.jpg"
+  },
+  {
     "name": "Sawan Kumar",
     "roll": "2004026",
     "dept": "Electronics & Communication Engineering",
@@ -5558,6 +5669,14 @@
     "prog": "B.Tech",
     "honor": null,
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204006.jpg"
+  },
+  {
+    "name": "Akshay Kumar Pandey",
+    "roll": "2204009",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204009.jpg"
   },
   {
     "name": "Aniket Kumar",
@@ -5646,6 +5765,22 @@
     "prog": "B.Tech",
     "honor": null,
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204021.jpg"
+  },
+  {
+    "name": "Abhinav Singh",
+    "roll": "2204024",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204024.jpg"
+  },
+  {
+    "name": "Nauser Alam",
+    "roll": "2204026",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204026.jpg"
   },
   {
     "name": "Abu Talha",
@@ -5776,6 +5911,14 @@
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204058.jpg"
   },
   {
+    "name": "Chiluka Sampath",
+    "roll": "2204061",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204061.jpg"
+  },
+  {
     "name": "Ramavath Teja Naik",
     "roll": "2204062",
     "dept": "Electronics & Communication Engineering",
@@ -5790,6 +5933,22 @@
     "prog": "B.Tech",
     "honor": null,
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204063.jpg"
+  },
+  {
+    "name": "Vani Kumari",
+    "roll": "2204065",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204065.jpg"
+  },
+  {
+    "name": "Sonu Kumar",
+    "roll": "2204066",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204066.jpg"
   },
   {
     "name": "Sintu Kumar",
@@ -5830,6 +5989,14 @@
     "prog": "B.Tech",
     "honor": null,
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204072.jpg"
+  },
+  {
+    "name": "Manibhushan Kumar Singh",
+    "roll": "2204073",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204073.jpg"
   },
   {
     "name": "Zikra Shamim",
@@ -5960,12 +6127,28 @@
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204104.jpg"
   },
   {
+    "name": "Rajan Kumar",
+    "roll": "2204105",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204105.jpg"
+  },
+  {
     "name": "Aditya Narayan Jha",
     "roll": "2204107",
     "dept": "Electronics & Communication Engineering",
     "prog": "B.Tech",
     "honor": null,
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204107.jpg"
+  },
+  {
+    "name": "Thirupati Thrivikram",
+    "roll": "2204109",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204109.jpg"
   },
   {
     "name": "Princy Chaudhary",
@@ -5998,6 +6181,14 @@
     "prog": "B.Tech",
     "honor": null,
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204114.jpg"
+  },
+  {
+    "name": "Chillara Rohith",
+    "roll": "2204115",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204115.jpg"
   },
   {
     "name": "Saloni Kushwaha",
@@ -6085,7 +6276,8 @@
     "dept": "Electronics & Communication Engineering",
     "prog": "B.Tech",
     "honor": null,
-    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204132.jpg"
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204132.jpg",
+    "minor": "Internet of Things"
   },
   {
     "name": "Shikha Thakur",
@@ -6126,6 +6318,14 @@
     "prog": "B.Tech",
     "honor": null,
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204138.jpg"
+  },
+  {
+    "name": "Potnuru Lokesh",
+    "roll": "2204139",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204139.jpg"
   },
   {
     "name": "Aditya Kumar Singh",
@@ -6216,6 +6416,14 @@
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204152.jpg"
   },
   {
+    "name": "Rashmi Priya",
+    "roll": "2204154",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204154.jpg"
+  },
+  {
     "name": "Anjali Rani",
     "roll": "2204156",
     "dept": "Electronics & Communication Engineering",
@@ -6248,6 +6456,14 @@
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204160.jpg"
   },
   {
+    "name": "Umang",
+    "roll": "2204162",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204162.jpg"
+  },
+  {
     "name": "Chirag Jain",
     "roll": "2204163",
     "dept": "Electronics & Communication Engineering",
@@ -6264,6 +6480,14 @@
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204164.jpg"
   },
   {
+    "name": "Pramod Kumar",
+    "roll": "2204165",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204165.jpg"
+  },
+  {
     "name": "Chidagam Naga Lokesh",
     "roll": "2204166",
     "dept": "Electronics & Communication Engineering",
@@ -6278,6 +6502,22 @@
     "prog": "B.Tech",
     "honor": null,
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204167.jpg"
+  },
+  {
+    "name": "Ruppa Adarsh",
+    "roll": "2204168",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204168.jpg"
+  },
+  {
+    "name": "Phoolbabu Kumar",
+    "roll": "2204169",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204169.jpg"
   },
   {
     "name": "Jay Prakash",
@@ -6366,6 +6606,14 @@
     "prog": "B.Tech",
     "honor": null,
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204183.jpg"
+  },
+  {
+    "name": "Swamidasugari Tharak Amruth Raj",
+    "roll": "2204184",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204184.jpg"
   },
   {
     "name": "Mohammad Abdul Razique",
@@ -6504,6 +6752,14 @@
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204205.jpg"
   },
   {
+    "name": "Bardawal Parshuram",
+    "roll": "2204206",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204206.jpg"
+  },
+  {
     "name": "Piyush Kumar Singh",
     "roll": "2204207",
     "dept": "Electronics & Communication Engineering",
@@ -6589,7 +6845,8 @@
     "dept": "Mechanical Engineering",
     "prog": "B.Tech",
     "honor": null,
-    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2201008.jpg"
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2201008.jpg",
+    "minor": "Internet of Things"
   },
   {
     "name": "Adarsh Mishra",
@@ -6630,6 +6887,14 @@
     "prog": "B.Tech",
     "honor": null,
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2201018.jpg"
+  },
+  {
+    "name": "Swadesh Ratan Maurya",
+    "roll": "2201022",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2201022.jpg"
   },
   {
     "name": "Ajit Prasad",
@@ -6765,7 +7030,8 @@
     "dept": "Mechanical Engineering",
     "prog": "B.Tech",
     "honor": null,
-    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2201051.jpg"
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2201051.jpg",
+    "minor": "Microelectronics & VLSI Design"
   },
   {
     "name": "Divyanshu",
@@ -6813,7 +7079,8 @@
     "dept": "Mechanical Engineering",
     "prog": "B.Tech",
     "honor": null,
-    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2201062.jpg"
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2201062.jpg",
+    "minor": "Microelectronics & VLSI Design"
   },
   {
     "name": "Sachin Kumar Paswan",
@@ -7029,7 +7296,8 @@
     "dept": "Mechanical Engineering",
     "prog": "B.Tech",
     "honor": null,
-    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2201112.jpg"
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2201112.jpg",
+    "minor": "Microelectronics & VLSI Design"
   },
   {
     "name": "Aakriti",
@@ -7061,7 +7329,8 @@
     "dept": "Mechanical Engineering",
     "prog": "B.Tech",
     "honor": null,
-    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2201124.jpg"
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2201124.jpg",
+    "minor": "Microelectronics & VLSI Design"
   },
   {
     "name": "Abhinav Anand",
@@ -7085,7 +7354,8 @@
     "dept": "Mechanical Engineering",
     "prog": "B.Tech",
     "honor": null,
-    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2201131.jpg"
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2201131.jpg",
+    "minor": "Communication Engineering"
   },
   {
     "name": "Ritik Paswan",
@@ -7253,7 +7523,16 @@
     "dept": "Mechanical Engineering",
     "prog": "B.Tech",
     "honor": null,
-    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2201160.jpg"
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2201160.jpg",
+    "minor": "Artificial Intelligence"
+  },
+  {
+    "name": "Savara Rajesh",
+    "roll": "2201161",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2201161.jpg"
   },
   {
     "name": "Rudra Prasad Hansdah",
@@ -7293,7 +7572,8 @@
     "dept": "Mechanical Engineering",
     "prog": "B.Tech",
     "honor": null,
-    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2201166.jpg"
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2201166.jpg",
+    "minor": "Communication Engineering"
   },
   {
     "name": "Bhukya Siddartha Nayak",

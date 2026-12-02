@@ -10,7 +10,7 @@ import AwardeesSection from "@/components/AwardeesSection";
 import DegreeRecipientsSection from "@/components/DegreeRecipientsSection";
 import ConvocationGallery from "@/components/ConvocationGallery";
 import CeremonySchedule from "@/components/CeremonySchedule";
-import HelpDeskSection from "@/components/HelpDeskSection";
+import FaqSection from "@/components/FaqSection";
 import Footer from "@/components/Footer";
 
 export default async function Home() {
@@ -45,8 +45,8 @@ export default async function Home() {
         {/* 9. Convocation Moments Gallery Section */}
         <ConvocationGallery />
 
-        {/* 11. Help Desk & FAQ Section */}
-        {/* <HelpDeskSection /> */}
+        {/* 10. Frequently Asked Questions */}
+        <FaqSection />
       </main>
 
       {/* 12. Institutional Footer */}
