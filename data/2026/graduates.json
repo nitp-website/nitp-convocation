@@ -5799,6 +5799,14 @@
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204032.jpg"
   },
   {
+    "name": "Nigam",
+    "roll": "2204033",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
     "name": "Sabadu Sai Ganesh Reddy",
     "roll": "2204034",
     "dept": "Electronics & Communication Engineering",
@@ -6261,6 +6269,14 @@
     "prog": "B.Tech",
     "honor": null,
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204129.jpg"
+  },
+  {
+    "name": "Aditya Srivastav",
+    "roll": "2204130",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
   },
   {
     "name": "Pratik Kumar",
@@ -6897,6 +6913,14 @@
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2201022.jpg"
   },
   {
+    "name": "Aditya Kumar",
+    "roll": "2201023",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
     "name": "Ajit Prasad",
     "roll": "2201024",
     "dept": "Mechanical Engineering",
@@ -6951,6 +6975,14 @@
     "prog": "B.Tech",
     "honor": null,
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2201034.jpg"
+  },
+  {
+    "name": "Prithvi Raj Chauhan",
+    "roll": "2201035",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
   },
   {
     "name": "Pallavi Sharma",

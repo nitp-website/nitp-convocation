@@ -56,10 +56,6 @@ export default function FaqsClient({ data }: { data: { year?: string; info?: { I
       {/* Hero Header */}
       <section className="bg-gradient-to-r from-slate-900 via-blue-950 to-slate-900 text-white pt-32 sm:pt-36 pb-14 px-4 sm:px-6 lg:px-8 text-center shadow-inner relative overflow-hidden">
         <div className="max-w-4xl mx-auto space-y-3 relative z-10">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white/10 border border-white/20 text-amber-300 text-xs font-bold uppercase tracking-widest">
-            <HelpCircle className="w-3.5 h-3.5" aria-hidden="true" />
-            <span>Frequently Asked Questions</span>
-          </div>
           <h1 className="text-4xl md:text-5xl font-serif font-extrabold tracking-tight text-white">
             Convocation FAQs &amp; Guidelines
           </h1>
