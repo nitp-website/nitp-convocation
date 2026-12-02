@@ -98,13 +98,17 @@ export default function Navbar() {
       name: "Graduate Directory", 
       href: activeYear === "2026" ? "/graduates" : `/${activeYear}/graduates` 
     },
+    { 
+      name: "FAQs", 
+      href: activeYear === "2026" ? "/faqs" : `/${activeYear}/faqs` 
+    },
   ];
 
   const isActive = (path: string) => {
     if (path === "/" || path === `/${activeYear}`) {
       return pathname === "/" || pathname === `/${activeYear}`;
     }
-    return pathname === path;
+    return pathname === path || (activeYear === "2026" && pathname === `/2026${path}`);
   };
 
   const currentEditionDisplay = activeYear === "2024" 
@@ -139,7 +143,7 @@ export default function Navbar() {
               <span className="text-xs font-semibold text-slate-700 tracking-wide">
                 राष्ट्रीय प्रौद्योगिकी संस्थान पटना
               </span>
-              <span className="text-base sm:text-lg font-serif font-bold text-slate-900 leading-tight">
+              <span className="text-base sm:text-lg lg:text-base xl:text-lg font-serif font-bold text-slate-900 leading-tight lg:whitespace-nowrap">
                 National Institute of Technology Patna
               </span>
               <span className="text-[10px] text-amber-800 font-bold tracking-wider uppercase flex items-center space-x-1">
@@ -149,14 +153,14 @@ export default function Navbar() {
           </Link>
 
           {/* Desktop Navigation Links */}
-          <nav className="hidden lg:flex items-center space-x-6 text-[14px] font-semibold text-slate-700">
+          <nav className="hidden lg:flex items-center space-x-3.5 xl:space-x-6 text-[13px] xl:text-[14px] font-semibold text-slate-700">
             {navLinks.map((link) => {
               const active = isActive(link.href);
               return (
                 <Link
                   key={link.name}
                   href={link.href}
-                  className={`transition-colors duration-200 cursor-pointer relative py-1 ${
+                  className={`whitespace-nowrap transition-colors duration-200 cursor-pointer relative py-1 ${
                     active
                       ? "text-blue-700 font-bold"
                       : "text-slate-700 hover:text-blue-700"
@@ -171,11 +175,11 @@ export default function Navbar() {
             })}
 
             {/* Previous Convocations Dropdown (Desktop) */}
-            <div className="relative" ref={dropdownRef}>
+            <div className="relative shrink-0" ref={dropdownRef}>
               <button
                 type="button"
                 onClick={() => setArchiveDropdownOpen((prev) => !prev)}
-                className={`flex items-center gap-1.5 px-3 py-1.5 rounded-xl border text-[13px] font-bold tracking-wide transition-all cursor-pointer ${
+                className={`whitespace-nowrap flex items-center gap-1.5 px-2.5 xl:px-3 py-1.5 rounded-xl border text-[11px] xl:text-[13px] font-bold tracking-wide transition-all cursor-pointer ${
                   archiveDropdownOpen
                     ? "bg-slate-900 text-white border-slate-900 shadow-sm"
                     : "bg-slate-100/80 hover:bg-slate-200/80 text-slate-800 border-slate-200"

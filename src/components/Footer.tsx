@@ -117,7 +117,7 @@ export default function Footer() {
               </li>
               {data?.faqs && data.faqs.length > 0 && (
                 <li>
-                  <Link href={year === "2026" ? "/#faqs" : `/${year}#faqs`} className="hover:text-white transition-colors duration-200">
+                  <Link href={year === "2026" ? "/faqs" : `/${year}/faqs`} className="hover:text-white transition-colors duration-200">
                     FAQs &amp; Guidelines
                   </Link>
                 </li>
