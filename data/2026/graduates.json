@@ -608,6 +608,14 @@
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/205HS017.jpg"
   },
   {
+    "name": "Sunny Choudhary",
+    "roll": "205HS020",
+    "dept": "Humanities & Social Sciences",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/205HS020.jpg"
+  },
+  {
     "name": "Anjani Kumar",
     "roll": "215HS007",
     "dept": "Humanities & Social Sciences",
@@ -662,6 +670,14 @@
     "prog": "Ph.D.",
     "honor": null,
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/205ME009.jpg"
+  },
+  {
+    "name": "Rajeev Ranjan",
+    "roll": "205ME010",
+    "dept": "Mechanical Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/205ME010.jpg"
   },
   {
     "name": "Kundan Kumar Sharma",
