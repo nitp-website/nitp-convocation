@@ -48,13 +48,28 @@
     "designation": "Distinguished Guest, XV Convocation",
     "role": "Major General (Retd.), Indian Army • Alumnus (BCE/NIT Patna 1980)",
     "org": "Corps of Engineers (Retd.) & Former Director, Survey of India",
-    "image": "/images/souvenir/bd_sharma.jpg",
+    "image": "/images/souvenir/bharat_das_sharma.jpg",
     "highlight": true,
     "badge": "Distinguished Guest",
     "bio": [
       "Major General Bharat Das Sharma (Retd.) is a distinguished alumnus of BCE/NIT Patna, having earned his B.E. in Civil Engineering in 1980. He subsequently pursued Survey Engineering (STI Hyderabad, 1986), a Master of Computer Applications from BIT Mesra, Ranchi (2000), Digital Mapping & GIS (STI Hyderabad, 2001), and an MBA in Disaster Management from GGSIPU, New Delhi (2012).",
       "Commissioned into the Indian Army Corps of Engineers on 19 December 1981 from IMA Dehradun, he rendered 35 years of distinguished service before retiring as Major General on 31 January 2016. He served as Task Force Commander in Operation Pawan (Sri Lanka, 1988), earning the Videsh Sewa Medal, and as Team Commander in Operation Meghdoot (Siachen Glacier, 1990), earning the Siachen Glacier Medal.",
       "As a Technical Team Leader, he resolved long-pending Indo-Bhutan and Indo-Myanmar international boundary pillar demarcations, served as Deputy Director General (DDG) in the Military Operation Directorate at Army HQ New Delhi (2007–2010), and as Director, Survey of India, Jharkhand Directorate, Ranchi (2012–2015), leading the Digital Map of Jharkhand and the Ranchi Smart City Digital Guide Map."
+    ]
+  },
+  {
+    "name": "Shri Narendra Narayan Rai",
+    "designation": "Distinguished Guest, XV Convocation",
+    "role": "Former Executive Director, NTPC Ltd. • Alumnus (BCE/NIT Patna, Admitted 1975)",
+    "org": "NTPC Ltd. & Former CEO, Meja Urja Nigam Pvt. Ltd.",
+    "image": "/images/souvenir/nn_rai.jpg",
+    "highlight": true,
+    "badge": "Distinguished Guest",
+    "bio": [
+      "Shri Narendra Narayan Rai is a civil engineer with over 38 years in India's power sector. A graduate in Civil Engineering from Bihar College of Engineering, Patna (now NIT Patna), admitted in the year 1975, he began his career with the Damodar Valley Corporation in 1981 and served NTPC Ltd. for more than three decades, retiring in 2019 as Executive Director (Business Excellence) at the Corporate Office.",
+      "His specialisation was executing large thermal power projects to schedule. At NTPC Dadri, he led the completion of the civil and structural works for two 490 MW units within the tight timeline set by the 2010 Commonwealth Games in Delhi. As Head of Project at NTPC Solapur, and later as Chief Executive Officer of Meja Urja Nigam Pvt. Ltd., a joint venture of NTPC and the Government of Uttar Pradesh, he saw two 2 × 660 MW stations through to on-time completion.",
+      "His record is marked by resolving the land, community and financing constraints that commonly delay such projects. At Solapur, with no state Right of Use law in place, he secured about 850 acres from some 1,200 farmers by mutual consent and completed a 117 km water pipeline ahead of the plant's boiler light-up. At Meja, he renegotiated the project loan with Power Finance Corporation at a lower rate of interest, saving Meja Urja Nigam about ₹250 crore. At Kanti (KBUNL), he tied up a bank consortium loan led by SBI that cleared the way for construction to begin.",
+      "Under his leadership, NTPC Solapur received the Swarna Shakti Award in three consecutive years, and the township he developed there was later adjudged the Best Township among Central Government establishments (2022)."
     ]
   },
   {
@@ -65,7 +80,7 @@
     "image": "/images/souvenir/ashok_modi.jpg",
     "highlight": false,
     "badge": "Chairperson, BOG",
-    "profileUrl": "/Administration/ChairpersonBOG",
+    "profileUrl": "https://nitp.ac.in/Administration/ChairpersonBOG",
     "bio": [
       "Shri Ashok Kumar Modi is a prolific entrepreneur and passionate social worker. In the face of several adversities, he founded Eden Group, a Real Estate developer of Kolkata in the year 1987. He is also into the business of High quality Tea Manufacturing in upper Assam for several decades. In the past, he has had valuable experience running many businesses like textile manufacturing and fan manufacturing.",
       "More passionate about social work and nation building than even his businesses, he has mentored scores of social sector organizations and been a founding member of prominent NGO’s like Friends of Tribals Society (FTS) running about 80,000+ Ekal Vidyalaya in the interiors of Bharat."
