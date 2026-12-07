@@ -19,9 +19,12 @@
     "departmentsCount": "11 Academic Departments",
     "registrationUrl": "https://mis.nitp.ac.in/",
     "liveStreamUrl": "https://www.youtube.com/live/DudSlqbP3CE?si=_7u8k1HvsWmVTF_0",
-    "posterImage": "/NIT Patna 15th Convocation Poster.png",
+    "rehearsalVideoUrl": "https://www.youtube.com/watch?v=cFxESXpYfd4",
+    "convocation2025VideoUrl": "https://www.youtube.com/watch?v=oxhnDvJsSWQ",
     "registrationQrImage": "/Registration QR.png",
     "liveStreamQrImage": "/Live Stream QR.png",
+    "rehearsalQrImage": "/Rehearsal QR.png",
+    "convocation2025QrImage": "/2025 Convocation QR.png",
     "isUpcoming": false
   },
   "PROGRAMME_EVENTS": [],

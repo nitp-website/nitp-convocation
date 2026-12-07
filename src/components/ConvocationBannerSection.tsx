@@ -2,12 +2,30 @@
 
 import Image from "next/image";
 import React, { useState, useEffect } from "react";
-import { ExternalLink, QrCode, Radio, Maximize2, Download, X } from "lucide-react";
+import { ExternalLink, QrCode, Radio, Video, History, Maximize2, Download, X } from "lucide-react";
 import { useConvocation } from "@/context/ConvocationContext";
 
+interface QrCardConfig {
+  id: string;
+  badge: string;
+  title: string;
+  description: string;
+  qrImage?: string;
+  qrAlt: string;
+  qrWidth: number;
+  qrHeight: number;
+  url?: string;
+  ctaLabel: string;
+  icon: React.ReactNode;
+  badgeClass: string;
+  hoverBorderClass: string;
+  buttonClass: string;
+  pixelated?: boolean;
+}
+
 /**
- * Displays the official convocation poster/banner alongside scannable QR cards
- * for registration and live streaming when configured for the edition.
+ * Displays quick-access scannable QR cards (registration, live stream,
+ * rehearsal, and previous convocation reference) alongside an optional poster.
  */
 export default function ConvocationBannerSection() {
   const { data } = useConvocation();
@@ -28,16 +46,97 @@ export default function ConvocationBannerSection() {
     posterImage,
     registrationQrImage,
     liveStreamQrImage,
+    rehearsalQrImage,
+    convocation2025QrImage,
     registrationUrl,
     liveStreamUrl,
+    rehearsalVideoUrl,
+    convocation2025VideoUrl,
     edition,
     date,
     venue,
   } = info;
 
-  if (!posterImage && !registrationQrImage && !liveStreamQrImage) {
+  const qrCards: QrCardConfig[] = [
+    {
+      id: "registration",
+      badge: "Registration",
+      title: "Register Here",
+      description: "Scan QR code to open the MIS registration portal",
+      qrImage: registrationQrImage,
+      qrAlt: "QR code linking to NIT Patna MIS registration portal",
+      qrWidth: 150,
+      qrHeight: 147,
+      url: registrationUrl,
+      ctaLabel: "Open MIS Portal",
+      icon: <QrCode className="w-3.5 h-3.5" aria-hidden="true" />,
+      badgeClass: "bg-blue-50 border-blue-200 text-blue-800",
+      hoverBorderClass: "hover:border-blue-300",
+      buttonClass: "bg-blue-700 hover:bg-blue-800 focus-visible:outline-blue-700",
+      pixelated: true,
+    },
+    {
+      id: "livestream",
+      badge: "Broadcast",
+      title: "Live Streaming",
+      description: "Scan QR code to watch the live convocation broadcast",
+      qrImage: liveStreamQrImage,
+      qrAlt: "QR code linking to 15th Convocation YouTube live stream",
+      qrWidth: 153,
+      qrHeight: 153,
+      url: liveStreamUrl,
+      ctaLabel: "Watch Live Stream",
+      icon: <Radio className="w-3.5 h-3.5" aria-hidden="true" />,
+      badgeClass: "bg-rose-50 border-rose-200 text-rose-800",
+      hoverBorderClass: "hover:border-rose-300",
+      buttonClass: "bg-slate-900 hover:bg-rose-700 focus-visible:outline-slate-900",
+      pixelated: true,
+    },
+    {
+      id: "rehearsal",
+      badge: "Rehearsal",
+      title: "Convocation Rehearsal",
+      description: "Scan QR code to watch the rehearsal proceedings video",
+      qrImage: rehearsalQrImage,
+      qrAlt: "QR code linking to 15th Convocation rehearsal video",
+      qrWidth: 1024,
+      qrHeight: 1024,
+      url: rehearsalVideoUrl,
+      ctaLabel: "Watch Rehearsal",
+      icon: <Video className="w-3.5 h-3.5" aria-hidden="true" />,
+      badgeClass: "bg-amber-50 border-amber-200 text-amber-800",
+      hoverBorderClass: "hover:border-amber-300",
+      buttonClass: "bg-amber-700 hover:bg-amber-800 focus-visible:outline-amber-700",
+    },
+    {
+      id: "convocation-2025",
+      badge: "XIV Edition",
+      title: "2025 Convocation",
+      description: "Scan QR code to watch the 14th Convocation (2025) video",
+      qrImage: convocation2025QrImage,
+      qrAlt: "QR code linking to 2025 Convocation video",
+      qrWidth: 1024,
+      qrHeight: 1024,
+      url: convocation2025VideoUrl,
+      ctaLabel: "Watch 2025 Video",
+      icon: <History className="w-3.5 h-3.5" aria-hidden="true" />,
+      badgeClass: "bg-indigo-50 border-indigo-200 text-indigo-800",
+      hoverBorderClass: "hover:border-indigo-300",
+      buttonClass: "bg-indigo-700 hover:bg-indigo-800 focus-visible:outline-indigo-700",
+    },
+  ].filter((card) => Boolean(card.qrImage));
+
+  if (!posterImage && qrCards.length === 0) {
     return null;
   }
+
+  const qrGridClass = posterImage
+    ? "grid grid-cols-1 sm:grid-cols-2 gap-6"
+    : qrCards.length >= 4
+    ? "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 lg:gap-6"
+    : qrCards.length === 3
+    ? "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"
+    : "grid grid-cols-1 sm:grid-cols-2 max-w-3xl mx-auto gap-6";
 
   return (
     <section
@@ -46,7 +145,7 @@ export default function ConvocationBannerSection() {
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-          {/* Left Column: Official Convocation Poster / Banner */}
+          {/* Left Column: Optional Convocation Poster / Banner */}
           {posterImage && (
             <div className="lg:col-span-5 flex flex-col items-center">
               <div className="w-full max-w-md bg-[#FBF9F5] rounded-3xl p-3 sm:p-4 border border-amber-200/80 shadow-xl shadow-slate-200/60">
@@ -74,103 +173,76 @@ export default function ConvocationBannerSection() {
             </div>
           )}
 
-          {/* Right Column: QR Access Cards for Registration & Live Stream */}
+          {/* QR Access Cards */}
           <div className={posterImage ? "lg:col-span-7 space-y-8" : "lg:col-span-12 space-y-8"}>
-            <div className="space-y-3 text-center lg:text-left">
+            <div className={`space-y-3 ${posterImage ? "text-center lg:text-left" : "text-center"}`}>
               <h2 className="text-3xl sm:text-4xl font-serif font-black text-slate-950 tracking-tight">
-                Official Banner &amp; <span className="text-blue-700">Quick Access QRs</span>
+                {posterImage ? (
+                  <>
+                    Official Banner &amp; <span className="text-blue-700">Quick Access QRs</span>
+                  </>
+                ) : (
+                  <>
+                    Convocation <span className="text-blue-700">Quick Access QRs</span>
+                  </>
+                )}
               </h2>
-              <p className="text-sm sm:text-base text-slate-600 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+              <p
+                className={`text-sm sm:text-base text-slate-600 max-w-2xl leading-relaxed ${
+                  posterImage ? "mx-auto lg:mx-0" : "mx-auto"
+                }`}
+              >
                 {edition || "15th Annual Convocation Ceremony"} &bull; {date} &bull; {venue}
               </p>
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-              {/* 1. Registration QR Card */}
-              {registrationQrImage && (
-                <div className="bg-[#F8FAFC] rounded-3xl p-6 sm:p-7 border border-slate-200/90 shadow-sm hover:shadow-lg hover:border-blue-300 transition-all flex flex-col items-center justify-between text-center gap-5">
+            <div className={qrGridClass}>
+              {qrCards.map((card) => (
+                <div
+                  key={card.id}
+                  className={`bg-[#F8FAFC] rounded-3xl p-5 sm:p-6 border border-slate-200/90 shadow-sm hover:shadow-lg ${card.hoverBorderClass} transition-all flex flex-col items-center justify-between text-center gap-5`}
+                >
                   <div className="space-y-2">
-                    <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-50 border border-blue-200 text-blue-800 text-[11px] font-bold uppercase tracking-wider">
-                      <QrCode className="w-3.5 h-3.5" aria-hidden="true" />
-                      <span>Registration</span>
+                    <div
+                      className={`inline-flex items-center gap-1.5 px-3 py-1 rounded-full border text-[11px] font-bold uppercase tracking-wider ${card.badgeClass}`}
+                    >
+                      {card.icon}
+                      <span>{card.badge}</span>
                     </div>
                     <h3 className="text-xl font-serif font-bold text-slate-900">
-                      Register Here
+                      {card.title}
                     </h3>
                     <p className="text-xs text-slate-600">
-                      Scan QR code to open the MIS registration portal
+                      {card.description}
                     </p>
                   </div>
 
                   <div className="bg-white p-4 rounded-2xl border border-slate-200 shadow-inner flex items-center justify-center">
                     <Image
-                      src={encodeURI(registrationQrImage)}
-                      alt="QR code linking to NIT Patna MIS registration portal"
-                      width={150}
-                      height={147}
+                      src={encodeURI(card.qrImage!)}
+                      alt={card.qrAlt}
+                      width={card.qrWidth}
+                      height={card.qrHeight}
                       unoptimized
                       loading="lazy"
-                      style={{ imageRendering: "pixelated" }}
+                      style={card.pixelated ? { imageRendering: "pixelated" } : undefined}
                       className="w-36 h-36 object-contain"
                     />
                   </div>
 
-                  {registrationUrl && (
+                  {card.url && (
                     <a
-                      href={registrationUrl}
+                      href={card.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="w-full inline-flex items-center justify-center gap-2 min-h-[44px] px-4 py-2.5 rounded-xl bg-blue-700 hover:bg-blue-800 text-white font-bold text-xs sm:text-sm transition-colors shadow-sm focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+                      className={`w-full inline-flex items-center justify-center gap-2 min-h-[44px] px-4 py-2.5 rounded-xl text-white font-bold text-xs sm:text-sm transition-colors shadow-sm focus-visible:outline-3 focus-visible:outline-offset-2 ${card.buttonClass}`}
                     >
-                      <span>Open MIS Portal</span>
+                      <span>{card.ctaLabel}</span>
                       <ExternalLink className="w-4 h-4 shrink-0" aria-hidden="true" />
                     </a>
                   )}
                 </div>
-              )}
-
-              {/* 2. Live Stream QR Card */}
-              {liveStreamQrImage && (
-                <div className="bg-[#F8FAFC] rounded-3xl p-6 sm:p-7 border border-slate-200/90 shadow-sm hover:shadow-lg hover:border-rose-300 transition-all flex flex-col items-center justify-between text-center gap-5">
-                  <div className="space-y-2">
-                    <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-rose-50 border border-rose-200 text-rose-800 text-[11px] font-bold uppercase tracking-wider">
-                      <Radio className="w-3.5 h-3.5" aria-hidden="true" />
-                      <span>Broadcast</span>
-                    </div>
-                    <h3 className="text-xl font-serif font-bold text-slate-900">
-                      Live Streaming
-                    </h3>
-                    <p className="text-xs text-slate-600">
-                      Scan QR code to watch the live convocation broadcast
-                    </p>
-                  </div>
-
-                  <div className="bg-white p-4 rounded-2xl border border-slate-200 shadow-inner flex items-center justify-center">
-                    <Image
-                      src={encodeURI(liveStreamQrImage)}
-                      alt="QR code linking to 15th Convocation YouTube live stream"
-                      width={153}
-                      height={153}
-                      unoptimized
-                      loading="lazy"
-                      style={{ imageRendering: "pixelated" }}
-                      className="w-36 h-36 object-contain"
-                    />
-                  </div>
-
-                  {liveStreamUrl && (
-                    <a
-                      href={liveStreamUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="w-full inline-flex items-center justify-center gap-2 min-h-[44px] px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-rose-700 text-white font-bold text-xs sm:text-sm transition-colors shadow-sm focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-slate-900"
-                    >
-                      <span>Watch Live Stream</span>
-                      <ExternalLink className="w-4 h-4 shrink-0" aria-hidden="true" />
-                    </a>
-                  )}
-                </div>
-              )}
+              ))}
             </div>
           </div>
         </div>
