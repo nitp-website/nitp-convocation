@@ -449,7 +449,7 @@ export default function AwardsPageClient({ data }: { data: any }) {
                   Best Graduate Students (Boy &amp; Girl), {data.year || "2025"}
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-500">
-                  Conferred with a sum of Rs. 10,001/- along with an Official Letter of Appreciation.
+                  Conferred with an Official Letter of Appreciation.
                 </p>
               </div>
             </div>
@@ -480,10 +480,6 @@ export default function AwardsPageClient({ data }: { data: any }) {
                     <p className="text-sm font-semibold text-blue-800">
                       {bg.dept}
                     </p>
-                    <div className="pt-3 border-t border-slate-100 text-xs text-slate-700 mt-2">
-                      <strong className="text-slate-900">Prize Award:</strong>{" "}
-                      <span className="font-extrabold text-amber-700">{bg.cash}</span>
-                    </div>
                   </div>
                 </div>
               ))}
