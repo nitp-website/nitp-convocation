@@ -463,8 +463,10 @@ export default function AwardsPageClient({ data }: { data: any }) {
                   {/* Photo */}
                   <div className="w-32 h-36 rounded-2xl overflow-hidden bg-slate-100 shrink-0 border-2 border-amber-400 shadow-md group-hover:scale-105 transition-transform">
                     <img
-                      src={bg.image}
+                      src={bg.image || DEFAULT_GRADUATE_IMAGE}
                       alt={bg.name}
+                      loading="lazy"
+                      onError={handleImageError}
                       className="w-full h-full object-cover object-top"
                     />
                   </div>

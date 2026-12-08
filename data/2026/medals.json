@@ -123,6 +123,25 @@
       "gender": "m"
     }
   ],
-  "BEST_GRADUATES": [],
+  "BEST_GRADUATES": [
+    {
+      "name": "Adarsh Mishra",
+      "dept": "Mechanical Engineering",
+      "roll": "2201009",
+      "title": "Best Graduate (Boy)",
+      "cash": "Rs. 10,001/- with Letter of Appreciation",
+      "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2201009.jpg",
+      "gender": "m"
+    },
+    {
+      "name": "Alka Minj",
+      "dept": "Electronics & Communication Engineering",
+      "roll": "2204181",
+      "title": "Best Graduate (Girl)",
+      "cash": "Rs. 10,001/- with Letter of Appreciation",
+      "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204181.jpg",
+      "gender": "f"
+    }
+  ],
   "ENDOWMENT_AWARDS": []
 }
