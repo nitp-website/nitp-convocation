@@ -24,6 +24,14 @@
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/215PH008.jpg"
   },
   {
+    "name": "Avinash Kumar Singh",
+    "roll": "165AR03",
+    "dept": "Architecture & Planning",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
     "name": "Naveen Sharma",
     "roll": "215AR013",
     "dept": "Architecture & Planning",
@@ -56,6 +64,22 @@
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/215AR016.jpg"
   },
   {
+    "name": "Amit Kumar Bala",
+    "roll": "215AR019",
+    "dept": "Architecture & Planning",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Pragati Srivastava",
+    "roll": "215AR020",
+    "dept": "Architecture & Planning",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
     "name": "Shailja U Sakharkar",
     "roll": "225AR011",
     "dept": "Architecture & Planning",
@@ -86,6 +110,14 @@
     "prog": "Ph.D.",
     "honor": null,
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/205CH009.jpg"
+  },
+  {
+    "name": "Ujjain Chaurasia",
+    "roll": "215CH001",
+    "dept": "Chemistry",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
   },
   {
     "name": "Vivek Kumar Sharma",
@@ -192,6 +224,14 @@
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/205CE001.jpg"
   },
   {
+    "name": "Ranjeet Kumar Bharatee",
+    "roll": "205CE008",
+    "dept": "Civil Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
     "name": "Sunil Priyadarsh",
     "roll": "205CE012",
     "dept": "Civil Engineering",
@@ -208,12 +248,28 @@
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/205CE050.jpg"
   },
   {
+    "name": "Rajesh Ranjan",
+    "roll": "215CE002",
+    "dept": "Civil Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
     "name": "Chandan Kumar",
     "roll": "215CE005",
     "dept": "Civil Engineering",
     "prog": "Ph.D.",
     "honor": null,
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/215CE005.jpg"
+  },
+  {
+    "name": "Guru Das",
+    "roll": "215CE006",
+    "dept": "Civil Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
   },
   {
     "name": "Nadgouda Pavan Anil",
@@ -246,6 +302,22 @@
     "prog": "Ph.D.",
     "honor": null,
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/225CE042.jpg"
+  },
+  {
+    "name": "Santosh Kumar Rai",
+    "roll": "185CS12",
+    "dept": "Computer Science & Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
+    "name": "Amitesh Kumar Pandit",
+    "roll": "195CS08",
+    "dept": "Computer Science & Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
   },
   {
     "name": "Mohammad Aknan",
@@ -312,12 +384,28 @@
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/205CS048.jpg"
   },
   {
+    "name": "Abhinandan Banik",
+    "roll": "205CS053",
+    "dept": "Computer Science & Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
     "name": "Anil Kumar Pandey",
     "roll": "205CS063",
     "dept": "Computer Science & Engineering",
     "prog": "Ph.D.",
     "honor": null,
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/205CS063.jpg"
+  },
+  {
+    "name": "Prince Pandey",
+    "roll": "215CS006",
+    "dept": "Computer Science & Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
   },
   {
     "name": "Naveen Kumar Tiwari",
@@ -344,12 +432,28 @@
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/225CS006.jpg"
   },
   {
+    "name": "Twinkle Tyagi",
+    "roll": "235CS026",
+    "dept": "Computer Science & Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
     "name": "Soniya Rohhila",
     "roll": "235CS032",
     "dept": "Computer Science & Engineering",
     "prog": "Ph.D.",
     "honor": null,
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/235CS032.jpg"
+  },
+  {
+    "name": "Tabish Shanu",
+    "roll": "185EE06",
+    "dept": "Electrical Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
   },
   {
     "name": "Rajiv Ranjan Sinha",
@@ -488,12 +592,28 @@
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/205EC003.jpg"
   },
   {
+    "name": "Sonam Tyagi",
+    "roll": "205EC005",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
     "name": "Rachit Patel",
     "roll": "205EC006",
     "dept": "Electronics & Communication Engineering",
     "prog": "Ph.D.",
     "honor": null,
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/205EC006.jpg"
+  },
+  {
+    "name": "Prem Chand Yadava",
+    "roll": "205EC008",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
   },
   {
     "name": "Prabhakar Sharma",
@@ -576,6 +696,14 @@
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/225EC016.jpg"
   },
   {
+    "name": "Ranjeet Prajapati",
+    "roll": "235EC017",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
     "name": "Subodh Kumar",
     "roll": "195HS11",
     "dept": "Humanities & Social Sciences",
@@ -624,6 +752,14 @@
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/215HS007.jpg"
   },
   {
+    "name": "Manish Kumar Verma",
+    "roll": "215HS016",
+    "dept": "Humanities & Social Sciences",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
     "name": "Tanushri",
     "roll": "225MA003",
     "dept": "Mathematics",
@@ -664,6 +800,14 @@
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/195ME12.jpg"
   },
   {
+    "name": "Amit Kumar Srivastava",
+    "roll": "195ME42",
+    "dept": "Mechanical Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
     "name": "Mohan Singh",
     "roll": "205ME009",
     "dept": "Mechanical Engineering",
@@ -688,12 +832,28 @@
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/205ME011.jpg"
   },
   {
+    "name": "Sanjeet Kumar",
+    "roll": "205ME017",
+    "dept": "Mechanical Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
+  },
+  {
     "name": "Amit Pratap Singh",
     "roll": "205ME020",
     "dept": "Mechanical Engineering",
     "prog": "Ph.D.",
     "honor": null,
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/205ME020.jpg"
+  },
+  {
+    "name": "Ajay Kumar",
+    "roll": "205ME023",
+    "dept": "Mechanical Engineering",
+    "prog": "Ph.D.",
+    "honor": null,
+    "image": null
   },
   {
     "name": "Ashish Gaurav",
