@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import React, { useState, useEffect } from "react";
-import { ExternalLink, QrCode, Radio, Video, History, Maximize2, Download, X } from "lucide-react";
+import { ExternalLink, QrCode, Radio, Video, History, Compass, Maximize2, Download, X } from "lucide-react";
 import { useConvocation } from "@/context/ConvocationContext";
 
 interface QrCardConfig {
@@ -48,10 +48,12 @@ export default function ConvocationBannerSection() {
     liveStreamQrImage,
     rehearsalQrImage,
     convocation2025QrImage,
+    journeyQrImage,
     registrationUrl,
     liveStreamUrl,
     rehearsalVideoUrl,
     convocation2025VideoUrl,
+    journeyVideoUrl,
     edition,
     date,
     venue,
@@ -124,19 +126,41 @@ export default function ConvocationBannerSection() {
       hoverBorderClass: "hover:border-indigo-300",
       buttonClass: "bg-indigo-700 hover:bg-indigo-800 focus-visible:outline-indigo-700",
     },
+    {
+      id: "convocation-journey",
+      badge: "Journey Guide",
+      title: "Complete Journey of Convocation",
+      description: "Scan QR code to watch the complete convocation journey video",
+      qrImage: journeyQrImage,
+      qrAlt: "QR code linking to Complete Journey of Convocation video",
+      qrWidth: 414,
+      qrHeight: 419,
+      url: journeyVideoUrl,
+      ctaLabel: "Watch Journey Video",
+      icon: <Compass className="w-3.5 h-3.5" aria-hidden="true" />,
+      badgeClass: "bg-emerald-50 border-emerald-200 text-emerald-800",
+      hoverBorderClass: "hover:border-emerald-300",
+      buttonClass: "bg-emerald-700 hover:bg-emerald-800 focus-visible:outline-emerald-700",
+    },
   ].filter((card) => Boolean(card.qrImage));
 
   if (!posterImage && qrCards.length === 0) {
     return null;
   }
 
+  const useCenteredFlex = !posterImage && qrCards.length === 5;
   const qrGridClass = posterImage
     ? "grid grid-cols-1 sm:grid-cols-2 gap-6"
+    : useCenteredFlex
+    ? "flex flex-wrap justify-center gap-6"
     : qrCards.length >= 4
     ? "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 lg:gap-6"
     : qrCards.length === 3
     ? "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"
     : "grid grid-cols-1 sm:grid-cols-2 max-w-3xl mx-auto gap-6";
+  const qrCardWidthClass = useCenteredFlex
+    ? "w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)]"
+    : "";
 
   return (
     <section
@@ -200,7 +224,7 @@ export default function ConvocationBannerSection() {
               {qrCards.map((card) => (
                 <div
                   key={card.id}
-                  className={`bg-[#F8FAFC] rounded-3xl p-5 sm:p-6 border border-slate-200/90 shadow-sm hover:shadow-lg ${card.hoverBorderClass} transition-all flex flex-col items-center justify-between text-center gap-5`}
+                  className={`${qrCardWidthClass} bg-[#F8FAFC] rounded-3xl p-5 sm:p-6 border border-slate-200/90 shadow-sm hover:shadow-lg ${card.hoverBorderClass} transition-all flex flex-col items-center justify-between text-center gap-5`}
                 >
                   <div className="space-y-2">
                     <div
