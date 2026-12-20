@@ -11,7 +11,7 @@ import AwardeesSection from "@/components/AwardeesSection";
 import DegreeRecipientsSection from "@/components/DegreeRecipientsSection";
 import ConvocationGallery from "@/components/ConvocationGallery";
 import CeremonySchedule from "@/components/CeremonySchedule";
-import HelpDeskSection from "@/components/HelpDeskSection";
+// import HelpDeskSection from "@/components/HelpDeskSection";
 import Footer from "@/components/Footer";
 
 export async function generateStaticParams() {
@@ -44,7 +44,7 @@ export default async function YearHomePage({
           <DegreeRecipientsSection />
           <CeremonySchedule />
           <ConvocationGallery />
-          <HelpDeskSection />
+          {/* <HelpDeskSection /> */}
         </main>
 
         <Footer />

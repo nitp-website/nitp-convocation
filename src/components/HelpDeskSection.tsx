@@ -1,8 +1,12 @@
 "use client";
 
 import { Briefcase, Mail, Phone, MapPin } from "lucide-react";
+import { useConvocation } from "@/context/ConvocationContext";
 
 export default function HelpDeskSection() {
+  const { year } = useConvocation();
+  const bobbyDesignation = Number(year) >= 2026 ? "Joint Registrar" : "Dy. Registrar";
+
   return (
     <section id="helpdesk" className="pt-20 sm:pt-24 pb-20 sm:pb-24 bg-[#F8FAFC]">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -67,7 +71,7 @@ export default function HelpDeskSection() {
                 For degree folders, stole distribution, medals sequence, or rehearsal schedule queries:
                 <br />
                 <span className="text-slate-800 font-semibold mt-1 block">academic-office[at]nitp.ac.in</span>
-                <span className="text-slate-500 text-xs block mt-1">Convenor: Dr. B.C. Sahana | Dy. Registrar: Mrs. Bobby</span>
+                <span className="text-slate-500 text-xs block mt-1">Convenor: Dr. B.C. Sahana | {bobbyDesignation}: Mrs. Bobby</span>
               </p>
             </div>
             <div className="bg-amber-50/70 rounded-2xl px-4 py-3.5 w-full border border-amber-100">

@@ -477,7 +477,7 @@
         {
           "slNo": 11,
           "name": "Mrs. Bobby",
-          "designation": "Dy. Registrar (Exam.)",
+          "designation": "Joint Registrar (Exam.)",
           "role": "Member",
           "profileUrl": "https://www.nitp.ac.in/profile/bobby@nitp.ac.in"
         },
@@ -629,6 +629,140 @@
           "role": "Coordinator",
           "profileUrl": "https://www.nitp.ac.in/profile/santosh@nitp.ac.in",
           "image": "https://lh3.googleusercontent.com/d/1rccMhOkGBdDBOzyJca04sgvRzTvW80JW=w320"
+        }
+      ]
+    },
+    {
+      "id": "recipient_reception",
+      "name": "Recipient Reception Committee",
+      "members": [
+        {
+          "slNo": 1,
+          "name": "Dr. Yogesh Kumar",
+          "designation": "Asstt. Professor (MED)",
+          "role": "Convenor",
+          "profileUrl": "https://www.nitp.ac.in/profile/yogesh.me@nitp.ac.in",
+          "image": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/1773500371543-c2198527f0bf8b6b.JPG"
+        },
+        {
+          "slNo": 2,
+          "name": "Dr. Subodh Srivastava",
+          "designation": "Asstt. Professor (ECE)",
+          "role": "Co-Convenor",
+          "profileUrl": "https://www.nitp.ac.in/profile/subodh@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1QqCxb5qij78DnWRVqNMwQroc1YdzwBEL=w320"
+        },
+        {
+          "slNo": 3,
+          "name": "Dr. Abhimanyu Kumar",
+          "designation": "Asstt. Professor (CSE)",
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/abhimanyu.cs@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1cuKH1yy0nfxL2tgIpRfcw_qRApgIXsZ6=w320"
+        },
+        {
+          "slNo": 4,
+          "name": "Dr. Kamini Sinha",
+          "designation": "Assoc. Professor (Arch. & Plng.)",
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/kamini@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1O6b4Vbt_mEFi-jNU8AUuJssHc3hm2qvH=w320"
+        },
+        {
+          "slNo": 5,
+          "name": "Dr. Manpuran Mahto",
+          "designation": "Asstt. Professor (ECE)",
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/mmahto@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1sBlksYmUy1IjRphM5MJN_urJRTFkh1CV=w320"
+        },
+        {
+          "slNo": 6,
+          "name": "Dr. Sanchari Basu",
+          "designation": "Asstt. Professor (CST)",
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/sanchari.ch@nitp.ac.in",
+          "image": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/1767696009805-b27d23a27af48b15.JPG"
+        },
+        {
+          "slNo": 7,
+          "name": "Dr. Ravi Shankar",
+          "designation": "Asstt. Professor (EED)",
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/ravi@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1QdzzksC9CBwLu2U0Yp9y8Cpt4cuNGyJA=w320"
+        },
+        {
+          "slNo": 8,
+          "name": "Dr. Abhay Kumar Choudhary",
+          "designation": "Asstt. Professor (CST)",
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/abhay.ch@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1Pnn4sOdzRXF_obwj8zoumn_TLUvmzjRd=w320"
+        },
+        {
+          "slNo": 9,
+          "name": "Dr. Ram Narayan Chauhan",
+          "designation": "Asstt. Professor (AP&ME)",
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/ram@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1WhKZYPk4Ggs2Ti8WPdL4MntKirq5IUVX=w320"
+        },
+        {
+          "slNo": 10,
+          "name": "Dr. B Anil Kumar Naik",
+          "designation": "Asstt. Professor (CST)",
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/anil.ch@nitp.ac.in",
+          "image": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/1788753430972-c34fad6bbf0c8920.jpg"
+        },
+        {
+          "slNo": 11,
+          "name": "Dr. Manish Kr. Singh",
+          "designation": "Asstt. Professor (AP&ME)",
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/mksingh.ph@nitp.ac.in",
+          "image": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/notices/default/1791285114938-bc2fde8062ec57b3.png"
+        },
+        {
+          "slNo": 12,
+          "name": "Dr. Pravendra Pratap Singh",
+          "designation": "Asstt. Professor (MED)",
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/pravendra.me@nitp.ac.in",
+          "image": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/1790318234515-2d031aa24e845817.png"
+        },
+        {
+          "slNo": 13,
+          "name": "Dr. Ajit Kumar",
+          "designation": "Asstt. Professor (MED)",
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/ajitkr.me@nitp.ac.in",
+          "image": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/notices/default/1790882333197-9c992d92093cfbf0.jpg"
+        },
+        {
+          "slNo": 14,
+          "name": "Dr. Sumit",
+          "designation": "Asstt. Professor (MAE)",
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/sumit.mae@nitp.ac.in",
+          "image": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/1789655475781-c3296e1b5a455057.jpg"
+        },
+        {
+          "slNo": 15,
+          "name": "Dr. Mayank Kumar",
+          "designation": "Asstt. Professor (MED)",
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/mayank.me@nitp.ac.in",
+          "image": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/1790010073979-ebfc393d27b25090.jpg"
+        },
+        {
+          "slNo": 16,
+          "name": "Ratnesh Raj",
+          "designation": "Asstt. Professor (MED)",
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/ratnesh.me@nitp.ac.in",
+          "image": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/notices/default/1791913904938-2d8ea642f6617bd8.png"
         }
       ]
     },
@@ -960,6 +1094,14 @@
         },
         {
           "slNo": 3,
+          "name": "Dr. Kamini Sinha",
+          "designation": "Assoc. Professor (Arch. & Plng.)",
+          "role": "Member",
+          "profileUrl": "https://www.nitp.ac.in/profile/kamini@nitp.ac.in",
+          "image": "https://lh3.googleusercontent.com/d/1O6b4Vbt_mEFi-jNU8AUuJssHc3hm2qvH=w320"
+        },
+        {
+          "slNo": 4,
           "name": "Dr. Preksha Gupta",
           "designation": "Asstt. Professor (Arch. & Plng.)",
           "role": "Member",
@@ -967,7 +1109,7 @@
           "image": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/1769830789687-12a2d5cf1913e370.jpg"
         },
         {
-          "slNo": 4,
+          "slNo": 5,
           "name": "Dr. Anjali Sharma",
           "designation": "Asstt. Professor (Arch. & Plng.)",
           "role": "Member",
@@ -975,7 +1117,7 @@
           "image": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/1779360275675-9ac210b28353b775.jpeg"
         },
         {
-          "slNo": 5,
+          "slNo": 6,
           "name": "Dr. B Anil Kumar Naik",
           "designation": "Asstt. Professor (CST)",
           "role": "Member",
@@ -983,7 +1125,7 @@
           "image": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/1788753430972-c34fad6bbf0c8920.jpg"
         },
         {
-          "slNo": 6,
+          "slNo": 7,
           "name": "Dr. Anushree Tripathi",
           "designation": "Asstt. Professor (CSE)",
           "role": "Member",
@@ -991,7 +1133,7 @@
           "image": "https://lh3.googleusercontent.com/d/1sHuIHW-ZJmyc63w514qS7cIoyGtYc2QU=w320"
         },
         {
-          "slNo": 7,
+          "slNo": 8,
           "name": "Dr. Gaurav Varshney",
           "designation": "Asstt. Professor (ECE)",
           "role": "Member",
@@ -999,7 +1141,7 @@
           "image": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/notices/default/1791543095747-4f94f78c7d639c20.png"
         },
         {
-          "slNo": 8,
+          "slNo": 9,
           "name": "Dr. Satyajit Mandal",
           "designation": "Asstt. Professor (CED)",
           "role": "Member",
@@ -1007,7 +1149,7 @@
           "image": "https://lh3.googleusercontent.com/d/1YEEE-Os_nK78RxAJQWGm7G_AmLH_lfOz=w320"
         },
         {
-          "slNo": 9,
+          "slNo": 10,
           "name": "Dr. Shiv Shankar Kumar",
           "designation": "Asstt. Professor (CED)",
           "role": "Member",
@@ -1015,7 +1157,7 @@
           "image": "https://lh3.googleusercontent.com/d/1_SJv2Lp-CyTDfUHXvAWMyZf0mz6FQfNH=w320"
         },
         {
-          "slNo": 10,
+          "slNo": 11,
           "name": "Dr. Ankur Chaurasia",
           "designation": "Asstt. Professor (Arch. & Plng.)",
           "role": "Member",
@@ -1023,7 +1165,7 @@
           "image": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/1786815414302-2d3a0c13b9909615.png"
         },
         {
-          "slNo": 11,
+          "slNo": 12,
           "name": "Dr. Piyush Kumar",
           "designation": "Asstt. Professor (CSE)",
           "role": "Member",
@@ -1031,7 +1173,7 @@
           "image": "https://lh3.googleusercontent.com/d/1x1kBAtX2WkbDmcjPDgO_TtPOixWPsXKf=w320"
         },
         {
-          "slNo": 12,
+          "slNo": 13,
           "name": "Dr. Somaraju Suvvari",
           "designation": "Asstt. Professor (CSE)",
           "role": "Member",
@@ -1039,7 +1181,7 @@
           "image": "https://lh3.googleusercontent.com/d/1_q4rJ9Qtqy8g5kP47a0nSrpil7Uhyn9S=w320"
         },
         {
-          "slNo": 13,
+          "slNo": 14,
           "name": "Dr. Suddhasil De",
           "designation": "Asstt. Professor (CSE)",
           "role": "Member",
@@ -1047,7 +1189,7 @@
           "image": "https://lh3.googleusercontent.com/d/10jiGmbw7ciKsVI3XYOd4JVhoDFryRyC6=w320"
         },
         {
-          "slNo": 14,
+          "slNo": 15,
           "name": "Dr. Ritesh Kumar",
           "designation": "Asstt. Professor (MAE)",
           "role": "Member",
