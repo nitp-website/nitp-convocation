@@ -94,7 +94,7 @@ export default function NoticesClient({
   };
 
   return (
-    <div className="min-h-screen bg-[#FBF9F5] flex flex-col font-sans text-slate-900">
+    <div className="min-h-screen bg-transparent flex flex-col font-sans text-slate-900">
       <Navbar />
 
       {/* Hero Header */}

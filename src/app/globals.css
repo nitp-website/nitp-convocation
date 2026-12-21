@@ -8,8 +8,11 @@
 }
 
 :root {
-  --background: #f8f9fa;
+  --background: #f5faff;
   --foreground: #1e293b;
+  --winter-snow-tile: url("/patterns/winter-snowflakes.svg");
+  --winter-snow-dark-tile: url("/patterns/winter-snowflakes-dark.svg");
+  --winter-snow-size: 420px;
   --color-primary: #8B0000;
   --color-primary-light: #9C2626;
   --color-primary-dark: #660000;
@@ -73,6 +76,80 @@
 
 body {
   background-color: var(--background);
+  background-image:
+    radial-gradient(ellipse 85% 42% at 50% 0%, rgba(219, 238, 255, 0.52), transparent 72%),
+    var(--winter-snow-tile);
+  background-repeat: no-repeat, repeat;
+  background-size: 100% 620px, var(--winter-snow-size) var(--winter-snow-size);
+  background-position: top center, 0 0;
   color: var(--foreground);
   font-family: 'Playfair Ampersand', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+}
+
+/* Subtle dark-navy frost crystal texture for midnight ceremony & footer blocks */
+.winter-snow-dark-overlay {
+  position: relative;
+  isolation: isolate;
+}
+
+.winter-snow-dark-overlay::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: var(--winter-snow-dark-tile);
+  background-repeat: repeat;
+  background-size: var(--winter-snow-size) var(--winter-snow-size);
+  pointer-events: none;
+  z-index: 0;
+}
+
+@media (forced-colors: active) {
+  body,
+  .winter-snow-dark-overlay::before {
+    background-image: none;
+  }
+}
+
+/* Compositor-only gentle winter snowfall, strictly opted in for no-preference */
+@keyframes winter-snowfall {
+  0% {
+    transform: translate3d(0, -10vh, 0) rotate(0deg);
+    opacity: 0;
+  }
+  8% {
+    opacity: var(--flake-opacity, 0.5);
+  }
+  50% {
+    transform: translate3d(var(--flake-drift, 20px), 52vh, 0) rotate(calc(var(--flake-rotate, 90deg) * 0.5));
+  }
+  92% {
+    opacity: var(--flake-opacity, 0.5);
+  }
+  100% {
+    transform: translate3d(calc(var(--flake-drift, 20px) * -0.4), 110vh, 0) rotate(var(--flake-rotate, 90deg));
+    opacity: 0;
+  }
+}
+
+.winter-flake {
+  position: fixed;
+  top: 0;
+  opacity: 0;
+  pointer-events: none;
+  @media (prefers-reduced-motion: no-preference) {
+    animation-name: winter-snowfall;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+  }
+}
+
+.winter-flake-dot {
+  border-radius: 9999px;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.95) 20%, rgba(125, 194, 244, 0.72) 72%, rgba(125, 194, 244, 0) 100%);
+  box-shadow: 0 0 6px rgba(147, 197, 253, 0.55);
+}
+
+.winter-flake-crystal {
+  color: #6bb3ea;
+  filter: drop-shadow(0 0 2px rgba(255, 255, 255, 0.9));
 }

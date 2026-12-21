@@ -4,9 +4,9 @@ import Image from "next/image";
 import React, { useState, useRef, useEffect } from "react";
 import Link from "next/link";
 import { usePathname, useParams, useRouter } from "next/navigation";
-import { ChevronDown, Calendar, Check, History } from "lucide-react";
-import { Menu, X } from "lucide-react";
+import { ChevronDown, Calendar, Check, History, Menu, X, Snowflake } from "lucide-react";
 import { useConvocation } from "@/context/ConvocationContext";
+import { useWinterSnow } from "@/components/WinterSnowOverlay";
 
 interface ConvocationArchiveItem {
   year: string;
@@ -41,6 +41,31 @@ const ARCHIVE_EDITIONS: ConvocationArchiveItem[] = [
   },
 ];
 
+function SnowToggleButton({
+  isSnowing,
+  onToggle,
+}: {
+  isSnowing: boolean;
+  onToggle: () => void;
+}) {
+  const label = isSnowing ? "Pause falling snow" : "Play falling snow";
+  return (
+    <button
+      type="button"
+      onClick={onToggle}
+      aria-label={label}
+      title={label}
+      className={`motion-reduce:hidden shrink-0 inline-flex items-center justify-center w-9 h-9 rounded-xl border transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 ${
+        isSnowing
+          ? "border-sky-200/80 bg-sky-50/90 hover:bg-sky-100 text-sky-700"
+          : "border-slate-200 bg-slate-100/80 hover:bg-slate-200/80 text-slate-400"
+      }`}
+    >
+      <Snowflake className="w-4 h-4" aria-hidden="true" />
+    </button>
+  );
+}
+
 export default function Navbar() {
   const pathname = usePathname();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -50,6 +75,7 @@ export default function Navbar() {
   const params = useParams();
   const router = useRouter();
   const { year: ctxYear } = useConvocation();
+  const snow = useWinterSnow();
 
   const activeYear = typeof params?.year === "string" 
     ? params.year 
@@ -120,7 +146,7 @@ export default function Navbar() {
   return (
     <header className="fixed top-4 left-4 right-4 z-50 bg-white/75 backdrop-blur-xl border border-white/50 shadow-lg shadow-black/5 rounded-2xl mx-auto max-w-7xl transition-all duration-300">
       <div className="px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-20">
+        <div className="flex items-center justify-between gap-4 h-20">
           {/* Institute Logo and Bilingual Brand */}
           <Link 
             href={activeYear === "2026" ? "/" : `/${activeYear}`} 
@@ -140,10 +166,10 @@ export default function Navbar() {
 
             {/* Institution Typography */}
             <div className="flex flex-col">
-              <span className="text-xs font-semibold text-slate-700 tracking-wide">
+              <span className="text-[11px] xl:text-xs font-semibold text-slate-700 tracking-wide">
                 राष्ट्रीय प्रौद्योगिकी संस्थान पटना
               </span>
-              <span className="text-base sm:text-lg lg:text-base xl:text-lg font-serif font-bold text-slate-900 leading-tight lg:whitespace-nowrap">
+              <span className="text-base sm:text-lg lg:text-[14px] xl:text-lg font-serif font-bold text-slate-900 leading-tight lg:whitespace-nowrap">
                 National Institute of Technology Patna
               </span>
               <span className="text-[10px] text-amber-800 font-bold tracking-wider uppercase flex items-center space-x-1">
@@ -153,7 +179,7 @@ export default function Navbar() {
           </Link>
 
           {/* Desktop Navigation Links */}
-          <nav className="hidden lg:flex items-center space-x-3.5 xl:space-x-6 text-[13px] xl:text-[14px] font-semibold text-slate-700">
+          <nav className="hidden lg:flex items-center space-x-2.5 xl:space-x-4 text-[12px] xl:text-[14px] font-semibold text-slate-700">
             {navLinks.map((link) => {
               const active = isActive(link.href);
               return (
@@ -250,10 +276,17 @@ export default function Navbar() {
                 </div>
               )}
             </div>
+
+            {snow && (
+              <SnowToggleButton isSnowing={snow.isSnowing} onToggle={snow.toggleSnow} />
+            )}
           </nav>
 
-          {/* Mobile Menu Toggle Button */}
-          <div className="flex lg:hidden items-center">
+          {/* Mobile Snow Toggle & Menu Button */}
+          <div className="flex lg:hidden items-center gap-1.5 shrink-0">
+            {snow && (
+              <SnowToggleButton isSnowing={snow.isSnowing} onToggle={snow.toggleSnow} />
+            )}
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
               className="p-2 rounded-lg text-slate-700 hover:bg-slate-100 focus:outline-none cursor-pointer transition-colors duration-200"

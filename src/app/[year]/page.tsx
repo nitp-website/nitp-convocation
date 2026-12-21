@@ -32,7 +32,7 @@ export default async function YearHomePage({
 
   return (
     <ConvocationProvider data={data} year={year}>
-      <div className="min-h-screen flex flex-col font-sans bg-[#F8FAFC] text-slate-900 selection:bg-blue-600 selection:text-white">
+      <div className="min-h-screen flex flex-col font-sans bg-transparent text-slate-900 selection:bg-blue-600 selection:text-white">
         <Navbar />
 
         <main className="flex-1">

@@ -37,10 +37,10 @@ export default function HeroSection() {
     : "Updated Soon";
 
   return (
-    <section className="relative overflow-hidden bg-[#F8FAFC] text-slate-900 pt-28 sm:pt-36 pb-0 border-b border-slate-200/50">
-      {/* Soft Ambient Glows for Modern Depth */}
-      <div className="absolute top-0 right-1/4 w-[500px] h-[500px] bg-blue-400/10 rounded-full blur-3xl pointer-events-none" />
-      <div className="absolute top-1/3 left-10 w-[400px] h-[400px] bg-amber-400/10 rounded-full blur-3xl pointer-events-none" />
+    <section className="relative overflow-hidden bg-transparent text-slate-900 pt-28 sm:pt-36 pb-0 border-b border-sky-200/60">
+      {/* Soft Ambient Winter Frost Glows */}
+      <div className="absolute top-0 right-1/4 w-[500px] h-[500px] bg-sky-300/15 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute top-1/3 left-10 w-[400px] h-[400px] bg-blue-300/10 rounded-full blur-3xl pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center pb-16 lg:pb-20">

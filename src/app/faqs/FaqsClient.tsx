@@ -50,7 +50,7 @@ export default function FaqsClient({ data }: { data: { year?: string; info?: { I
   const editionLabel = data?.info?.INSTITUTE_INFO?.edition || `${data?.year || "2026"} Convocation Ceremony`;
 
   return (
-    <div className="min-h-screen bg-[#FBF9F5] flex flex-col font-sans text-slate-900">
+    <div className="min-h-screen bg-transparent flex flex-col font-sans text-slate-900">
       <Navbar />
 
       {/* Hero Header */}

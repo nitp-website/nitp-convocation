@@ -54,7 +54,7 @@ export default function DegreeRecipientsSection() {
   ];
 
   return (
-    <section id="recipients" className="pt-20 sm:pt-24 pb-20 sm:pb-24 bg-[#F1F5F9] border-y border-slate-200/60">
+    <section id="recipients" className="pt-20 sm:pt-24 pb-20 sm:pb-24 bg-sky-100/35 border-y border-sky-200/65">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Header */}

@@ -23,7 +23,7 @@ export default function ConvocationGallery() {
   const galleryItems: GalleryPhoto[] = data?.gallery || [];
 
   return (
-    <section id="gallery" className="py-20 bg-white text-slate-900 relative">
+    <section id="gallery" className="py-20 bg-white/45 text-slate-900 relative border-t border-sky-200/50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Header matching Image 2 */}

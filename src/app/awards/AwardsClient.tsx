@@ -56,7 +56,7 @@ export default function AwardsPageClient({ data }: { data: any }) {
   ];
 
   return (
-    <div className="min-h-screen bg-[#FBF9F5] flex flex-col font-sans text-slate-900">
+    <div className="min-h-screen bg-transparent flex flex-col font-sans text-slate-900">
       {/* Unified Navbar */}
       <Navbar />
 
@@ -75,7 +75,7 @@ export default function AwardsPageClient({ data }: { data: any }) {
 
       {/* Category Navigation Bar */}
       {totalMedalists > 0 && (
-        <div className="sticky top-16 z-30 bg-[#FBF9F5]/95 backdrop-blur-md border-b border-amber-200/60 py-3 shadow-xs">
+        <div className="sticky top-16 z-30 bg-[#f5faff]/90 backdrop-blur-md border-b border-sky-200/70 py-3 shadow-xs">
           <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="flex items-center gap-2 overflow-x-auto no-scrollbar py-1">
               {categories.filter((cat: any) => cat.id === "ALL" || cat.count > 0).map((cat: any) => {

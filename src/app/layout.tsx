@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Playfair_Display, Inter } from "next/font/google";
+import { WinterSnowProvider } from "@/components/WinterSnowOverlay";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 import "./globals.css";
@@ -24,7 +25,9 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className={`h-full ${playfair.variable} ${inter.variable}`}>
-      <body className="min-h-full flex flex-col antialiased">{children}</body>
+      <body className="min-h-full flex flex-col antialiased">
+        <WinterSnowProvider>{children}</WinterSnowProvider>
+      </body>
     </html>
   );
 }

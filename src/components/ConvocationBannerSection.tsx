@@ -165,7 +165,7 @@ export default function ConvocationBannerSection() {
   return (
     <section
       id="convocation-banner"
-      className="py-14 sm:py-20 bg-white text-slate-900 border-b border-slate-200/70"
+      className="py-14 sm:py-20 bg-white/45 text-slate-900 border-b border-sky-200/60"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
@@ -224,7 +224,7 @@ export default function ConvocationBannerSection() {
               {qrCards.map((card) => (
                 <div
                   key={card.id}
-                  className={`${qrCardWidthClass} bg-[#F8FAFC] rounded-3xl p-5 sm:p-6 border border-slate-200/90 shadow-sm hover:shadow-lg ${card.hoverBorderClass} transition-all flex flex-col items-center justify-between text-center gap-5`}
+                  className={`${qrCardWidthClass} bg-white/90 backdrop-blur-sm rounded-3xl p-5 sm:p-6 border border-slate-200/90 shadow-sm hover:shadow-lg ${card.hoverBorderClass} transition-all flex flex-col items-center justify-between text-center gap-5`}
                 >
                   <div className="space-y-2">
                     <div

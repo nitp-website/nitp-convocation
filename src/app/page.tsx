@@ -18,7 +18,7 @@ export default async function Home() {
   
   return (
     <ConvocationProvider data={data} year="2026">
-    <div className="min-h-screen flex flex-col font-sans bg-[#F8FAFC] text-slate-900 selection:bg-blue-600 selection:text-white">
+    <div className="min-h-screen flex flex-col font-sans bg-transparent text-slate-900 selection:bg-blue-600 selection:text-white">
       {/* 1. Official Sticky Navbar */}
       <Navbar />
 

@@ -25,7 +25,7 @@ export default function NotFound() {
   }, [countdown, router]);
 
   return (
-    <div className="min-h-screen bg-[#FBF9F5] flex flex-col font-sans text-slate-900">
+    <div className="min-h-screen bg-transparent flex flex-col font-sans text-slate-900">
       <Navbar />
       <main className="flex-1 flex items-center justify-center p-6 pt-36 pb-12">
         <div className="max-w-md w-full bg-white rounded-3xl p-8 sm:p-10 shadow-lg border border-slate-200/90 text-center space-y-6 relative overflow-hidden group">

@@ -181,7 +181,7 @@ export default function DignitariesPageClient({ data }: { data: { year?: string;
   }, [selectedDignitary, closeDignitaryModal]);
 
   return (
-    <div className="min-h-screen bg-[#FBF9F5] flex flex-col font-sans text-slate-900">
+    <div className="min-h-screen bg-transparent flex flex-col font-sans text-slate-900">
       {/* Unified Navbar */}
       <Navbar />
 

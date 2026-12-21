@@ -8,7 +8,7 @@ export default function HelpDeskSection() {
   const bobbyDesignation = Number(year) >= 2026 ? "Joint Registrar" : "Dy. Registrar";
 
   return (
-    <section id="helpdesk" className="pt-20 sm:pt-24 pb-20 sm:pb-24 bg-[#F8FAFC]">
+    <section id="helpdesk" className="pt-20 sm:pt-24 pb-20 sm:pb-24 bg-transparent">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Header */}

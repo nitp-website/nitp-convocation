@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="420" viewBox="0 0 420 420" fill="none">
+  <defs>
+    <!-- 1. Large Ornate Dendritic Crystal Snowflake (r ≈ 46) -->
+    <g id="arm-ornate">
+      <line x1="0" y1="-5.5" x2="0" y2="-45" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" />
+      <polyline points="-5.5,-18.5 0,-13 5.5,-18.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+      <polyline points="-12.5,-32.5 0,-22 12.5,-32.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+      <polyline points="-7.2,-28 -7.2,-33.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" />
+      <polyline points="7.2,-28 7.2,-33.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" />
+      <polyline points="-7.2,-28 -11.5,-25.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" />
+      <polyline points="7.2,-28 11.5,-25.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" />
+      <polyline points="-6,-40.5 0,-34.5 6,-40.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+      <polygon points="0,-48.5 2.2,-44.8 0,-41.5 -2.2,-44.8" fill="currentColor" fill-opacity="0.45" stroke="currentColor" stroke-width="1" stroke-linejoin="round" />
+    </g>
+    <g id="spur-ornate">
+      <line x1="0" y1="-6.5" x2="0" y2="-15.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" />
+      <polyline points="-2.8,-18 0,-15.2 2.8,-18" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="sf-ornate">
+      <polygon points="0,-5.8 5,-2.9 5,2.9 0,5.8 -5,2.9 -5,-2.9" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round" />
+      <circle cx="0" cy="0" r="1.6" fill="currentColor" />
+      <use href="#arm-ornate" />
+      <use href="#arm-ornate" transform="rotate(60)" />
+      <use href="#arm-ornate" transform="rotate(120)" />
+      <use href="#arm-ornate" transform="rotate(180)" />
+      <use href="#arm-ornate" transform="rotate(240)" />
+      <use href="#arm-ornate" transform="rotate(300)" />
+      <use href="#spur-ornate" transform="rotate(30)" />
+      <use href="#spur-ornate" transform="rotate(90)" />
+      <use href="#spur-ornate" transform="rotate(150)" />
+      <use href="#spur-ornate" transform="rotate(210)" />
+      <use href="#spur-ornate" transform="rotate(270)" />
+      <use href="#spur-ornate" transform="rotate(330)" />
+    </g>
+
+    <!-- 2. Medium Geometric Star-Crystal Snowflake (r ≈ 34) -->
+    <g id="arm-crystal">
+      <line x1="0" y1="-4.2" x2="0" y2="-33.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+      <polyline points="-6.2,-16.8 0,-11 6.2,-16.8" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+      <polyline points="-9,-27.2 0,-19.2 9,-27.2" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+      <polyline points="-3.6,-31.2 0,-34.8 3.6,-31.2" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="spur-crystal">
+      <line x1="0" y1="-4.8" x2="0" y2="-13.5" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" />
+      <circle cx="0" cy="-15" r="1.4" fill="currentColor" />
+    </g>
+    <g id="sf-crystal">
+      <polygon points="0,-4.4 3.8,-2.2 3.8,2.2 0,4.4 -3.8,2.2 -3.8,-2.2" stroke="currentColor" stroke-width="1.25" stroke-linejoin="round" />
+      <use href="#arm-crystal" />
+      <use href="#arm-crystal" transform="rotate(60)" />
+      <use href="#arm-crystal" transform="rotate(120)" />
+      <use href="#arm-crystal" transform="rotate(180)" />
+      <use href="#arm-crystal" transform="rotate(240)" />
+      <use href="#arm-crystal" transform="rotate(300)" />
+      <use href="#spur-crystal" transform="rotate(30)" />
+      <use href="#spur-crystal" transform="rotate(90)" />
+      <use href="#spur-crystal" transform="rotate(150)" />
+      <use href="#spur-crystal" transform="rotate(210)" />
+      <use href="#spur-crystal" transform="rotate(270)" />
+      <use href="#spur-crystal" transform="rotate(330)" />
+    </g>
+
+    <!-- 3. Classic Fern Snowflake (r ≈ 22) -->
+    <g id="arm-fern">
+      <line x1="0" y1="-3" x2="0" y2="-22" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
+      <polyline points="-4.5,-11.5 0,-7.5 4.5,-11.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+      <polyline points="-5.5,-18.5 0,-14 5.5,-18.5" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="sf-fern">
+      <polygon points="0,-3.2 2.8,-1.6 2.8,1.6 0,3.2 -2.8,1.6 -2.8,-1.6" stroke="currentColor" stroke-width="1.15" stroke-linejoin="round" />
+      <use href="#arm-fern" />
+      <use href="#arm-fern" transform="rotate(60)" />
+      <use href="#arm-fern" transform="rotate(120)" />
+      <use href="#arm-fern" transform="rotate(180)" />
+      <use href="#arm-fern" transform="rotate(240)" />
+      <use href="#arm-fern" transform="rotate(300)" />
+    </g>
+
+    <!-- 4. Small Frost Star Crystal (r ≈ 12) -->
+    <g id="arm-star">
+      <line x1="0" y1="-2.5" x2="0" y2="-12" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" />
+      <polyline points="-2.8,-9.2 0,-6.6 2.8,-9.2" stroke="currentColor" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="sf-star">
+      <circle cx="0" cy="0" r="1.8" stroke="currentColor" stroke-width="1.1" />
+      <use href="#arm-star" />
+      <use href="#arm-star" transform="rotate(60)" />
+      <use href="#arm-star" transform="rotate(120)" />
+      <use href="#arm-star" transform="rotate(180)" />
+      <use href="#arm-star" transform="rotate(240)" />
+      <use href="#arm-star" transform="rotate(300)" />
+    </g>
+
+    <!-- 5. Tiny 4-Point Frost Glint -->
+    <path id="sf-glint" d="M 0 -5.5 L 1.2 -1.2 L 5.5 0 L 1.2 1.2 L 0 5.5 L -1.2 1.2 L -5.5 0 L -1.2 -1.2 Z" fill="currentColor" />
+  </defs>
+
+  <!-- Soft icy-blue tone tuned to Codeforces winter background aesthetic -->
+  <g color="#5BA7E6">
+    <!-- Large Ornate Crystals -->
+    <use href="#sf-ornate" transform="translate(86, 82) rotate(12) scale(0.95)" opacity="0.21" />
+    <use href="#sf-ornate" transform="translate(314, 224) rotate(28) scale(0.90)" opacity="0.18" />
+    <use href="#sf-ornate" transform="translate(158, 356) rotate(42) scale(0.84)" opacity="0.19" />
+
+    <!-- Medium Geometric Crystals (including edge-wrapped pair for seamless tiling) -->
+    <use href="#sf-crystal" transform="translate(274, 84) rotate(34) scale(0.92)" opacity="0.19" />
+    <use href="#sf-crystal" transform="translate(118, 238) rotate(8) scale(0.88)" opacity="0.16" />
+    <use href="#sf-crystal" transform="translate(354, 358) rotate(22) scale(0.92)" opacity="0.20" />
+    <use href="#sf-crystal" transform="translate(18, 212) rotate(18) scale(0.86)" opacity="0.18" />
+    <use href="#sf-crystal" transform="translate(438, 212) rotate(18) scale(0.86)" opacity="0.18" />
+
+    <!-- Fern Snowflakes (including top/bottom edge-wrapped pair) -->
+    <use href="#sf-fern" transform="translate(194, 162) rotate(38) scale(0.96)" opacity="0.18" />
+    <use href="#sf-fern" transform="translate(374, 128) rotate(15) scale(0.90)" opacity="0.16" />
+    <use href="#sf-fern" transform="translate(56, 332) rotate(27) scale(0.92)" opacity="0.18" />
+    <use href="#sf-fern" transform="translate(226, 12) rotate(10) scale(0.92)" opacity="0.19" />
+    <use href="#sf-fern" transform="translate(226, 432) rotate(10) scale(0.92)" opacity="0.19" />
+
+    <!-- Small Frost Stars (including corner-wrapped star) -->
+    <use href="#sf-star" transform="translate(166, 52) rotate(14)" opacity="0.22" />
+    <use href="#sf-star" transform="translate(362, 42) rotate(25)" opacity="0.18" />
+    <use href="#sf-star" transform="translate(232, 294) rotate(8)" opacity="0.21" />
+    <use href="#sf-star" transform="translate(68, 158) rotate(33)" opacity="0.17" />
+    <use href="#sf-star" transform="translate(284, 342) rotate(19)" opacity="0.19" />
+    <use href="#sf-star" transform="translate(148, 306) rotate(44)" opacity="0.15" />
+    <use href="#sf-star" transform="translate(388, 282) rotate(11)" opacity="0.18" />
+    <use href="#sf-star" transform="translate(410, 404) rotate(21)" opacity="0.20" />
+    <use href="#sf-star" transform="translate(-10, 404) rotate(21)" opacity="0.20" />
+    <use href="#sf-star" transform="translate(410, -16) rotate(21)" opacity="0.20" />
+    <use href="#sf-star" transform="translate(-10, -16) rotate(21)" opacity="0.20" />
+
+    <!-- Tiny Glints & Soft Snow Flecks -->
+    <use href="#sf-glint" transform="translate(28, 34) scale(0.9)" opacity="0.20" />
+    <use href="#sf-glint" transform="translate(132, 134) scale(0.8)" opacity="0.17" />
+    <use href="#sf-glint" transform="translate(316, 152) scale(0.95)" opacity="0.21" />
+    <use href="#sf-glint" transform="translate(226, 224) scale(0.85)" opacity="0.18" />
+    <use href="#sf-glint" transform="translate(76, 276) scale(0.9)" opacity="0.19" />
+    <use href="#sf-glint" transform="translate(334, 294) scale(0.75)" opacity="0.16" />
+    <use href="#sf-glint" transform="translate(114, 402) scale(0.85)" opacity="0.18" />
+    <use href="#sf-glint" transform="translate(286, 396) scale(0.9)" opacity="0.19" />
+
+    <circle cx="152" cy="108" r="2.2" fill="currentColor" opacity="0.18" />
+    <circle cx="244" cy="128" r="1.8" fill="currentColor" opacity="0.16" />
+    <circle cx="338" cy="76" r="2.4" fill="currentColor" opacity="0.20" />
+    <circle cx="48" cy="108" r="1.9" fill="currentColor" opacity="0.17" />
+    <circle cx="196" cy="212" r="2.3" fill="currentColor" opacity="0.18" />
+    <circle cx="268" cy="182" r="1.7" fill="currentColor" opacity="0.15" />
+    <circle cx="384" cy="188" r="2.1" fill="currentColor" opacity="0.18" />
+    <circle cx="44" cy="256" r="2.0" fill="currentColor" opacity="0.16" />
+    <circle cx="174" cy="264" r="2.5" fill="currentColor" opacity="0.19" />
+    <circle cx="264" cy="258" r="1.8" fill="currentColor" opacity="0.17" />
+    <circle cx="394" cy="334" r="2.2" fill="currentColor" opacity="0.19" />
+    <circle cx="24" cy="378" r="1.9" fill="currentColor" opacity="0.17" />
+    <circle cx="218" cy="372" r="2.4" fill="currentColor" opacity="0.18" />
+    <circle cx="102" cy="184" r="1.6" fill="currentColor" opacity="0.15" />
+    <circle cx="308" cy="32" r="2.0" fill="currentColor" opacity="0.18" />
+  </g>
+</svg>

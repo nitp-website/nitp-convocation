@@ -113,7 +113,7 @@ export default function GraduatesDirectoryClient({ data }: { data: any }) {
 
 
   return (
-    <div className="min-h-screen flex flex-col font-sans bg-[#F8FAFC] text-slate-900">
+    <div className="min-h-screen flex flex-col font-sans bg-transparent text-slate-900">
       {/* Unified Navbar */}
       <Navbar />
 

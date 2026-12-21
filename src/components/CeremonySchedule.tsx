@@ -32,7 +32,7 @@ export default function CeremonySchedule() {
     "NIT Patna, Mahendru, Ashok Rajpath, Patna – 800 005 (Bihar)";
 
   return (
-    <section id="schedule" className="py-20 bg-gradient-to-b from-[#0F172A] via-[#111C38] to-[#0A1024] text-white relative overflow-hidden">
+    <section id="schedule" className="py-20 bg-gradient-to-b from-[#0F172A] via-[#111C38] to-[#0A1024] text-white relative overflow-hidden winter-snow-dark-overlay">
       {/* Ambient background glows */}
       <div className="absolute top-10 left-1/4 w-96 h-96 bg-blue-600/10 rounded-full blur-3xl pointer-events-none" />
       <div className="absolute bottom-10 right-10 w-96 h-96 bg-amber-500/10 rounded-full blur-3xl pointer-events-none" />
