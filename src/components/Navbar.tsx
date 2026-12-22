@@ -145,7 +145,7 @@ export default function Navbar() {
 
   return (
     <header className="fixed top-4 left-4 right-4 z-50 bg-white/75 backdrop-blur-xl border border-white/50 shadow-lg shadow-black/5 rounded-2xl mx-auto max-w-7xl transition-all duration-300">
-      <div className="px-4 sm:px-6 lg:px-8">
+      <div className="px-4 sm:px-6 lg:px-5 xl:px-8">
         <div className="flex items-center justify-between gap-4 h-20">
           {/* Institute Logo and Bilingual Brand */}
           <Link 
@@ -205,7 +205,7 @@ export default function Navbar() {
               <button
                 type="button"
                 onClick={() => setArchiveDropdownOpen((prev) => !prev)}
-                className={`whitespace-nowrap flex items-center gap-1.5 px-2.5 xl:px-3 py-1.5 rounded-xl border text-[11px] xl:text-[13px] font-bold tracking-wide transition-all cursor-pointer ${
+                className={`whitespace-nowrap flex items-center gap-1.5 px-2 xl:px-3 py-1.5 rounded-xl border text-[11px] xl:text-[13px] font-bold tracking-wide transition-all cursor-pointer ${
                   archiveDropdownOpen
                     ? "bg-slate-900 text-white border-slate-900 shadow-sm"
                     : "bg-slate-100/80 hover:bg-slate-200/80 text-slate-800 border-slate-200"
@@ -214,7 +214,8 @@ export default function Navbar() {
                 aria-expanded={archiveDropdownOpen}
               >
                 <History className="w-3.5 h-3.5 text-amber-600" />
-                <span>PREVIOUS CONVOCATIONS</span>
+                <span className="hidden xl:inline">PREVIOUS CONVOCATIONS</span>
+                <span className="xl:hidden">PAST EDITIONS</span>
                 <ChevronDown className={`w-3.5 h-3.5 transition-transform duration-200 ${archiveDropdownOpen ? "rotate-180" : ""}`} />
               </button>
 
