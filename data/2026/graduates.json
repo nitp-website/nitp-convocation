@@ -6872,6 +6872,14 @@
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204141.jpg"
   },
   {
+    "name": "Harsh Mohan Kumar",
+    "roll": "2204142",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
+  },
+  {
     "name": "Rathlavath Kalyan",
     "roll": "2204143",
     "dept": "Electronics & Communication Engineering",
@@ -7078,6 +7086,14 @@
     "prog": "B.Tech",
     "honor": null,
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204172.jpg"
+  },
+  {
+    "name": "Vicky Kumar",
+    "roll": "2204173",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
   },
   {
     "name": "Md Faisal Ayaz",
@@ -7649,6 +7665,14 @@
     "prog": "B.Tech",
     "honor": null,
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2201064.jpg"
+  },
+  {
+    "name": "Naveen Choudhary",
+    "roll": "2201066",
+    "dept": "Mechanical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": null
   },
   {
     "name": "Jitender Yadav",
