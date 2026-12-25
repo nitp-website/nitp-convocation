@@ -35,9 +35,14 @@ export default function HeroSection() {
   const displayVenue = INSTITUTE_INFO?.venue
     ? INSTITUTE_INFO.venue.replace(/,\s*NIT Patna.*$/i, "")
     : "Updated Soon";
+  const hasTopBanner = Boolean(INSTITUTE_INFO?.heroBannerImage);
 
   return (
-    <section className="relative overflow-hidden bg-transparent text-slate-900 pt-28 sm:pt-36 pb-0 border-b border-sky-200/60">
+    <section
+      className={`relative overflow-hidden bg-transparent text-slate-900 ${
+        hasTopBanner ? "pt-6 sm:pt-10" : "pt-28 sm:pt-36"
+      } pb-0 border-b border-sky-200/60`}
+    >
       {/* Soft Ambient Winter Frost Glows */}
       <div className="absolute top-0 right-1/4 w-[500px] h-[500px] bg-sky-300/15 rounded-full blur-3xl pointer-events-none" />
       <div className="absolute top-1/3 left-10 w-[400px] h-[400px] bg-blue-300/10 rounded-full blur-3xl pointer-events-none" />

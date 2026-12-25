@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import React from "react";
 import Navbar from "@/components/Navbar";
 // import FlashNews from "@/components/FlashNews";
+import HeroBannerSection from "@/components/HeroBannerSection";
 import HeroSection from "@/components/HeroSection";
 import ConvocationBannerSection from "@/components/ConvocationBannerSection";
 import DignitariesSection from "@/components/DignitariesSection";
@@ -36,6 +37,7 @@ export default async function YearHomePage({
         <Navbar />
 
         <main className="flex-1">
+          <HeroBannerSection />
           <HeroSection />
           <ConvocationBannerSection />
           {/* <FlashNews /> */}

@@ -3,6 +3,7 @@ import { getConvocationData } from "@/lib/dataFetcher";
 import { notFound } from "next/navigation";
 import React from "react";
 import Navbar from "@/components/Navbar";
+import HeroBannerSection from "@/components/HeroBannerSection";
 import HeroSection from "@/components/HeroSection";
 import ConvocationBannerSection from "@/components/ConvocationBannerSection";
 import DignitariesSection from "@/components/DignitariesSection";
@@ -23,6 +24,9 @@ export default async function Home() {
       <Navbar />
 
       <main className="flex-1">
+        {/* 1. Primary Convocation Banner */}
+        <HeroBannerSection />
+
         {/* 2, 3, 4. Hero Section + Stats + Announcement Strip + Notice Board */}
         <HeroSection />
 
