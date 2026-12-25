@@ -2909,7 +2909,7 @@
     "dept": "Civil Engineering",
     "prog": "B.Tech",
     "honor": null,
-    "image": null
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2203047.jpg"
   },
   {
     "name": "Aditya Chandra",
@@ -5951,6 +5951,14 @@
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2202152.jpg"
   },
   {
+    "name": "Chandraprakash Kumar",
+    "roll": "2202153",
+    "dept": "Electrical Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2202153.jpg"
+  },
+  {
     "name": "Piyush Kumar",
     "roll": "2202154",
     "dept": "Electrical Engineering",
@@ -6495,6 +6503,14 @@
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204068.jpg"
   },
   {
+    "name": "Muddada Krishnaprakash",
+    "roll": "2204069",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204069.jpg"
+  },
+  {
     "name": "Piyush Singh",
     "roll": "2204070",
     "dept": "Electronics & Communication Engineering",
@@ -6629,6 +6645,14 @@
     "prog": "B.Tech",
     "honor": null,
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204099.jpg"
+  },
+  {
+    "name": "Aashu Bharti",
+    "roll": "2204100",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204100.jpg"
   },
   {
     "name": "Abhinav Anand",
@@ -6864,6 +6888,14 @@
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204139.jpg"
   },
   {
+    "name": "Ranjeet Kumar",
+    "roll": "2204140",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204140.jpg"
+  },
+  {
     "name": "Aditya Kumar Singh",
     "roll": "2204141",
     "dept": "Electronics & Communication Engineering",
@@ -6877,7 +6909,7 @@
     "dept": "Electronics & Communication Engineering",
     "prog": "B.Tech",
     "honor": null,
-    "image": null
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204142.jpg"
   },
   {
     "name": "Rathlavath Kalyan",
@@ -7093,7 +7125,7 @@
     "dept": "Electronics & Communication Engineering",
     "prog": "B.Tech",
     "honor": null,
-    "image": null
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204173.jpg"
   },
   {
     "name": "Md Faisal Ayaz",
@@ -7118,6 +7150,14 @@
     "prog": "B.Tech",
     "honor": null,
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204176.jpg"
+  },
+  {
+    "name": "Sumit Dhaker",
+    "roll": "2204177",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204177.jpg"
   },
   {
     "name": "Vivek",
@@ -7181,7 +7221,7 @@
     "dept": "Electronics & Communication Engineering",
     "prog": "B.Tech",
     "honor": null,
-    "image": null
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204186.jpg"
   },
   {
     "name": "Begari Nikhil",
@@ -7206,6 +7246,14 @@
     "prog": "B.Tech",
     "honor": null,
     "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204190.jpg"
+  },
+  {
+    "name": "Akash Gupta",
+    "roll": "2204192",
+    "dept": "Electronics & Communication Engineering",
+    "prog": "B.Tech",
+    "honor": null,
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2204192.jpg"
   },
   {
     "name": "Nikhil Shriram Sharma",
@@ -7672,7 +7720,7 @@
     "dept": "Mechanical Engineering",
     "prog": "B.Tech",
     "honor": null,
-    "image": null
+    "image": "https://cdn.jsdelivr.net/gh/nitp-website/convocation-photos@main/15th/2201066.jpg"
   },
   {
     "name": "Jitender Yadav",
